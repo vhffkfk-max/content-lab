@@ -36,8 +36,8 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.87,
-  "kr_n": 809,
+  "kr_avg": 1.88,
+  "kr_n": 804,
   "foreign_avg": 2.62,
   "foreign_n": 562
  },
@@ -66,8 +66,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.03,
   "kr_n": 12,
-  "foreign_avg": 2.0,
-  "foreign_n": 206
+  "foreign_avg": 1.99,
+  "foreign_n": 205
  },
  {
   "rank": 6,
@@ -79,12 +79,26 @@
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 1.18,
-  "kr_n": 43,
+  "kr_n": 41,
   "foreign_avg": 1.81,
   "foreign_n": 60
  },
  {
   "rank": 7,
+  "topic": "실적발표",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 실적발표",
+  "format": "릴스",
+  "hook": "숫자 강조형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.25,
+  "kr_n": 85,
+  "foreign_avg": 1.91,
+  "foreign_n": 24
+ },
+ {
+  "rank": 8,
   "topic": "ETF·지수투자",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -96,19 +110,5 @@
   "kr_n": 57,
   "foreign_avg": 1.95,
   "foreign_n": 92
- },
- {
-  "rank": 8,
-  "topic": "실적발표",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 실적발표",
-  "format": "릴스",
-  "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.24,
-  "kr_n": 86,
-  "foreign_avg": 1.91,
-  "foreign_n": 24
  }
 ]
