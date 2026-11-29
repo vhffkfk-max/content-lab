@@ -1,11 +1,11 @@
 {
- "made_at": "2026-11-30T02:32:41.199924+09:00",
- "checked_at": "2026-11-30T02:32+09:00",
+ "made_at": "2026-11-30T03:34:53.245512+09:00",
+ "checked_at": "2026-11-30T03:34+09:00",
  "days": 45,
  "min_x": 3,
  "funnel": {
-  "수집 글": 7222,
-  "평소의 3배+ (최근 45일)": 612,
+  "수집 글": 7227,
+  "평소의 3배+ (최근 45일)": 613,
   "광고·자사 홍보 제외": 60,
   "경제 글": 303,
   "비교 글 없음": 5,
@@ -15,28 +15,31 @@
   "자료·비교까지 끝난 쌍": 40
  },
  "summary": [
-  "짝 33개 가운데 22개는 주제 힘이 '높음'이에요. 특히 엔비디아 젠슨 황의 사임·복귀 사건이 10개 가까이 돼서, 형식만의 효과는 거의 분리되지 않아요. 그래서 공식마다 주제 힘이 '중간'인 글을 근거로 하나 이상 넣었어요.",
-  "주제 힘이 중간인 글에서도 되풀이된 형식은 다음과 같아요. 사람이 반응하는 현장 장면, 진행자 설명보다 확실히 짧은 한 장면 릴스, 표지 단어를 0~3초 안에 같은 말로 다시 쓰기, 실명 주인공이 한 행동의 이유를 묻는 표지, 두 쪽을 둘로 나눠 보여 주기, 가운데에서 한 번 뒤집기예요.",
-  "'실물 증거' 공식은 이번에도 대체로 맞았어요. 다만 인공지능 합성 이미지를 쓴 쪽이 이긴 짝도 3개(DgOGh7izNHK, DflYW8xEpKa, DgHzD_8ksk6) 있었어요. 비교 글이 인공지능 일러스트일 때만 판단에 쓰도록 조건을 그대로 뒀어요.",
-  "블라인드 시험에서 공식을 봤을 때 정답률이 0.71, 안 봤을 때 0.69로 차이가 거의 없었어요. 그래서 공식마다 '어떤 비교 글과 견줄 때만 쓰는지'를 좁혀 적었어요. 효과가 거꾸로 나온 '첫 문장은 결과부터'와 근거가 주제 힘 높은 글뿐인 '현장 이름 라벨'은 이번에 뺐어요.",
-  "생활 돈 관리형(정부 계정의 월세·환급)과 밈 합성 대화극도 반응은 좋았어요. 하지만 핫코노미 정체성과 맞지 않아 '안 맞음'으로 표시했어요."
+  "같은 사건을 다룬 짝에서는 새 사실(범인 확인, 복귀 현장, 첫 발언)을 앞세운 쪽이 의견이나 전망을 다룬 쪽보다 앞섰어요. 하지만 이런 짝은 대부분 주제 힘이 '높음'이라서 형식 공식으로 만들지 않았어요.",
+  "주제 힘이 '중간'인 글에서도 되풀이된 형식은 다섯 가지예요. ① 표지 단어를 첫 3초에 다시 말하기 ② 비교 글보다 확실히 짧은 한 장면 릴스 ③ 이미 일어난 행동의 이유를 묻는 표지 ④ 두 쪽을 좌우나 두 색으로 나눈 화면 ⑤ 중간에 한 번 뒤집기.",
+  "인물 사진 위에 당사자 글 원문을 얹는 방식과 실물 증거를 보여 주는 방식은 이번에도 뜬 쪽에서 나왔어요. 다만 인공지능으로 만든 장면을 쓰고도 뜬 글이 세 개 있어서, 실물 증거는 절대 규칙이 아니에요.",
+  "'내 돈에 대입시키는 질문'은 근거는 탄탄하지만 자산백배의 몫이라 핫코노미에는 맞지 않아요. '제목은 인물의 행동을 장면 그대로'는 검증 결과 효과가 없었고 이번 근거도 주제 힘이 높은 글뿐이라 뺐어요.",
+  "블라인드 시험에서 공식을 봤을 때와 안 봤을 때 정답률 차이는 0.02뿐이에요. 그래서 각 공식에 '비교 글이 이럴 때만'이라는 조건을 더 좁게 붙였어요."
  ],
  "not_copyable": [
-  "엔비디아 젠슨 황 사임·복귀·의혹처럼 몇 주 동안 이어진 초대형 사건이 이번 자료의 큰 몫을 차지해요(10개 가까이). 같은 형식을 평범한 사건에 써도 같은 반응을 기대하기 어려워요.",
-  "머스크, 트럼프, 대통령, 삼성가처럼 이름만으로 사람을 끄는 인물의 힘",
-  "CNBC, 블룸버그, 야후 파이낸스, 이코노미스트처럼 기본 조회가 수백만인 계정의 도달력",
-  "직원 환호 장면이나 대통령 질의응답처럼 현장 영상을 직접 찍거나 독점으로 얻을 수 있는 언론사의 취재 접근",
-  "정부 계정(국토부 등)의 수혜 대상 규모와 공식 정보 지위",
-  "연예인 경매, 재벌 가족사, 불륜·스파이 의혹처럼 사생활·스캔들이 주는 자극"
+  "엔비디아 대표의 사임과 복귀, 63억 달러 해킹, 대통령과 장관의 공개 충돌처럼 사건 자체가 커서 생긴 반응은 형식으로 따라 할 수 없어요.",
+  "CNBC, 블룸버그, 이코노미스트, 야후파이낸스처럼 원래 팔로워가 많은 계정의 조회수(수백만)는 계정 힘이 섞여 있어요.",
+  "엔비디아 본사 환호 장면, 정상회담 현장 영상처럼 언론사만 구할 수 있는 현장 영상은 우리가 직접 확보하기 어려워요.",
+  "머스크, 젠슨 황, 트럼프, 빌 게이츠처럼 이름만으로 사람이 모이는 인물의 힘은 형식과 상관없어요.",
+  "정부 부처 계정의 정책 소식(월세 지원, 교통비 환급)은 대상자가 많아서 생긴 반응이고, 핫코노미 주제와도 맞지 않아요.",
+  "'JUST IN·BREAKING' 머리말은 뜬 글에 자주 있었지만 근거가 모두 주제 힘이 높은 글이고, 비교 글도 같은 머리말을 쓴 경우가 있어서 공식으로 만들지 않았어요.",
+  "'스파이', '불륜 인정'처럼 의혹을 단정한 표지는 반응이 컸어도 사실이 아닌 낚시 제목이 될 수 있어서 따라 하지 않아요."
  ],
  "limits": [
-  "반응 숫자는 좋아요·조회수뿐이고 저장·공유·도달은 볼 수 없어요. 짝 비교의 차이는 '잘 된 글의 공통점'이지 형식이 원인이라는 증명이 아니에요.",
-  "짝 대부분이 같은 계정의 다른 주제끼리 비교한 것이라 주제 차이가 섞여 있어요. 같은 사건을 다른 형식으로 다룬 짝은 몇 개(DgGc2w3EqzZ 등)뿐이에요.",
-  "릴스 다수는 대본이 비어 있고 컷 수 기록이 실제 장면 전환과 다른 경우가 있어요. 예를 들어 서울경제는 컷 1로 기록됐지만 장면은 여러 번 바뀌어요. Df1it3QCUmC는 비교 글 길이가 27초로 기록돼 본문에 적힌 86초와 달라요. 길이·컷 관련 공식은 조심해서 읽어야 해요.",
-  "해외 영어 계정과 한국 계정이 섞여 있어 말투·제목 공식이 그대로 옮겨진다는 보장이 없어요.",
-  "자료 속 일부 사건(젠슨 황 사임·스파이 의혹 등)은 사실 여부를 이 자료만으로 확인할 수 없어요. 핫코노미에 쓸 때는 원 보도를 따로 확인해야 해요.",
-  "블라인드 시험에서 공식을 본 정답률(0.71)이 안 본 정답률(0.69)과 거의 같아서, 공식이 판단을 크게 돕는다고 볼 수 없어요. 효과가 거꾸로 나온 '첫 문장은 결과부터'는 뺐고, '현장 이름 라벨'도 근거가 주제 힘 높은 글뿐이라 뺐어요.",
-  "핫코노미 자체 성적이 쌓이면 실제 성적 비교(card_learn)로 이 공식들을 다시 판단해야 해요."
+  "숫자는 좋아요나 조회수를 계정 중앙값과 비교한 배수뿐이에요. 저장, 공유, 도달은 볼 수 없어서 '잘 된 글의 공통점'일 뿐 원인이 증명된 것은 아니에요.",
+  "짝 대부분이 서로 다른 주제를 비교해요. 같은 사건을 다룬 짝(바이낸스 해킹, 엔비디아 대표 복귀)도 한쪽만 새 사실이라 형식 효과와 주제 효과를 떼어 낼 수 없어요.",
+  "자료 31짝 가운데 엔비디아 대표 관련 글이 10개가 넘어 한 사건에 쏠려 있어요. 다른 사건에서도 같은 결과가 나올지는 모르고, 이 사건의 사실 여부도 이 자료로는 확인할 수 없어요.",
+  "릴스 몇 개는 대본이 비어 있거나 받아쓰기가 깨져 있어서 첫 3초 분석이 화면 글자와 캡션에만 기대고 있어요.",
+  "블라인드 시험에서 공식이 정답률을 0.02밖에 올리지 못했고, 릴스 판정단 정답률은 0.47로 찍는 수준이에요. 공식은 판단을 돕는 참고로만 써 주세요.",
+  "'숫자는 전과 후 두 개', '10초 그림 한 장 릴스'는 이전 검증에서 '효과 없음'이었어요. 이번에 조건을 좁혀 남겼으니 다음 검증에서 다시 확인해야 해요.",
+  "'제목은 인물의 행동을 장면 그대로'는 검증에서 효과가 없었고 이번 근거도 주제 힘이 높은 글뿐이라 뺐어요.",
+  "인공지능으로 만든 장면을 쓰고도 뜬 글이 있어서(DgOGh7izNHK, DgHzD_8ksk6, DflYW8xEpKa) '실물 증거' 공식은 신뢰와 사실 확인 쪽 이유가 더 커요.",
+  "@hotconomy 자체 성적이 쌓이면 다른 계정 비교보다 card_learn의 실제 결과를 먼저 봐야 해요."
  ],
  "numbers": {
   "카드뉴스": {
@@ -55,18 +58,18 @@
   "릴스": {
    "쌍": 20,
    "duration": {
-    "뜬 글 중앙값": 38.208,
-    "비교 글 중앙값": 72.78399999999999,
+    "뜬 글 중앙값": 38.1225,
+    "비교 글 중앙값": 74.7955,
     "쌍": 20
    },
    "cuts_per_10s": {
     "뜬 글 중앙값": 0.1,
-    "비교 글 중앙값": 0.5,
+    "비교 글 중앙값": 0.2,
     "쌍": 20
    },
    "caption_len": {
-    "뜬 글 중앙값": 212.5,
-    "비교 글 중앙값": 320.5,
+    "뜬 글 중앙값": 225.0,
+    "비교 글 중앙값": 371.0,
     "쌍": 20
    }
   }
@@ -75,11 +78,11 @@
   {
    "name": "따옴표는 사건 속 반응 한마디, 전망 말고",
    "kind": "공통",
-   "what": "제목이나 첫 자막의 따옴표에는 실명 인물이 사건 현장에서 실제로 한 짧은 반응(몰아붙임, 개입 주장, 복귀 소감)을 그대로 넣어요. 비교 글이 시장 전망, 교훈형 명언, 이름 없는 사람의 토로를 인용했을 때만 판단에 써요.",
+   "what": "제목이나 첫 자막의 따옴표에는 실명 인물이 사건 현장에서 실제로 한 짧은 반응(몰아붙임, 개입 주장, 복귀 소감, 패배 인정)을 그대로 넣어요. 비교 글이 시장 전망, 교훈형 명언, 퀴즈, 이름 없는 사람의 토로를 인용했을 때만 판단에 써요.",
    "fit": "잘 맞음",
-   "fit_why": "'제목은 주제 요약보다 사건과 반전'이라는 말투 기준과 같은 방향이에요.",
-   "how": "표지 아래쪽 제목 첫 줄은 흰 글씨로 '인물 이름, 누구 향해', 둘째 줄은 빨강 큰 글씨로 따옴표 속 한마디(10자 안팎)를 넣어요. 따옴표 안 말은 원문에서 실제로 확인된 것만 써요.",
-   "example_hook": "○○ 장관 향해 \"솔직히 말해 보세요\"",
+   "fit_why": "핫코노미 주제인 '경제에 영향을 주는 인물과 발언'과 '한 장에 사실 하나'에 그대로 들어맞아요.",
+   "how": "표지는 인물 사진 전체에 아래쪽 큰 제목 두 줄로 만들어요. 윗줄은 흰 글씨로 '누가, 어디서', 아랫줄은 노랑으로 따옴표 속 실제 발언 한마디를 넣어요. 발언은 원문에서 그대로 가져오고 줄이거나 바꾸지 않아요. 전망형 발언('○○할 것')은 표지에 쓰지 않아요.",
+   "example_hook": "○○ 회장, 주총장서 한마디 \"○○○○\"",
    "evidence": [
     {
      "code": "DetM6PwOSjt",
@@ -96,32 +99,32 @@
      "kind": "릴스"
     },
     {
-     "code": "Df11Ad-oxMo",
-     "author": "bloombergbusiness",
-     "x": 14.6,
-     "url": "https://www.instagram.com/reel/Df11Ad-oxMo/",
+     "code": "DgGDHQSAJzV",
+     "author": "cnbc",
+     "x": 131.1,
+     "url": "https://www.instagram.com/reel/DgGDHQSAJzV/",
      "kind": "릴스"
     },
     {
-     "code": "Df2V65MDphP",
-     "author": "cnbc",
-     "x": 21.5,
-     "url": "https://www.instagram.com/p/Df2V65MDphP/",
-     "kind": "카드뉴스"
-    },
-    {
-     "code": "DfoO6Kak_bu",
-     "author": "hankyungmedia_official",
-     "x": 27.0,
-     "url": "https://www.instagram.com/p/DfoO6Kak_bu/",
-     "kind": "카드뉴스"
+     "code": "DfBCNmhPGJW",
+     "author": "hktv__",
+     "x": 71.8,
+     "url": "https://www.instagram.com/reel/DfBCNmhPGJW/",
+     "kind": "릴스"
     },
     {
      "code": "DfstS01F7O6",
      "author": "yahoofinance",
-     "x": 20.6,
+     "x": 20.7,
      "url": "https://www.instagram.com/p/DfstS01F7O6/",
      "kind": "카드뉴스"
+    },
+    {
+     "code": "DgGc2w3EqzZ",
+     "author": "yahoofinance",
+     "x": 56.3,
+     "url": "https://www.instagram.com/reel/DgGc2w3EqzZ/",
+     "kind": "릴스"
     }
    ],
    "counter": [],
@@ -137,90 +140,19 @@
    }
   },
   {
-   "name": "사람 반응이 보이는 현장 장면",
-   "kind": "릴스",
-   "what": "현장 영상이 있으면 그래픽이나 연설 원본 대신 실제 사람이 반응하는 순간(환호, 박수, 웃음, 대치)으로 화면을 채워요. 비교 글이 문서 모션그래픽, 연단 낭독, 사물·기계 장면 위주일 때만 판단에 써요.",
-   "fit": "잘 맞음",
-   "fit_why": "'지금 뜨는 사건을 바로 이해시킨다'는 약속에 맞고, 주제 힘이 중간인 정상회담·국무회의 영상에서도 같은 차이가 났어요.",
-   "how": "첫 프레임을 사람 얼굴이나 군중 반응으로 시작하고, 위쪽에 검정 띠와 흰 제목 한 줄만 고정해요. 반응이 가장 큰 1~2초(박수, 몰아붙이는 말, 웃음)를 맨 앞으로 당겨요. 방송 화면을 쓸 때는 출처를 화면 아래에 표시해요.",
-   "example_hook": "○○ 회장 등장하자 직원들이 일제히 일어섰어요",
-   "evidence": [
-    {
-     "code": "DgGDHQSAJzV",
-     "author": "cnbc",
-     "x": 131.1,
-     "url": "https://www.instagram.com/reel/DgGDHQSAJzV/",
-     "kind": "릴스"
-    },
-    {
-     "code": "DgGE2hUCA5K",
-     "author": "cryptosrus",
-     "x": 63.3,
-     "url": "https://www.instagram.com/reel/DgGE2hUCA5K/",
-     "kind": "릴스"
-    },
-    {
-     "code": "DetM6PwOSjt",
-     "author": "hankyungmedia_official",
-     "x": 44.1,
-     "url": "https://www.instagram.com/reel/DetM6PwOSjt/",
-     "kind": "릴스"
-    },
-    {
-     "code": "DfTw3x4BCz5",
-     "author": "ktv_kr",
-     "x": 18.7,
-     "url": "https://www.instagram.com/reel/DfTw3x4BCz5/",
-     "kind": "릴스"
-    },
-    {
-     "code": "DfgozPpD04a",
-     "author": "bloombergbusiness",
-     "x": 17.8,
-     "url": "https://www.instagram.com/reel/DfgozPpD04a/",
-     "kind": "릴스"
-    }
-   ],
-   "counter": [],
-   "test": {
-    "n": 11,
-    "right": 11,
-    "rate": 1.0,
-    "base_rate": 0.82,
-    "lift": 0.18,
-    "fixed": 2,
-    "broke": 0,
-    "status": "검증됨"
-   }
-  },
-  {
    "name": "릴스는 표지 단어가 3초 안에 같은 말로",
    "kind": "릴스",
    "what": "표지나 위쪽 고정 제목의 핵심 단어(인물 이름, 금액, 사건어) 가운데 하나 이상을 0~3초 안의 첫 문장이나 첫 자막에서 같은 단어로 다시 써요. 비교 글의 첫 문장이 퀴즈, 잡음, 성명 소개, 앵커 질문으로 시작해 표지 단어가 하나도 없을 때만 판단에 써요.",
    "fit": "잘 맞음",
-   "fit_why": "상단 고정 코스피 릴스의 첫 장면을 고친 경험과 같은 문제(첫 장면에서 사건이 안 보임)를 막아 줘요.",
-   "how": "표지 제목에서 가장 센 단어 하나(예: 인물 이름이나 금액)를 정하고, 첫 자막의 첫 단어로 그대로 다시 써요. 인사, 계정 소개, '오늘은~' 같은 도입은 빼요.",
-   "example_hook": "○○억 원짜리 집이 반년 만에 경매에 넘어갔어요",
+   "fit_why": "표지에서 약속한 사건을 곧바로 보여 주는 방식이라 '바로 이해시킨다'는 약속과 같아요.",
+   "how": "표지 제목에서 가장 센 단어 하나(인물 이름이나 사건어)를 골라 첫 자막의 첫 마디로 똑같이 써요. 첫 장면에 인사, 날짜 설명, '오늘은' 같은 말은 넣지 않아요.",
+   "example_hook": "○○그룹이 ○○를 팔았어요. 표지와 같은 말로 첫 자막을 시작해요",
    "evidence": [
-    {
-     "code": "DfE9VaIvcdG",
-     "author": "seoul_economic",
-     "x": 16.8,
-     "url": "https://www.instagram.com/reel/DfE9VaIvcdG/",
-     "kind": "릴스"
-    },
     {
      "code": "DetM6PwOSjt",
      "author": "hankyungmedia_official",
      "x": 44.1,
      "url": "https://www.instagram.com/reel/DetM6PwOSjt/",
-     "kind": "릴스"
-    },
-    {
-     "code": "DgFxK1RCPn5",
-     "author": "cnbc",
-     "x": 17.8,
-     "url": "https://www.instagram.com/reel/DgFxK1RCPn5/",
      "kind": "릴스"
     },
     {
@@ -231,14 +163,36 @@
      "kind": "릴스"
     },
     {
+     "code": "DfE9VaIvcdG",
+     "author": "seoul_economic",
+     "x": 16.8,
+     "url": "https://www.instagram.com/reel/DfE9VaIvcdG/",
+     "kind": "릴스"
+    },
+    {
+     "code": "DgOGh7izNHK",
+     "author": "with_kmcc",
+     "x": 15.5,
+     "url": "https://www.instagram.com/reel/DgOGh7izNHK/",
+     "kind": "릴스"
+    },
+    {
      "code": "DfgozPpD04a",
      "author": "bloombergbusiness",
-     "x": 17.8,
+     "x": 17.2,
      "url": "https://www.instagram.com/reel/DfgozPpD04a/",
      "kind": "릴스"
     }
    ],
-   "counter": [],
+   "counter": [
+    {
+     "code": "De6jwNpPOsn",
+     "author": "seoul_economic",
+     "x": 44.8,
+     "url": "https://www.instagram.com/reel/De6jwNpPOsn/",
+     "kind": "릴스"
+    }
+   ],
    "test": {
     "n": 7,
     "right": 5,
@@ -253,19 +207,12 @@
   {
    "name": "본문 장은 사진 하나에 큰 글 세 줄",
    "kind": "카드뉴스",
-   "what": "본문 장마다 사진 한 장(또는 큰 숫자 하나)과 큰 제목 두 줄, 짧은 설명 두세 줄만 둬서 한 장에 메시지 하나만 전해요. 기사 화면을 통째로 붙이거나 작은 글씨 목록으로 채운 장과 비교할 때만 판단에 써요.",
+   "what": "본문 장마다 사진 한 장(또는 큰 숫자 하나)과 큰 제목 두 줄, 짧은 설명 두세 줄만 둬서 한 장에 메시지 하나만 전해요. 가격표나 글머리 목록, 기사 화면 통째 캡처, 장마다 네 줄이 넘는 설명 글과 비교할 때만 판단에 써요.",
    "fit": "잘 맞음",
-   "fit_why": "'한 장에 사실 하나'라는 핫코노미 말투 기준과 지금 쓰는 사진 뉴스형 본문 그대로예요.",
-   "how": "본문 위쪽은 사진, 아래쪽 검정 영역에 흰 굵은 제목 두 줄과 회색 설명 두세 줄을 넣어요. 장마다 노랑 강조 단어는 하나만 둬요. 확인된 사실과 미확인을 나누는 정리 장을 끝 직전에 두는 것도 좋아요.",
-   "example_hook": "○○이 지난달 ○○ 지분을 모두 넘겼어요",
+   "fit_why": "이미 디자인 근거 문서의 '한 장에 사실 하나, 큰 글씨'와 같은 방향이라 다시 확인한 셈이에요.",
+   "how": "본문 장은 위쪽 사진, 아래쪽 흰 글씨 두 줄 제목, 그 밑에 회색 설명 두세 줄로 만들어요. 쪽마다 새 사실 하나가 나오게 순서를 '쟁점 → 규모 → 당사자 → 대응 → 다음 변수'로 잡아요.",
+   "example_hook": "○○가 하루 만에 계약을 끊었어요",
    "evidence": [
-    {
-     "code": "Dff50lbEs78",
-     "author": "bullstory1",
-     "x": 54.5,
-     "url": "https://www.instagram.com/p/Dff50lbEs78/",
-     "kind": "카드뉴스"
-    },
     {
      "code": "DflYW8xEpKa",
      "author": "bullstory1",
@@ -281,29 +228,21 @@
      "kind": "카드뉴스"
     },
     {
-     "code": "DgMq4ukmF0l",
-     "author": "molit.go.kr",
-     "x": 32.5,
-     "url": "https://www.instagram.com/p/DgMq4ukmF0l/",
+     "code": "DfE0xbKnyCN",
+     "author": "ekke.now",
+     "x": 13.0,
+     "url": "https://www.instagram.com/p/DfE0xbKnyCN/",
      "kind": "카드뉴스"
     },
     {
-     "code": "DfZWohvkbD7",
-     "author": "cointelegraph",
-     "x": 12.5,
-     "url": "https://www.instagram.com/p/DfZWohvkbD7/",
-     "kind": "카드뉴스"
-    }
-   ],
-   "counter": [
-    {
-     "code": "Df_2XjTI9Uq",
+     "code": "DgHzD_8ksk6",
      "author": "bullstory1",
-     "x": 19.9,
-     "url": "https://www.instagram.com/p/Df_2XjTI9Uq/",
+     "x": 18.9,
+     "url": "https://www.instagram.com/p/DgHzD_8ksk6/",
      "kind": "카드뉴스"
     }
    ],
+   "counter": [],
    "test": {
     "n": 6,
     "right": 4,
@@ -316,104 +255,13 @@
    }
   },
   {
-   "name": "인물 사진 위에 당사자 글 원문 한 장",
-   "kind": "공통",
-   "what": "사건 인물이나 유명인의 사진 위에 그 사람이 실제로 올린 글 원문 캡처 한 장을 큼직하게 얹어, 원문이 곧 소식이 되게 해요. 비교 글이 인용문을 다시 타이핑만 했거나 진행자가 대신 설명했을 때만 판단에 써요.",
-   "fit": "잘 맞음",
-   "fit_why": "'경제에 영향을 주는 인물과 발언' 주제에 바로 쓸 수 있고, 원문을 보여 주니 사실 확인도 따라와요.",
-   "how": "표지 위쪽 3분의 2는 인물 사진, 그 위에 원문 캡처를 화면 폭의 80% 크기로 얹어요. 핵심 문장에는 노랑 형광 상자를 씌우고, 영어면 아래에 흰 큰 글씨로 한글 번역을 붙여요. 아래쪽 제목은 '누가 누구에게 뭐라고 했다' 한 줄로 써요.",
-   "example_hook": "○○가 직접 올린 글이에요. '○○를 다시 데려오자'",
-   "evidence": [
-    {
-     "code": "DgGc2w3EqzZ",
-     "author": "yahoofinance",
-     "x": 60.3,
-     "url": "https://www.instagram.com/reel/DgGc2w3EqzZ/",
-     "kind": "릴스"
-    },
-    {
-     "code": "DgFugcCE-FX",
-     "author": "yahoofinance",
-     "x": 21.4,
-     "url": "https://www.instagram.com/reel/DgFugcCE-FX/",
-     "kind": "릴스"
-    },
-    {
-     "code": "DfstS01F7O6",
-     "author": "yahoofinance",
-     "x": 20.6,
-     "url": "https://www.instagram.com/p/DfstS01F7O6/",
-     "kind": "카드뉴스"
-    },
-    {
-     "code": "Dfod2JgIII6",
-     "author": "ekke.now",
-     "x": 14.9,
-     "url": "https://www.instagram.com/p/Dfod2JgIII6/",
-     "kind": "카드뉴스"
-    }
-   ],
-   "counter": [],
-   "test": null
-  },
-  {
-   "name": "제목은 인물의 행동을 장면 그대로",
-   "kind": "공통",
-   "what": "표지 제목을 '누가 + 누구에게 + 무엇을 했다' 한 문장으로 쓰고, 사진만 봐도 그 행동이 보이게 해요. 정책 논점, 의견·전망, 여러 소식 묶음 제목과 비교할 때만 판단에 써요.",
-   "fit": "잘 맞음",
-   "fit_why": "'사진은 그 일의 주인공, 제목은 사건'이라는 기존 디자인 근거와 같은 결론이에요. 다만 검증에서 기본 적중률과 차이가 없어 판단을 가르는 힘은 약해요.",
-   "how": "사진을 고를 때 제목 속 동사(인사, 포옹, 악수, 몰아붙임)가 실제로 찍힌 장면을 먼저 찾아요. 제목 둘째 줄은 그 동작을 빨강 큰 글씨로 써요. 동작 사진이 없으면 이 공식은 쓰지 않아요.",
-   "example_hook": "○○ 대통령 악수에 90도로 허리 숙인 ○○ 회장",
-   "evidence": [
-    {
-     "code": "DfohjKck8BV",
-     "author": "hankyungmedia_official",
-     "x": 33.8,
-     "url": "https://www.instagram.com/p/DfohjKck8BV/",
-     "kind": "카드뉴스"
-    },
-    {
-     "code": "DgGxfMXk-zn",
-     "author": "hankyungmedia_official",
-     "x": 28.6,
-     "url": "https://www.instagram.com/p/DgGxfMXk-zn/",
-     "kind": "카드뉴스"
-    },
-    {
-     "code": "DfoO6Kak_bu",
-     "author": "hankyungmedia_official",
-     "x": 27.0,
-     "url": "https://www.instagram.com/p/DfoO6Kak_bu/",
-     "kind": "카드뉴스"
-    },
-    {
-     "code": "DetM6PwOSjt",
-     "author": "hankyungmedia_official",
-     "x": 44.1,
-     "url": "https://www.instagram.com/reel/DetM6PwOSjt/",
-     "kind": "릴스"
-    }
-   ],
-   "counter": [],
-   "test": {
-    "n": 8,
-    "right": 7,
-    "rate": 0.88,
-    "base_rate": 0.88,
-    "lift": 0.0,
-    "fixed": 0,
-    "broke": 0,
-    "status": "효과 없음"
-   }
-  },
-  {
    "name": "인공지능 연출 말고 실물 증거",
    "kind": "공통",
    "what": "현장 사진, 당사자 게시물 원문, 앱 알림, 보도 화면, 실제 시세 화면처럼 실제로 있었던 일의 증거를 보여 주고, 핵심 줄에 노랑 형광 상자나 빨강 화살표를 얹어요. 비교 글이 인공지능으로 만든 장면이나 가상 인물을 썼을 때만 판단에 써요.",
    "fit": "잘 맞음",
-   "fit_why": "뉴스 계정의 신뢰와 '사진은 그 일의 주인공' 원칙에 맞아요. 다만 이번 자료에서도 인공지능 합성을 쓴 쪽이 이긴 짝이 3개 있어 절대 규칙은 아니에요.",
-   "how": "본문 한 장은 실제 증거 화면(공시, 원문 게시물, 시세 그래프)으로 채우고, 핵심 숫자나 문장에 노랑 형광 상자를 씌워요. 인물 합성이나 인공지능이 만든 인물 장면은 쓰지 않아요.",
-   "example_hook": "무너지기 ○시간 전, 이 은행이 보낸 알림이에요",
+   "fit_why": "속보 계정의 신뢰와 '그 일의 주인공 사진' 원칙에 맞고, 합성 사진으로 생길 수 있는 사실 오해도 막아 줘요.",
+   "how": "본문 중 한 장은 실제 시세 화면이나 공시·발표문 캡처로 채우고 핵심 숫자에 노랑 상자를 쳐요. 인물 합성이나 인공지능 장면은 표지에 쓰지 않아요. 사진이 없으면 디자인 문서대로 글을 가운데 크게 둬요.",
+   "example_hook": "발표 ○시간 전, 회사가 보낸 알림은 이랬어요",
    "evidence": [
     {
      "code": "DfZWohvkbD7",
@@ -453,17 +301,17 @@
      "kind": "릴스"
     },
     {
-     "code": "DflYW8xEpKa",
-     "author": "bullstory1",
-     "x": 23.2,
-     "url": "https://www.instagram.com/p/DflYW8xEpKa/",
-     "kind": "카드뉴스"
-    },
-    {
      "code": "DgHzD_8ksk6",
      "author": "bullstory1",
      "x": 18.9,
      "url": "https://www.instagram.com/p/DgHzD_8ksk6/",
+     "kind": "카드뉴스"
+    },
+    {
+     "code": "DflYW8xEpKa",
+     "author": "bullstory1",
+     "x": 23.2,
+     "url": "https://www.instagram.com/p/DflYW8xEpKa/",
      "kind": "카드뉴스"
     }
    ],
@@ -479,106 +327,13 @@
    }
   },
   {
-   "name": "숫자는 하나 말고 전과 후 두 개",
-   "kind": "공통",
-   "what": "표지 제목이나 첫 문장에서 '처음 값 → 지금 값'이나 '이쪽 값 대 저쪽 값'처럼 숫자 두 개를 나란히 둬요. 비교 글 표지에 숫자가 없거나 기준 없는 숫자 하나뿐일 때만 판단에 쓰고, 숫자가 셋 이상 섞이면 해당하지 않아요.",
-   "fit": "잘 맞음",
-   "fit_why": "'규모가 느껴지는 숫자' 주제와 맞아요. 다만 지난 검증에서 효과가 작게 나와서, 숫자가 표지에 있을 때로만 범위를 좁혔어요.",
-   "how": "제목에 숫자 두 개만 넣고 사이에 '→'나 '대'를 써요. 앞 숫자는 흰색, 뒤 숫자는 빨강(하락)이나 노랑(상승)으로 칠해요. 나머지 숫자는 본문 장으로 보내요.",
-   "example_hook": "한 돈 ○○만 원이던 금, 지금은 ○○만 원이에요",
-   "evidence": [
-    {
-     "code": "De6jwNpPOsn",
-     "author": "seoul_economic",
-     "x": 44.8,
-     "url": "https://www.instagram.com/reel/De6jwNpPOsn/",
-     "kind": "릴스"
-    },
-    {
-     "code": "DfE9VaIvcdG",
-     "author": "seoul_economic",
-     "x": 16.8,
-     "url": "https://www.instagram.com/reel/DfE9VaIvcdG/",
-     "kind": "릴스"
-    },
-    {
-     "code": "Df0UBXcjZE1",
-     "author": "cryptosrus",
-     "x": 69.7,
-     "url": "https://www.instagram.com/p/Df0UBXcjZE1/",
-     "kind": "카드뉴스"
-    },
-    {
-     "code": "Df1ixT6y3FA",
-     "author": "molit.go.kr",
-     "x": 36.1,
-     "url": "https://www.instagram.com/reel/Df1ixT6y3FA/",
-     "kind": "릴스"
-    }
-   ],
-   "counter": [],
-   "test": {
-    "n": 12,
-    "right": 10,
-    "rate": 0.83,
-    "base_rate": 0.75,
-    "lift": 0.08,
-    "fixed": 2,
-    "broke": 1,
-    "status": "효과 없음"
-   }
-  },
-  {
-   "name": "10초 그림 한 장 릴스, 설명은 캡션에",
-   "kind": "릴스",
-   "what": "당사자 장면이나 표지 그림 하나를 고정하고 그 위에 실제 발언 카드 한두 개만 얹어 10~20초 안에 끝내요. 소리 없이도 이해되게 하는 방식이고, 비교 글이 진행자 설명이나 컷이 많은 영상일 때만 판단에 써요.",
-   "fit": "잘 맞음",
-   "fit_why": "카드 표지용 인물 사진과 큰 글씨 제작 방식을 그대로 영상으로 옮길 수 있고, 근거 3개 가운데 2개가 주제 힘 중간이에요.",
-   "how": "검정 배경에 주인공 사진 한 장을 깔고, 가운데 아래에 발언 카드(흰 바탕 검정 글씨)를 하나 띄워요. 8초쯤에 두 번째 발언 카드로 바꾸고 끝내요. 맥락과 숫자는 캡션 첫 줄로 보내요.",
-   "example_hook": "○○ 복귀 소식에 ○○가 남긴 한마디는 '끝났다'였어요",
-   "evidence": [
-    {
-     "code": "DgGc2w3EqzZ",
-     "author": "yahoofinance",
-     "x": 60.3,
-     "url": "https://www.instagram.com/reel/DgGc2w3EqzZ/",
-     "kind": "릴스"
-    },
-    {
-     "code": "DgFugcCE-FX",
-     "author": "yahoofinance",
-     "x": 21.4,
-     "url": "https://www.instagram.com/reel/DgFugcCE-FX/",
-     "kind": "릴스"
-    },
-    {
-     "code": "Df0n6AJhRM0",
-     "author": "theeconomist",
-     "x": 25.5,
-     "url": "https://www.instagram.com/reel/Df0n6AJhRM0/",
-     "kind": "릴스"
-    }
-   ],
-   "counter": [],
-   "test": {
-    "n": 10,
-    "right": 9,
-    "rate": 0.9,
-    "base_rate": 0.8,
-    "lift": 0.1,
-    "fixed": 1,
-    "broke": 0,
-    "status": "효과 없음"
-   }
-  },
-  {
    "name": "주인공이 분명한 질문 표지",
    "kind": "공통",
-   "what": "실명 기업이나 인물이 이미 한 행동의 이유를 표지에서 묻고, 답은 바로 다음 장이나 첫 3초 안에 줘요. 개념 질문, 앞날을 점치는 질문, 퀴즈는 해당하지 않고 답이 없는 낚시 질문은 쓰지 않아요.",
+   "what": "실명 기업이나 인물이 이미 한 행동의 이유를 표지에서 묻고, 답은 바로 다음 장이나 첫 3초 안에 줘요. 개념 질문('○○가 뭐길래'), 앞날을 점치는 질문('반등일까'), 퀴즈는 해당하지 않고 답이 없는 낚시 질문은 쓰지 않아요.",
    "fit": "잘 맞음",
-   "fit_why": "기업·산업 반전 이슈를 '왜 그랬을까'로 열 수 있고, 근거 3개 가운데 2개가 주제 힘 중간이에요.",
-   "how": "표지 제목은 '○○가 ○○를 거절한 이유'처럼 주어와 행동을 먼저 쓰고, 끝을 '이유'나 '?'로 닫아요. 2장 첫 줄에 답을 노랑 강조로 바로 줘요. 아직 확인 안 된 이유는 질문 표지로 쓰지 않아요.",
-   "example_hook": "○○이 ○○만 건 주문을 단칼에 거절한 이유",
+   "fit_why": "사건과 반전을 제목으로 삼는다는 말투 기준과 맞고, 이미 일어난 일이라 낚시가 되지 않아요.",
+   "how": "표지 제목을 '[실명]이 ○○한 이유'로 쓰고 사진은 그 인물이나 기업 현장으로 해요. 2장 첫 줄에 답을 바로 적어요. 답을 끝 장으로 미루지 않아요.",
+   "example_hook": "○○전자가 ○○ 공장을 멈춘 이유",
    "evidence": [
     {
      "code": "DeqV0csIPn0",
@@ -588,6 +343,13 @@
      "kind": "카드뉴스"
     },
     {
+     "code": "Dfql35mxFid",
+     "author": "ktv_kr",
+     "x": 14.5,
+     "url": "https://www.instagram.com/reel/Dfql35mxFid/",
+     "kind": "릴스"
+    },
+    {
      "code": "DfTw3x4BCz5",
      "author": "ktv_kr",
      "x": 18.7,
@@ -595,11 +357,11 @@
      "kind": "릴스"
     },
     {
-     "code": "DfE9VaIvcdG",
-     "author": "seoul_economic",
-     "x": 16.8,
-     "url": "https://www.instagram.com/reel/DfE9VaIvcdG/",
-     "kind": "릴스"
+     "code": "DgHzD_8ksk6",
+     "author": "bullstory1",
+     "x": 18.9,
+     "url": "https://www.instagram.com/p/DgHzD_8ksk6/",
+     "kind": "카드뉴스"
     }
    ],
    "counter": [],
@@ -615,12 +377,46 @@
    }
   },
   {
+   "name": "인물 사진 위에 당사자 글 원문 한 장",
+   "kind": "공통",
+   "what": "사건 인물이나 유명인의 사진 위에 그 사람이 실제로 올린 글 원문 캡처 한 장을 큼직하게 얹어, 원문이 곧 소식이 되게 해요. 비교 글이 인용문을 다시 타이핑만 했거나 진행자가 대신 설명했을 때만 판단에 써요.",
+   "fit": "잘 맞음",
+   "fit_why": "인물 발언을 실제 증거로 보여 주는 방식이라 핫코노미의 사진 뉴스형 표지와 잘 어울려요.",
+   "how": "표지는 인물 사진 전체에, 가운데 아래쪽에 원문 캡처 카드를 화면 폭의 80% 정도로 얹고 그 아래에 한글 요약 한 줄을 노랑으로 넣어요. 원문 출처와 날짜는 캡션 끝에 적어요. 영어 원문이면 번역을 바로 아래에 둬요.",
+   "example_hook": "○○ 대표가 직접 올린 한 줄 \"○○○\"",
+   "evidence": [
+    {
+     "code": "DfstS01F7O6",
+     "author": "yahoofinance",
+     "x": 20.7,
+     "url": "https://www.instagram.com/p/DfstS01F7O6/",
+     "kind": "카드뉴스"
+    },
+    {
+     "code": "DgGc2w3EqzZ",
+     "author": "yahoofinance",
+     "x": 56.3,
+     "url": "https://www.instagram.com/reel/DgGc2w3EqzZ/",
+     "kind": "릴스"
+    },
+    {
+     "code": "DgFugcCE-FX",
+     "author": "yahoofinance",
+     "x": 20.0,
+     "url": "https://www.instagram.com/reel/DgFugcCE-FX/",
+     "kind": "릴스"
+    }
+   ],
+   "counter": [],
+   "test": null
+  },
+  {
    "name": "두 쪽 대결은 막대 둘, 구역 둘로",
    "kind": "공통",
    "what": "두 기업, 두 진영, 두 구역, 두 사람을 막대 두 개, 두 색으로 칠한 지도, 좌우로 나눈 화면에 나란히 놓아 1초 안에 누가 앞서는지 보이게 해요. 시세표나 글 목록처럼 읽어야 알 수 있거나 비교 대상이 셋 이상이면 해당하지 않아요.",
    "fit": "잘 맞음",
-   "fit_why": "'규모가 느껴지는 숫자'와 '기업 반전 이슈'를 한 장에 보여 주는 방식이고, 근거 3개 가운데 2개가 주제 힘 중간이에요.",
-   "how": "마지막 본문 장을 검정 배경에 막대 두 개로 만들어요. 이긴 쪽은 노랑, 진 쪽은 회색으로 칠하고, 막대 위에 숫자를 크게 넣고 아래에 '○배 차이' 한 줄을 넣어요. 릴스라면 두 인물을 좌우로 나눠요.",
+   "fit_why": "'기업과 산업의 반전 이슈'를 한 장에 사실 하나로 보여 주는 방식이고, 빨강·노랑 두 포인트 색과도 맞아요.",
+   "how": "끝 장이나 결론 장을 어두운 배경에 빨강 막대와 노랑 막대 두 개로 만들고, 위에 '○배 차이' 한 줄만 크게 넣어요. 릴스라면 두 인물을 좌우로 나눠 이름표를 붙여요.",
    "example_hook": "○○년 라이벌전, 매출은 ○배 차이로 끝났어요",
    "evidence": [
     {
@@ -653,22 +449,15 @@
    "kind": "릴스",
    "what": "같은 계정의 설명형 릴스보다 확실히 짧게(대개 절반 이하, 20~40초) 만들고 장면 하나나 발언 하나만 보여 줘요. 비교 글이 80초를 넘거나 컷이 10개를 넘는 진행자·인터뷰 설명 영상일 때만 판단에 써요.",
    "fit": "조건부",
-   "fit_why": "핫코노미의 짧은 속보 톤과는 맞지만, 쓸 수 있는 현장 영상이나 발언 원본을 구했을 때만 가능해요.",
-   "how": "한 릴스에 발언 하나만 담아요. 그 발언이 처음부터 끝까지 끊기지 않게 이어 붙이고, 아래쪽에 단어 단위 흰 큰 자막과 노랑 강조 단어 하나를 넣어요. 배경 설명은 캡션으로 넘겨요.",
-   "example_hook": "○○ 대통령이 '내가 설득했다'고 직접 말했어요",
+   "fit_why": "빠르게 알고 싶은 독자에게는 맞지만, 원인과 반대 요인까지 풀어야 하는 숫자 사건에서는 70~90초짜리 설명형이 이긴 예도 있어요.",
+   "how": "속보는 한 장면, 한 발언으로 20~40초 안에 끝내요. 금값이나 경매처럼 '왜'가 궁금한 숫자 사건만 길게 가되, 첫 문장에 결과부터 말해요.",
+   "example_hook": "○○ 장관이 국회에서 한 답변, ○초만 보세요",
    "evidence": [
     {
-     "code": "DgIHwhgxMvn",
-     "author": "moneyletter",
-     "x": 16.6,
-     "url": "https://www.instagram.com/reel/DgIHwhgxMvn/",
-     "kind": "릴스"
-    },
-    {
-     "code": "DetM6PwOSjt",
-     "author": "hankyungmedia_official",
-     "x": 44.1,
-     "url": "https://www.instagram.com/reel/DetM6PwOSjt/",
+     "code": "DgGDHQSAJzV",
+     "author": "cnbc",
+     "x": 131.1,
+     "url": "https://www.instagram.com/reel/DgGDHQSAJzV/",
      "kind": "릴스"
     },
     {
@@ -679,26 +468,47 @@
      "kind": "릴스"
     },
     {
-     "code": "DgGDHQSAJzV",
-     "author": "cnbc",
-     "x": 131.1,
-     "url": "https://www.instagram.com/reel/DgGDHQSAJzV/",
+     "code": "Df0n6AJhRM0",
+     "author": "theeconomist",
+     "x": 25.5,
+     "url": "https://www.instagram.com/reel/Df0n6AJhRM0/",
      "kind": "릴스"
     },
     {
      "code": "DfgozPpD04a",
      "author": "bloombergbusiness",
-     "x": 17.8,
+     "x": 17.2,
      "url": "https://www.instagram.com/reel/DfgozPpD04a/",
+     "kind": "릴스"
+    },
+    {
+     "code": "Dfql35mxFid",
+     "author": "ktv_kr",
+     "x": 14.5,
+     "url": "https://www.instagram.com/reel/Dfql35mxFid/",
+     "kind": "릴스"
+    },
+    {
+     "code": "DgIHwhgxMvn",
+     "author": "moneyletter",
+     "x": 16.6,
+     "url": "https://www.instagram.com/reel/DgIHwhgxMvn/",
      "kind": "릴스"
     }
    ],
    "counter": [
     {
-     "code": "DgOGh7izNHK",
-     "author": "with_kmcc",
-     "x": 15.5,
-     "url": "https://www.instagram.com/reel/DgOGh7izNHK/",
+     "code": "DfE9VaIvcdG",
+     "author": "seoul_economic",
+     "x": 16.8,
+     "url": "https://www.instagram.com/reel/DfE9VaIvcdG/",
+     "kind": "릴스"
+    },
+    {
+     "code": "De6jwNpPOsn",
+     "author": "seoul_economic",
+     "x": 44.8,
+     "url": "https://www.instagram.com/reel/De6jwNpPOsn/",
      "kind": "릴스"
     }
    ],
@@ -714,13 +524,113 @@
    }
   },
   {
+   "name": "사람 반응이 보이는 현장 장면",
+   "kind": "릴스",
+   "what": "현장 영상이 있으면 그래픽이나 연설 원본 대신 실제 사람이 반응하는 순간(환호, 박수, 웃음, 대치)으로 화면을 채워요. 비교 글이 문서 모션그래픽, 연단 낭독, 사물·기계 장면 위주일 때만 판단에 써요.",
+   "fit": "조건부",
+   "fit_why": "사건을 바로 이해시킨다는 약속에는 맞지만, 쓸 수 있는 현장 영상이 있는 큰 사건에서만 가능해요.",
+   "how": "첫 3초를 사람 표정이나 군중이 보이는 장면으로 시작해요. 위쪽에 사건 한 줄 제목만 고정하고 자막은 줄여요. 영상 출처는 화면 아래 작게 적지 말고 캡션 끝에 모아요.",
+   "example_hook": "○○ 대표가 돌아오자 직원들이 일어나 박수를 쳤어요",
+   "evidence": [
+    {
+     "code": "DgGE2hUCA5K",
+     "author": "cryptosrus",
+     "x": 63.8,
+     "url": "https://www.instagram.com/reel/DgGE2hUCA5K/",
+     "kind": "릴스"
+    },
+    {
+     "code": "DgGDHQSAJzV",
+     "author": "cnbc",
+     "x": 131.1,
+     "url": "https://www.instagram.com/reel/DgGDHQSAJzV/",
+     "kind": "릴스"
+    },
+    {
+     "code": "DfTw3x4BCz5",
+     "author": "ktv_kr",
+     "x": 18.7,
+     "url": "https://www.instagram.com/reel/DfTw3x4BCz5/",
+     "kind": "릴스"
+    },
+    {
+     "code": "Dfql35mxFid",
+     "author": "ktv_kr",
+     "x": 14.5,
+     "url": "https://www.instagram.com/reel/Dfql35mxFid/",
+     "kind": "릴스"
+    }
+   ],
+   "counter": [],
+   "test": {
+    "n": 11,
+    "right": 11,
+    "rate": 1.0,
+    "base_rate": 0.82,
+    "lift": 0.18,
+    "fixed": 2,
+    "broke": 0,
+    "status": "검증됨"
+   }
+  },
+  {
+   "name": "숫자는 하나 말고 전과 후 두 개",
+   "kind": "공통",
+   "what": "표지 제목이나 첫 장면에서 '처음 값 → 지금 값'이나 '빚 대 집값'처럼 같은 단위의 숫자 두 개를 나란히 둬요. 비교 글 표지에 숫자가 없거나 기준 없는 숫자 하나뿐일 때만 판단에 쓰고, 숫자가 셋 이상 섞이면 해당하지 않아요.",
+   "fit": "조건부",
+   "fit_why": "'규모가 느껴지는 숫자' 주제와 맞지만, 검증에서 효과 차이가 뚜렷하지 않아 숫자 두 개가 자연스럽게 있는 사건에만 써요.",
+   "how": "표지 아래쪽 제목을 '○○ → ○○' 한 줄로 쓰고, 앞 숫자는 흰색, 뒤 숫자는 빨강으로 키워요. 단위는 두 숫자를 똑같이 맞추고 기간('○개월 만에')을 함께 붙여요.",
+   "example_hook": "○○억에 산 건물, ○개월 만에 ○○억",
+   "evidence": [
+    {
+     "code": "De6jwNpPOsn",
+     "author": "seoul_economic",
+     "x": 44.8,
+     "url": "https://www.instagram.com/reel/De6jwNpPOsn/",
+     "kind": "릴스"
+    },
+    {
+     "code": "DfE9VaIvcdG",
+     "author": "seoul_economic",
+     "x": 16.8,
+     "url": "https://www.instagram.com/reel/DfE9VaIvcdG/",
+     "kind": "릴스"
+    },
+    {
+     "code": "Df1ixT6y3FA",
+     "author": "molit.go.kr",
+     "x": 36.1,
+     "url": "https://www.instagram.com/reel/Df1ixT6y3FA/",
+     "kind": "릴스"
+    },
+    {
+     "code": "DfE0xbKnyCN",
+     "author": "ekke.now",
+     "x": 13.0,
+     "url": "https://www.instagram.com/p/DfE0xbKnyCN/",
+     "kind": "카드뉴스"
+    }
+   ],
+   "counter": [],
+   "test": {
+    "n": 12,
+    "right": 10,
+    "rate": 0.83,
+    "base_rate": 0.75,
+    "lift": 0.08,
+    "fixed": 2,
+    "broke": 1,
+    "status": "효과 없음"
+   }
+  },
+  {
    "name": "가운데 한 번 뒤집기",
    "kind": "공통",
    "what": "처음 연 흐름을 중간 장이나 중간 장면에서 한 번 반대로 뒤집어요(약점 → 그럼에도 남은 변수, 급락 → 바닥을 받치는 힘, 끝난 줄 알았는데 남은 단계). 5장 이상 카드나 40초 넘는 릴스에서 실제로 반대되는 사실이 있을 때만 써요.",
    "fit": "조건부",
-   "fit_why": "핫코노미 기본 장수(6~8장)와 맞지만, 실제로 반대되는 사실이 없는 사건에 억지로 넣으면 낚시가 돼요.",
-   "how": "4~5장째 제목을 '그런데'나 '반전은 여기서'로 시작하고, 배경을 한 번 밝게 하거나 노랑 띠를 넣어 흐름이 바뀌는 게 보이게 해요. 끝 장에는 '다음에 볼 시장 변수' 하나를 둬요.",
-   "example_hook": "모두 팔 때, 거꾸로 ○배 더 사들인 곳이 있었어요",
+   "fit_why": "'반전 이슈' 주제와 맞지만, 반대 사실이 없는데 억지로 뒤집으면 사실 왜곡이 돼요.",
+   "how": "6~8장 카드라면 4장이나 5장 제목을 '그런데'로 시작하고 반대 사실 하나를 노랑으로 강조해요. 끝 장은 다음에 볼 시장 변수 한 줄로 닫아요.",
+   "example_hook": "○○ 주가가 ○% 빠졌어요. 그런데 ○○는 오히려 늘었어요",
    "evidence": [
     {
      "code": "DfRucKOBT93",
@@ -764,13 +674,56 @@
    }
   },
   {
+   "name": "10초 그림 한 장 릴스, 설명은 캡션에",
+   "kind": "릴스",
+   "what": "당사자 장면이나 표지 그림 하나를 고정하고 그 위에 실제 발언 카드 한두 개만 얹어 10~20초 안에 끝내요. 소리 없이도 이해되게 하는 방식이고, 비교 글이 60초가 넘는 진행자 설명이나 컷이 많은 영상일 때만 판단에 써요.",
+   "fit": "조건부",
+   "fit_why": "큰 사진과 큰 글씨라는 핫코노미 화면과 잘 맞지만, 이미 알려진 큰 사건이어야 설명 없이 통해요.",
+   "how": "카드뉴스 표지 그림을 그대로 영상으로 쓰고, 발언 카드 하나가 들어왔다가 두 번째 카드로 바뀌며 끝나게 해요. 배경과 숫자는 캡션 첫 줄에 '결과 한 줄 → 항목'으로 적어요.",
+   "example_hook": "○○ 대표 복귀 다음 날, ○○가 남긴 한 줄",
+   "evidence": [
+    {
+     "code": "DgGc2w3EqzZ",
+     "author": "yahoofinance",
+     "x": 56.3,
+     "url": "https://www.instagram.com/reel/DgGc2w3EqzZ/",
+     "kind": "릴스"
+    },
+    {
+     "code": "DgFugcCE-FX",
+     "author": "yahoofinance",
+     "x": 20.0,
+     "url": "https://www.instagram.com/reel/DgFugcCE-FX/",
+     "kind": "릴스"
+    },
+    {
+     "code": "Df0n6AJhRM0",
+     "author": "theeconomist",
+     "x": 25.5,
+     "url": "https://www.instagram.com/reel/Df0n6AJhRM0/",
+     "kind": "릴스"
+    }
+   ],
+   "counter": [],
+   "test": {
+    "n": 10,
+    "right": 9,
+    "rate": 0.9,
+    "base_rate": 0.8,
+    "lift": 0.1,
+    "fixed": 1,
+    "broke": 0,
+    "status": "효과 없음"
+   }
+  },
+  {
    "name": "캡션은 숫자 달린 항목으로",
    "kind": "공통",
    "what": "그림이 정보를 다 담지 못할 때(장 수가 적거나 이미지에 글이 없을 때) 캡션을 '결과 한 줄 → 이모지로 나눈 항목마다 구체 숫자 하나' 순서로 써요. 카드에 내용이 충분한 여러 장짜리 글은 예외예요.",
    "fit": "조건부",
-   "fit_why": "핫코노미 카드는 보통 6~8장이라 해당이 적고, 10초 릴스나 1장짜리 속보처럼 그림이 짧을 때만 쓸모가 있어요.",
-   "how": "캡션 첫 줄에 결과 한 문장을 쓰고, 그 아래 3~4개 항목을 이모지로 시작해 항목마다 숫자 하나씩만 적어요. 마지막 줄에 출처를 적어요.",
-   "example_hook": "○○이 ○○ 인수를 마무리했어요",
+   "fit_why": "핫코노미 카드는 6~8장이라 대부분 예외지만, 릴스나 장 수가 적은 속보에서는 캡션이 정보를 맡아야 해요.",
+   "how": "릴스나 5장 이하 카드에서 캡션 첫 줄에 결과 한 문장을 쓰고, 그 아래 항목 서너 개에 숫자를 하나씩 달아요. 아직 확인되지 않은 사항은 '미공개' 항목으로 따로 적어요.",
+   "example_hook": "○○가 ○○를 발표했어요. 항목마다 숫자 하나씩 정리했어요",
    "evidence": [
     {
      "code": "DfTmGkcmWjf",
@@ -780,18 +733,18 @@
      "kind": "카드뉴스"
     },
     {
-     "code": "DfHl1uKD-wL",
-     "author": "cryptosrus",
-     "x": 105.5,
-     "url": "https://www.instagram.com/p/DfHl1uKD-wL/",
-     "kind": "카드뉴스"
-    },
-    {
      "code": "DeieMdcMQii",
      "author": "seoul_economic",
      "x": 131.8,
      "url": "https://www.instagram.com/reel/DeieMdcMQii/",
      "kind": "릴스"
+    },
+    {
+     "code": "DfHl1uKD-wL",
+     "author": "cryptosrus",
+     "x": 105.5,
+     "url": "https://www.instagram.com/p/DfHl1uKD-wL/",
+     "kind": "카드뉴스"
     }
    ],
    "counter": [],
@@ -807,13 +760,47 @@
    }
   },
   {
+   "name": "브랜드 로고를 얹은 밈 대화극",
+   "kind": "카드뉴스",
+   "what": "기업 로고나 인물 사진에 말풍선을 붙여 사건을 장마다 짧은 상황극('의심 → 추궁 → 거부 → 결론')으로 이어 가요. 비교 글이 정보 그래픽이나 설명형일 때 앞섰어요.",
+   "fit": "조건부",
+   "fit_why": "가볍게 퍼지기는 쉽지만, 뉴스를 전하는 해요체와 어두운 사진 뉴스형 화면과는 결이 다르고 합성 사진은 사실 오해를 부를 수 있어요.",
+   "how": "쓰더라도 실제 사진 위에 실제 발언을 옮긴 말풍선 하나만 얹고, 얼굴 합성이나 지어낸 대사는 넣지 않아요. 한 글에 한 장까지만 써요.",
+   "example_hook": "○○가 대량 주문을 거절하며 한 말",
+   "evidence": [
+    {
+     "code": "DeqV0csIPn0",
+     "author": "ekke.now",
+     "x": 10.4,
+     "url": "https://www.instagram.com/p/DeqV0csIPn0/",
+     "kind": "카드뉴스"
+    },
+    {
+     "code": "Dfod2JgIII6",
+     "author": "ekke.now",
+     "x": 14.9,
+     "url": "https://www.instagram.com/p/Dfod2JgIII6/",
+     "kind": "카드뉴스"
+    },
+    {
+     "code": "DgHzD_8ksk6",
+     "author": "bullstory1",
+     "x": 18.9,
+     "url": "https://www.instagram.com/p/DgHzD_8ksk6/",
+     "kind": "카드뉴스"
+    }
+   ],
+   "counter": [],
+   "test": null
+  },
+  {
    "name": "내 돈에 대입시키는 사연·계산",
    "kind": "공통",
    "what": "독자가 자기 돈이나 생활비를 넣어 볼 수 있는 질문(받을 수 있을까?)과 자격·금액 조건 상자를 붙여요. 사건 전달보다 개인의 돈 관리가 중심이에요.",
    "fit": "안 맞음",
-   "fit_why": "'내 돈에 무슨 일이 생기는지'는 자산백배 몫이라고 기준 문서에 정해져 있어요.",
-   "how": "핫코노미에서는 쓰지 않고 자산백배로 넘겨요. 같은 소재라도 핫코노미는 '무슨 일이 일어났는지'와 다음에 볼 시장 변수로 끝내요.",
-   "example_hook": "○○ 제도, 대상이 ○○만 명으로 넓어졌어요",
+   "fit_why": "근거는 탄탄하지만 '내 돈에 무슨 일이 생기는지'는 자산백배의 몫이라 핫코노미와 겹쳐요.",
+   "how": "핫코노미에서는 쓰지 않아요. 같은 소재라면 핫코노미는 '정부가 무엇을 바꿨는지' 사건으로만 전하고, 자격 상자와 신청법은 자산백배로 넘겨요.",
+   "example_hook": "정부가 ○○ 지원 기준을 바꿨어요",
    "evidence": [
     {
      "code": "Df1it3QCUmC",
@@ -841,47 +828,6 @@
      "author": "molit.go.kr",
      "x": 32.5,
      "url": "https://www.instagram.com/p/DgMq4ukmF0l/",
-     "kind": "카드뉴스"
-    },
-    {
-     "code": "DfW6bB8GYoQ",
-     "author": "decarolis_fx",
-     "x": 50.3,
-     "url": "https://www.instagram.com/reel/DfW6bB8GYoQ/",
-     "kind": "릴스"
-    }
-   ],
-   "counter": [],
-   "test": null
-  },
-  {
-   "name": "브랜드 로고를 얹은 밈 대화극",
-   "kind": "카드뉴스",
-   "what": "기업 로고나 인물 사진에 말풍선을 붙여 사건을 장마다 짧은 상황극('의심 → 추궁 → 거부 → 결론')으로 이어 가요. 비교 글이 정보 그래픽이나 설명형일 때 앞섰어요.",
-   "fit": "안 맞음",
-   "fit_why": "뉴스를 전하는 짧은 해요체와 어두운 사진 뉴스형 디자인에서 벗어나고, 인물 합성은 초상권과 사실 오인 위험이 있어요.",
-   "how": "핫코노미에서는 쓰지 않아요. 굳이 가져온다면 '장마다 한 흐름으로 이어지는 짧은 이야기 순서'만 빌리고, 말풍선과 합성은 빼요.",
-   "example_hook": "○○이 끝내 거래를 끊은 데는 이유가 있었어요",
-   "evidence": [
-    {
-     "code": "DeqV0csIPn0",
-     "author": "ekke.now",
-     "x": 10.4,
-     "url": "https://www.instagram.com/p/DeqV0csIPn0/",
-     "kind": "카드뉴스"
-    },
-    {
-     "code": "Dfod2JgIII6",
-     "author": "ekke.now",
-     "x": 14.9,
-     "url": "https://www.instagram.com/p/Dfod2JgIII6/",
-     "kind": "카드뉴스"
-    },
-    {
-     "code": "DgHzD_8ksk6",
-     "author": "bullstory1",
-     "x": 18.9,
-     "url": "https://www.instagram.com/p/DgHzD_8ksk6/",
      "kind": "카드뉴스"
     }
    ],
@@ -1079,7 +1025,7 @@
   {
    "code": "DgGE2hUCA5K",
    "author": "cryptosrus",
-   "x": 63.3,
+   "x": 63.8,
    "url": "https://www.instagram.com/reel/DgGE2hUCA5K/",
    "kind": "릴스",
    "metric": 50785,
@@ -1105,14 +1051,14 @@
   {
    "code": "DgGc2w3EqzZ",
    "author": "yahoofinance",
-   "x": 60.3,
+   "x": 56.3,
    "url": "https://www.instagram.com/reel/DgGc2w3EqzZ/",
    "kind": "릴스",
    "metric": 3537805,
    "topic": "엔비디아 CEO 복귀·주가",
    "ctrl": {
     "url": "https://www.instagram.com/reel/DgGiwFBHDoZ/",
-    "x": 0.7,
+    "x": 0.6,
     "metric": 39068
    },
    "hook_type": "인물 발언(머스크 트윗 인용) + 짧은 반전·말장난",
@@ -1550,35 +1496,9 @@
    "structure": "0~5초 유흥가 간판 현장과 \"심상치 않죠?\" 질문 → 5~13초 인덕원역 도착, 유흥가라는 설명, 사거리 소개 → 13~27초 지도·항공뷰로 위쪽 빈터, 아래쪽 유흥가, 아파트는 멀다는 딜레마 → 28~45초 \"그럼에도 희망\" 식으로 뒤집어 GTX-C, 인동선, 월곶판교선을 소개 → 끝에 \"쿼드러플 역세권\" 자막으로 마무리. 문제를 던지고 호재로 뒤집는 구조."
   },
   {
-   "code": "DgFugcCE-FX",
-   "author": "yahoofinance",
-   "x": 21.4,
-   "url": "https://www.instagram.com/reel/DgFugcCE-FX/",
-   "kind": "릴스",
-   "metric": 1254515,
-   "topic": "엔비디아 CEO 복귀",
-   "ctrl": {
-    "url": "https://www.instagram.com/reel/DgIV2JyDV3n/",
-    "x": 0.8,
-    "metric": 47864
-   },
-   "hook_type": "유명인 발언 인용(머스크 트윗 캡처) + 짧은 반전 선언(\"It is done\")",
-   "hook_hit": "첫 화면: 머스크와 젠슨 황이 무대 의자에 나란히 앉은 사진 위에 머스크의 X 게시물 캡처 \"It is done\"가 얹혀 있음. 캡션은 \"Elon Musk is pleased with Jensen Huang being brought back as Nvidia CEO.\"",
-   "differences": [
-    "뜬 글은 세계적으로 유명한 인물 2명이 한 화면에 나옴. 비교 글은 무명 스타트업 창업자로 보이는 인물과 웹사이트 화면이 나옴.",
-    "뜬 글의 화면 글은 트윗 한 줄(\"It is done\", \"The mistake has been corrected\")이고 설명이 없음. 비교 글은 자막이 2문장 이상이고 제품 설명(1,000개 단백질, AI 코치)이 길게 붙음.",
-    "뜬 글은 약 10초로 짧고 말이 없어 끝까지 보기 쉬움. 비교 글은 약 23초이고 대사와 자막을 읽어야 함.",
-    "뜬 글은 \"실수가 바로잡혔다\"는 결말로 끝나 궁금증이 풀림. 비교 글은 Theranos 농담 장면이 중심이고 핵심 맥락(Theranos 비교)을 캡션과 자막으로 따로 읽어야 함."
-   ],
-   "why": "머스크라는 이름과 엔비디아 CEO 복귀라는 큰 뉴스를 짧은 트윗 두 줄로 보여줘서 설명 없이도 바로 이해됐고, 10초라 끝까지 보기 쉬웠을 가능성이 있음. 다만 이는 가설이며 주제 자체의 힘이 상당히 큼.",
-   "topic_power": "높음",
-   "copyable": "유명인 트윗 한 줄을 화면 중앙 카드로 크게 띄우고, 두 번째 트윗으로 마무리하는 10초 구성. 말 없이 짧게 끝내는 포맷은 다른 계정도 가져다 쓸 수 있음. 다만 반응의 상당 부분은 머스크·엔비디아라는 소재에서 왔을 수 있음.",
-   "structure": "0~약 3초: 머스크·젠슨 황이 나란히 앉은 장면에 \"It is done\" 트윗. 중간: 두 사람이 일어서고 트윗 카드가 바뀌며 흐려지는 전환. 끝(약 10초): \"The mistake has been corrected\" 트윗으로 마무리. 대본은 비어 있어 말 없이 영상과 트윗 글만으로 진행됨. 컷 수는 0으로 표기됨."
-  },
-  {
    "code": "DfstS01F7O6",
    "author": "yahoofinance",
-   "x": 20.6,
+   "x": 20.7,
    "url": "https://www.instagram.com/p/DfstS01F7O6/",
    "kind": "카드뉴스",
    "metric": 57068,
@@ -1600,6 +1520,32 @@
    "topic_power": "높음",
    "copyable": "1장에 핵심 인물의 실제 게시물 캡처를 얹고 2장에서 한 줄 헤드라인과 색 라벨로 정리하는 2장 구성. 형식은 비교 글과 비슷하게 단순해서 형식 차이의 힘은 작아 보임. 주제 힘이 대부분일 가능성이 큼.",
    "structure": "1장: 머스크의 실제 X 게시물을 증거로 보여줌 / 2장: 같은 내용을 헤드라인으로 정리하고 머스크 사진과 \"BACKING HUANG\" 라벨을 붙임. 두 장 모두 같은 사실을 반복하고 배경 설명은 없음."
+  },
+  {
+   "code": "DgFugcCE-FX",
+   "author": "yahoofinance",
+   "x": 20.0,
+   "url": "https://www.instagram.com/reel/DgFugcCE-FX/",
+   "kind": "릴스",
+   "metric": 1254515,
+   "topic": "엔비디아 CEO 복귀",
+   "ctrl": {
+    "url": "https://www.instagram.com/reel/DgIV2JyDV3n/",
+    "x": 0.8,
+    "metric": 47864
+   },
+   "hook_type": "유명인 발언 인용(머스크 트윗 캡처) + 짧은 반전 선언(\"It is done\")",
+   "hook_hit": "첫 화면: 머스크와 젠슨 황이 무대 의자에 나란히 앉은 사진 위에 머스크의 X 게시물 캡처 \"It is done\"가 얹혀 있음. 캡션은 \"Elon Musk is pleased with Jensen Huang being brought back as Nvidia CEO.\"",
+   "differences": [
+    "뜬 글은 세계적으로 유명한 인물 2명이 한 화면에 나옴. 비교 글은 무명 스타트업 창업자로 보이는 인물과 웹사이트 화면이 나옴.",
+    "뜬 글의 화면 글은 트윗 한 줄(\"It is done\", \"The mistake has been corrected\")이고 설명이 없음. 비교 글은 자막이 2문장 이상이고 제품 설명(1,000개 단백질, AI 코치)이 길게 붙음.",
+    "뜬 글은 약 10초로 짧고 말이 없어 끝까지 보기 쉬움. 비교 글은 약 23초이고 대사와 자막을 읽어야 함.",
+    "뜬 글은 \"실수가 바로잡혔다\"는 결말로 끝나 궁금증이 풀림. 비교 글은 Theranos 농담 장면이 중심이고 핵심 맥락(Theranos 비교)을 캡션과 자막으로 따로 읽어야 함."
+   ],
+   "why": "머스크라는 이름과 엔비디아 CEO 복귀라는 큰 뉴스를 짧은 트윗 두 줄로 보여줘서 설명 없이도 바로 이해됐고, 10초라 끝까지 보기 쉬웠을 가능성이 있음. 다만 이는 가설이며 주제 자체의 힘이 상당히 큼.",
+   "topic_power": "높음",
+   "copyable": "유명인 트윗 한 줄을 화면 중앙 카드로 크게 띄우고, 두 번째 트윗으로 마무리하는 10초 구성. 말 없이 짧게 끝내는 포맷은 다른 계정도 가져다 쓸 수 있음. 다만 반응의 상당 부분은 머스크·엔비디아라는 소재에서 왔을 수 있음.",
+   "structure": "0~약 3초: 머스크·젠슨 황이 나란히 앉은 장면에 \"It is done\" 트윗. 중간: 두 사람이 일어서고 트윗 카드가 바뀌며 흐려지는 전환. 끝(약 10초): \"The mistake has been corrected\" 트윗으로 마무리. 대본은 비어 있어 말 없이 영상과 트윗 글만으로 진행됨. 컷 수는 0으로 표기됨."
   },
   {
    "code": "Df_2XjTI9Uq",
@@ -1681,33 +1627,6 @@
    "structure": "뜬 글(22초, 4컷): ①대통령 흐뭇한 표정 클로즈업, '웃는 이유?' 질문 → ②박수 치는 장면(이모지 박수) → ③에르도안 '감사합니다!' 한국어 발언(자막 말풍선) → ④양 정상 악수 + '형제의 나라다운 남다른 호흡과 협력'으로 마무리. 질문 던지고 답을 짧게 보여주는 구조. 비교 글(49초, 12컷): 문서 모션그래픽 인트로 → 국회 연설 장면 → 연설 발언 3원칙을 순서대로 자막 → '모두 함께 손잡고 힘있게' 마무리. 정보를 나열하는 구조."
   },
   {
-   "code": "DfgozPpD04a",
-   "author": "bloombergbusiness",
-   "x": 17.8,
-   "url": "https://www.instagram.com/reel/DfgozPpD04a/",
-   "kind": "릴스",
-   "metric": 3340822,
-   "topic": "엔비디아 CEO 스캔들",
-   "ctrl": {
-    "url": "https://www.instagram.com/reel/DfjJaoNhZXA/",
-    "x": 0.8,
-    "metric": 143843
-   },
-   "hook_type": "인물 발언 + 스캔들(유명 CEO 불륜·스파이 의혹, 대통령 반응)",
-   "hook_hit": "커버: 어두운 배경에 트럼프 얼굴 클로즈업과 큰 흰 글자 \"Trump calls Nvidia's Huang a 'fine person' after he admits affair\". 영상 첫 자막은 \"Nvidia is investigating Jensen Huang's relationship with a Chinese spy.\" 로, 첫 1초 안에 스캔들(중국 스파이 관계)이 나옴.",
-   "differences": [
-    "길이가 22초로 짧음. 비교 글은 83초로 약 4배 긺",
-    "첫 자막부터 '중국 스파이'라는 자극적인 사건어가 나옴. 비교 글은 '조정·재평가 얼마나 갈까'라는 일반 질문으로 시작",
-    "트럼프와 젠슨 황이라는 아주 유명한 두 인물이 걸려 있고, 커버 제목에 'admits affair'가 있음. 비교 글은 시티 CEO의 시장 의견",
-    "말하는 사람이 한 명이고 문장이 짧고 쉬움 ('fine person', 'Oh yeah, sure'). 비교 글은 진행자와 답변자가 번갈아 나오고 AI 인프라·리스크 관리·선거 등 긴 설명이 이어짐",
-    "커버가 검은 배경에 얼굴 크게와 흰 글자라 대비가 강함. 비교 글은 밝고 흐린 배경의 미소 사진"
-   ],
-   "why": "스캔들성이 강한 사건과 트럼프의 직접 발언이 22초 안에 결론까지 닿아, 끝까지 보기 쉬웠을 가능성이 있음. 다만 사건 자체의 화제성이 커서 형식 효과는 분리하기 어려움.",
-   "topic_power": "높음",
-   "copyable": "① 첫 자막에 사건의 핵심어를 바로 넣기 ② 20초대 짧은 질문→답 클립으로 끝내기 ③ 커버에 '누가 + 무슨 말 + 왜 놀라운지'를 한 문장 큰 글자로 쓰기 ④ 어두운 배경에 얼굴 클로즈업으로 대비 주기. 단 주제 힘이 커서 형식만으로 같은 결과를 기대하기는 어려움.",
-   "structure": "0~3초: 엔비디아가 젠슨 황의 중국 스파이 관계를 조사 중이라는 자막 → 3.6~5초: 기자가 트럼프에게 질문 → 7~9초: \"좋은 사람이지만 무슨 일인지는 모른다\" → 15~17초: \"대단한 일을 했다\"→ 17~22초: CEO 유임 질문에 \"그렇다, 물론\" 답하고 종료. 전체 22초, 질문→답이 한 번에 끝나는 짧은 문답."
-  },
-  {
    "code": "DgFxK1RCPn5",
    "author": "cnbc",
    "x": 17.8,
@@ -1758,6 +1677,33 @@
    "topic_power": "높음",
    "copyable": "글자 없이 인물 얼굴이 보이는 현장 사진 + 한 줄 속보 캡션 + 생중계 링크 유도. 다만 효과의 상당 부분은 주제 힘일 수 있음.",
    "structure": "뜬 글(2장): 1장 CEO 입장 현장 사진 → 2장 미소 짓는 인물(캡션상 사장으로 추정, 사진 속 확인 문구 없음) 사진. 캡션은 인물 도착 한 줄 + 생중계 링크 안내. / 비교 글(1장): 헤드라인 + 전광판 사진 한 장, 캡션은 지연·취소 수치 설명."
+  },
+  {
+   "code": "DfgozPpD04a",
+   "author": "bloombergbusiness",
+   "x": 17.2,
+   "url": "https://www.instagram.com/reel/DfgozPpD04a/",
+   "kind": "릴스",
+   "metric": 3340822,
+   "topic": "엔비디아 CEO 스캔들",
+   "ctrl": {
+    "url": "https://www.instagram.com/reel/DfjJaoNhZXA/",
+    "x": 0.7,
+    "metric": 143843
+   },
+   "hook_type": "인물 발언 + 스캔들(유명 CEO 불륜·스파이 의혹, 대통령 반응)",
+   "hook_hit": "커버: 어두운 배경에 트럼프 얼굴 클로즈업과 큰 흰 글자 \"Trump calls Nvidia's Huang a 'fine person' after he admits affair\". 영상 첫 자막은 \"Nvidia is investigating Jensen Huang's relationship with a Chinese spy.\" 로, 첫 1초 안에 스캔들(중국 스파이 관계)이 나옴.",
+   "differences": [
+    "길이가 22초로 짧음. 비교 글은 83초로 약 4배 긺",
+    "첫 자막부터 '중국 스파이'라는 자극적인 사건어가 나옴. 비교 글은 '조정·재평가 얼마나 갈까'라는 일반 질문으로 시작",
+    "트럼프와 젠슨 황이라는 아주 유명한 두 인물이 걸려 있고, 커버 제목에 'admits affair'가 있음. 비교 글은 시티 CEO의 시장 의견",
+    "말하는 사람이 한 명이고 문장이 짧고 쉬움 ('fine person', 'Oh yeah, sure'). 비교 글은 진행자와 답변자가 번갈아 나오고 AI 인프라·리스크 관리·선거 등 긴 설명이 이어짐",
+    "커버가 검은 배경에 얼굴 크게와 흰 글자라 대비가 강함. 비교 글은 밝고 흐린 배경의 미소 사진"
+   ],
+   "why": "스캔들성이 강한 사건과 트럼프의 직접 발언이 22초 안에 결론까지 닿아, 끝까지 보기 쉬웠을 가능성이 있음. 다만 사건 자체의 화제성이 커서 형식 효과는 분리하기 어려움.",
+   "topic_power": "높음",
+   "copyable": "① 첫 자막에 사건의 핵심어를 바로 넣기 ② 20초대 짧은 질문→답 클립으로 끝내기 ③ 커버에 '누가 + 무슨 말 + 왜 놀라운지'를 한 문장 큰 글자로 쓰기 ④ 어두운 배경에 얼굴 클로즈업으로 대비 주기. 단 주제 힘이 커서 형식만으로 같은 결과를 기대하기는 어려움.",
+   "structure": "0~3초: 엔비디아가 젠슨 황의 중국 스파이 관계를 조사 중이라는 자막 → 3.6~5초: 기자가 트럼프에게 질문 → 7~9초: \"좋은 사람이지만 무슨 일인지는 모른다\" → 15~17초: \"대단한 일을 했다\"→ 17~22초: CEO 유임 질문에 \"그렇다, 물론\" 답하고 종료. 전체 22초, 질문→답이 한 번에 끝나는 짧은 문답."
   },
   {
    "code": "DfE9VaIvcdG",
@@ -1865,31 +1811,30 @@
    "structure": "1장: 하수/고수 밈 대비와 제목으로 머스크의 영입 발언을 한 줄에 전달. 2장: 머스크와 젠슨 황 악수 합성 사진에 \"당근 빳따쥐 ㅋㅋ\" 말풍선을 달고, X 원글(\"Elon please hire Jensen\")과 머스크 답글(\"That would be an honor\")을 캡처에 한글 번역 자막을 달아 근거로 제시. 캡션: 머스크 답글 → 거취 논의 보도(WSJ·블룸버그·NYT, 주가 시간외 8% 하락) → 머스크가 탐내는 이유 순서."
   },
   {
-   "code": "Df11Ad-oxMo",
-   "author": "bloombergbusiness",
-   "x": 14.6,
-   "url": "https://www.instagram.com/reel/Df11Ad-oxMo/",
+   "code": "Dfql35mxFid",
+   "author": "ktv_kr",
+   "x": 14.5,
+   "url": "https://www.instagram.com/reel/Dfql35mxFid/",
    "kind": "릴스",
-   "metric": 2733380,
-   "topic": "기업 장애·서비스 중단",
+   "metric": 66042,
+   "topic": "삼성전자 현장 방문",
    "ctrl": {
-    "url": "https://www.instagram.com/reel/Df1ZkrSNrZ2/",
-    "x": 0.5,
-    "metric": 101386
+    "url": "https://www.instagram.com/reel/Dfq1Mf6hxJj/",
+    "x": 1.0,
+    "metric": 4530
    },
-   "hook_type": "인물 발언 인용 (대통령의 가벼운 반응 \"It's life\")",
-   "hook_hit": "커버는 트럼프 전신 사진 위에 'President Trump on recent outages: \"It's life\"'. 첫 말은 기자 질문 \"Have you spoken to any of the banks regarding the outage at Chase?\"이고, 4초쯤부터 트럼프가 직접 답한다.",
+   "hook_type": "궁금증 유발 인물 발언 + 장면 반전(대통령이 '쿵'한 그 말)",
+   "hook_hit": "첫 말 \"점심은 제가 한번 사겠습니다!\" (대통령 발언 자막, 0초). 커버는 \"이 대통령을 심쿵하게 만든 '그 말'\" + 말풍선 \"어멋…!\", \"이게 지금 무슨 상황?!\"",
    "differences": [
-    "뜬 글은 트럼프 본인의 육성 발언이 중심이고, 비교 글은 앵커 한 명이 규칙을 설명하는 내레이션이다.",
-    "뜬 글 커버에 따옴표 인용구 \"It's life\"가 있다. 이 한마디가 캡션 첫 줄에도 그대로 쓰였다. 비교 글 커버는 사건을 서술하는 헤드라인이다.",
-    "뜬 글은 질문과 답이 짧게 오가는 대화라서 문장 하나만 들어도 이해된다. 비교 글은 규정, 5개국, 30퍼센트 같은 정보가 길게 이어진다.",
-    "뜬 글은 Microsoft·FAA·United·Chase 장애라는 소비자가 겪은 사건과 '대통령의 태연한 반응'이 대비된다. 비교 글은 데이터센터 라이선스 같은 전문 정책 주제다.",
-    "컷 수는 3컷(뜬 글)과 17컷(비교 글)으로 다르다. 뜬 글은 컷이 적고 비교 글은 컷이 많지만, 컷이 적다는 점만으로 반응이 갈렸다고 단정하기는 어렵다."
+    "첫 말이 이재용 회장·대통령 사이의 구체적인 발언(점심 쏘겠다)이라 '그 말' 이 무엇인지 바로 확인하고 싶어짐. 비교 글은 날짜·기념일 설명으로 시작",
+    "17초 6컷의 짧은 길이. 비교 글은 84초 25컷의 긴 정책 요약",
+    "웃고 합장하는 표정, 예능식 말풍선·효과음 느낌의 편집으로 가볍고 친근한 톤. 비교 글은 낭독·회의 장면에 자막만 넣은 공식 보도 톤",
+    "정책·공약 나열 대신 식사 장면 하나의 일화에 집중. 대통령이 직접 밥값을 내겠다는 서민적 상황과 '맛있다·100점' 같은 결말이 있음"
    ],
-   "why": "대통령이 대형 장애를 두고 \"It's life\"라고 넘기는 짧고 논쟁적인 한마디가 커버와 캡션에서 먼저 보였고, 그 발언이 영상 안에서 바로 확인돼 반응을 끌었을 수 있다. 다만 같은 날 올라온 글이어서 인물의 화제성이 형식보다 더 크게 작용했을 가능성도 있다.",
-   "topic_power": "높음",
-   "copyable": "논쟁적인 인물 발언 한 줄을 따옴표로 커버 제목과 캡션 첫 줄에 쓰고, 영상 첫 구간에서 그 말이 나오게 한다. 영상 위에는 큰 자막과 날짜·장소 라벨을 붙인다. 다만 이 요소들이 반응을 만들었다고 단정할 수는 없다.",
-   "structure": "0~4초: 기자의 Chase 장애 질문과 트럼프의 짧은 답 / 8~18초: Microsoft·FAA·United·Chase 장애에 대해 \"It's life. 크고 힘이 있으면 이런 일이 생긴다\" / 19~35초: 도이치뱅크 세금 기록 유출, 추수감사절 여행 질문 / 36~48초: 엔비디아 안보 위원회 / 48~70초: 중국 문제로 상무·재무장관이 이견을 보였다는 질문과 답. 같은 질의응답 영상이 이어지는 구조로, 3컷으로 끝까지 간다."
+   "why": "궁금증을 일으키는 커버 질문과 첫 1초의 짧은 발언, 웃는 표정이 담긴 가벼운 일화가 짧은 길이 안에서 끝까지 보게 만들었을 가능성이 있음. 반면 비교 글은 정책 요약이라 첫 화면에서 끌리는 요소가 약했을 수 있음.",
+   "topic_power": "중간",
+   "copyable": "커버에 '그 말' 같은 질문형 제목과 말풍선을 넣고, 첫 1초에 핵심 발언 한 줄을 바로 틀기. 한 일화로 15~20초에 끝내기. 인물 표정이 크게 보이는 장면과 이모지·만화식 그래픽으로 가볍게 편집하기. 정책 설명 글에도 첫 줄을 날짜 설명이 아닌 발언·질문으로 시작하기.",
+   "structure": "커버 질문형 제목 → 0초 '점심은 제가 한번 사겠습니다' 발언 → 대통령 합장하며 웃는 반응 '어멋…!' → 둘러앉아 식사 '정겨운 식사 한 끼~' → 오찬 만족도 '100점' 칠판 이모지. 총 17초, 6컷으로 짧게 끝남."
   },
   {
    "code": "DfE0xbKnyCN",
