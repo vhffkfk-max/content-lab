@@ -66,25 +66,11 @@
   "slot": "오후(14~18시)",
   "kr_avg": 2.57,
   "kr_n": 40,
-  "foreign_avg": 2.81,
+  "foreign_avg": 2.82,
   "foreign_n": 41
  },
  {
   "rank": 6,
-  "topic": "빅테크",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.19,
-  "kr_n": 40,
-  "foreign_avg": 1.82,
-  "foreign_n": 60
- },
- {
-  "rank": 7,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -98,17 +84,31 @@
   "foreign_n": 199
  },
  {
-  "rank": 8,
-  "topic": "ETF·지수투자",
+  "rank": 7,
+  "topic": "빅테크",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
-  "title_idea": "[오늘] ETF·지수투자에 무슨 일이? 1분 요약",
+  "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.19,
+  "kr_n": 40,
+  "foreign_avg": 1.82,
+  "foreign_n": 60
+ },
+ {
+  "rank": 8,
+  "topic": "급락·변동성",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] 급락·변동성에 무슨 일이? 1분 요약",
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.09,
-  "kr_n": 56,
+  "kr_avg": 2.13,
+  "kr_n": 100,
   "foreign_avg": 1.95,
-  "foreign_n": 93
+  "foreign_n": 46
  }
 ]
