@@ -3,7 +3,7 @@
   "username": "gov_korea",
   "group": "형식",
   "key": "단일 이미지",
-  "avg": 1.42,
+  "avg": 1.43,
   "n": 55
  },
  {
@@ -73,7 +73,7 @@
   "username": "gov_korea",
   "group": "첫 문장",
   "key": "인용형",
-  "avg": 0.5,
+  "avg": 0.65,
   "n": 3
  },
  {
@@ -87,7 +87,7 @@
   "username": "gov_korea",
   "group": "시간대",
   "key": "오후(14~18시)",
-  "avg": 1.37,
+  "avg": 1.38,
   "n": 29
  },
  {
@@ -129,7 +129,7 @@
   "username": "gov_korea",
   "group": "요일",
   "key": "월",
-  "avg": 1.3,
+  "avg": 1.34,
   "n": 10
  },
  {
@@ -171,8 +171,8 @@
   "username": "overheardonwallstreet",
   "group": "형식",
   "key": "캐러셀(카드뉴스)",
-  "avg": 2.4,
-  "n": 21
+  "avg": 2.51,
+  "n": 20
  },
  {
   "username": "overheardonwallstreet",
@@ -192,8 +192,8 @@
   "username": "overheardonwallstreet",
   "group": "첫 문장",
   "key": "질문형",
-  "avg": 0.64,
-  "n": 6
+  "avg": 0.71,
+  "n": 5
  },
  {
   "username": "overheardonwallstreet",
@@ -220,8 +220,8 @@
   "username": "overheardonwallstreet",
   "group": "시간대",
   "key": "새벽(0~6시)",
-  "avg": 1.82,
-  "n": 29
+  "avg": 1.87,
+  "n": 28
  },
  {
   "username": "overheardonwallstreet",
@@ -241,8 +241,8 @@
   "username": "overheardonwallstreet",
   "group": "요일",
   "key": "금",
-  "avg": 1.03,
-  "n": 13
+  "avg": 1.09,
+  "n": 12
  },
  {
   "username": "overheardonwallstreet",
@@ -983,14 +983,14 @@
   "username": "bitcoinmagazine",
   "group": "첫 문장",
   "key": "숫자 강조형",
-  "avg": 1.13,
+  "avg": 1.14,
   "n": 14
  },
  {
   "username": "bitcoinmagazine",
   "group": "시간대",
   "key": "새벽(0~6시)",
-  "avg": 0.8,
+  "avg": 0.81,
   "n": 21
  },
  {
@@ -1064,6 +1064,118 @@
   "n": 2
  },
  {
+  "username": "toss.im",
+  "group": "형식",
+  "key": "캐러셀(카드뉴스)",
+  "avg": 1.42,
+  "n": 23
+ },
+ {
+  "username": "toss.im",
+  "group": "형식",
+  "key": "릴스",
+  "avg": 1.49,
+  "n": 7
+ },
+ {
+  "username": "toss.im",
+  "group": "형식",
+  "key": "단일 이미지",
+  "avg": 0.3,
+  "n": 2
+ },
+ {
+  "username": "toss.im",
+  "group": "첫 문장",
+  "key": "짧은 한 줄",
+  "avg": 1.03,
+  "n": 10
+ },
+ {
+  "username": "toss.im",
+  "group": "첫 문장",
+  "key": "일반 서술형",
+  "avg": 1.01,
+  "n": 11
+ },
+ {
+  "username": "toss.im",
+  "group": "첫 문장",
+  "key": "질문형",
+  "avg": 3.0,
+  "n": 5
+ },
+ {
+  "username": "toss.im",
+  "group": "첫 문장",
+  "key": "숫자·리스트형",
+  "avg": 2.94,
+  "n": 2
+ },
+ {
+  "username": "toss.im",
+  "group": "첫 문장",
+  "key": "속보·뉴스형",
+  "avg": 0.3,
+  "n": 2
+ },
+ {
+  "username": "toss.im",
+  "group": "시간대",
+  "key": "저녁(18~21시)",
+  "avg": 1.32,
+  "n": 27
+ },
+ {
+  "username": "toss.im",
+  "group": "시간대",
+  "key": "오후(14~18시)",
+  "avg": 2.12,
+  "n": 2
+ },
+ {
+  "username": "toss.im",
+  "group": "요일",
+  "key": "월",
+  "avg": 1.52,
+  "n": 5
+ },
+ {
+  "username": "toss.im",
+  "group": "요일",
+  "key": "금",
+  "avg": 1.96,
+  "n": 8
+ },
+ {
+  "username": "toss.im",
+  "group": "요일",
+  "key": "목",
+  "avg": 0.78,
+  "n": 6
+ },
+ {
+  "username": "toss.im",
+  "group": "요일",
+  "key": "화",
+  "avg": 0.53,
+  "n": 5
+ },
+ {
+  "username": "toss.im",
+  "group": "요일",
+  "key": "수",
+  "avg": 1.93,
+  "n": 6
+ },
+ {
+  "username": "toss.im",
+  "group": "주제",
+  "key": "AI·반도체",
+  "avg": 0.97,
+  "n": 2
+ },
+ {
   "username": "nhinvest_official",
   "group": "형식",
   "key": "단일 이미지",
@@ -1118,118 +1230,6 @@
   "key": "ETF·지수투자",
   "avg": 0.33,
   "n": 8
- },
- {
-  "username": "toss.im",
-  "group": "형식",
-  "key": "캐러셀(카드뉴스)",
-  "avg": 1.45,
-  "n": 23
- },
- {
-  "username": "toss.im",
-  "group": "형식",
-  "key": "릴스",
-  "avg": 1.5,
-  "n": 7
- },
- {
-  "username": "toss.im",
-  "group": "형식",
-  "key": "단일 이미지",
-  "avg": 0.3,
-  "n": 2
- },
- {
-  "username": "toss.im",
-  "group": "첫 문장",
-  "key": "짧은 한 줄",
-  "avg": 1.03,
-  "n": 10
- },
- {
-  "username": "toss.im",
-  "group": "첫 문장",
-  "key": "일반 서술형",
-  "avg": 1.04,
-  "n": 11
- },
- {
-  "username": "toss.im",
-  "group": "첫 문장",
-  "key": "질문형",
-  "avg": 3.07,
-  "n": 5
- },
- {
-  "username": "toss.im",
-  "group": "첫 문장",
-  "key": "숫자·리스트형",
-  "avg": 3.01,
-  "n": 2
- },
- {
-  "username": "toss.im",
-  "group": "첫 문장",
-  "key": "속보·뉴스형",
-  "avg": 0.3,
-  "n": 2
- },
- {
-  "username": "toss.im",
-  "group": "시간대",
-  "key": "저녁(18~21시)",
-  "avg": 1.34,
-  "n": 27
- },
- {
-  "username": "toss.im",
-  "group": "시간대",
-  "key": "오후(14~18시)",
-  "avg": 2.17,
-  "n": 2
- },
- {
-  "username": "toss.im",
-  "group": "요일",
-  "key": "월",
-  "avg": 1.51,
-  "n": 5
- },
- {
-  "username": "toss.im",
-  "group": "요일",
-  "key": "금",
-  "avg": 2.01,
-  "n": 8
- },
- {
-  "username": "toss.im",
-  "group": "요일",
-  "key": "목",
-  "avg": 0.8,
-  "n": 6
- },
- {
-  "username": "toss.im",
-  "group": "요일",
-  "key": "화",
-  "avg": 0.55,
-  "n": 5
- },
- {
-  "username": "toss.im",
-  "group": "요일",
-  "key": "수",
-  "avg": 1.98,
-  "n": 6
- },
- {
-  "username": "toss.im",
-  "group": "주제",
-  "key": "AI·반도체",
-  "avg": 0.99,
-  "n": 2
  },
  {
   "username": "ktv_kr",
@@ -1491,188 +1491,6 @@
   "n": 2
  },
  {
-  "username": "morningbrew",
-  "group": "형식",
-  "key": "캐러셀(카드뉴스)",
-  "avg": 1.36,
-  "n": 51
- },
- {
-  "username": "morningbrew",
-  "group": "형식",
-  "key": "단일 이미지",
-  "avg": 0.87,
-  "n": 22
- },
- {
-  "username": "morningbrew",
-  "group": "형식",
-  "key": "릴스",
-  "avg": 1.67,
-  "n": 23
- },
- {
-  "username": "morningbrew",
-  "group": "첫 문장",
-  "key": "일반 서술형",
-  "avg": 1.26,
-  "n": 72
- },
- {
-  "username": "morningbrew",
-  "group": "첫 문장",
-  "key": "정리·요약형",
-  "avg": 2.75,
-  "n": 2
- },
- {
-  "username": "morningbrew",
-  "group": "첫 문장",
-  "key": "질문형",
-  "avg": 1.56,
-  "n": 14
- },
- {
-  "username": "morningbrew",
-  "group": "첫 문장",
-  "key": "경고·실수형",
-  "avg": 0.34,
-  "n": 2
- },
- {
-  "username": "morningbrew",
-  "group": "첫 문장",
-  "key": "짧은 한 줄",
-  "avg": 1.77,
-  "n": 3
- },
- {
-  "username": "morningbrew",
-  "group": "첫 문장",
-  "key": "1인칭 경험형",
-  "avg": 1.25,
-  "n": 2
- },
- {
-  "username": "morningbrew",
-  "group": "시간대",
-  "key": "아침(6~9시)",
-  "avg": 1.23,
-  "n": 25
- },
- {
-  "username": "morningbrew",
-  "group": "시간대",
-  "key": "새벽(0~6시)",
-  "avg": 1.41,
-  "n": 42
- },
- {
-  "username": "morningbrew",
-  "group": "시간대",
-  "key": "오전(9~12시)",
-  "avg": 1.17,
-  "n": 24
- },
- {
-  "username": "morningbrew",
-  "group": "시간대",
-  "key": "밤(21~24시)",
-  "avg": 1.77,
-  "n": 5
- },
- {
-  "username": "morningbrew",
-  "group": "요일",
-  "key": "월",
-  "avg": 1.75,
-  "n": 9
- },
- {
-  "username": "morningbrew",
-  "group": "요일",
-  "key": "일",
-  "avg": 0.68,
-  "n": 4
- },
- {
-  "username": "morningbrew",
-  "group": "요일",
-  "key": "토",
-  "avg": 1.32,
-  "n": 21
- },
- {
-  "username": "morningbrew",
-  "group": "요일",
-  "key": "화",
-  "avg": 1.25,
-  "n": 19
- },
- {
-  "username": "morningbrew",
-  "group": "요일",
-  "key": "수",
-  "avg": 1.2,
-  "n": 20
- },
- {
-  "username": "morningbrew",
-  "group": "요일",
-  "key": "목",
-  "avg": 1.38,
-  "n": 13
- },
- {
-  "username": "morningbrew",
-  "group": "요일",
-  "key": "금",
-  "avg": 1.49,
-  "n": 10
- },
- {
-  "username": "morningbrew",
-  "group": "주제",
-  "key": "AI·반도체",
-  "avg": 1.42,
-  "n": 31
- },
- {
-  "username": "morningbrew",
-  "group": "주제",
-  "key": "급락·변동성",
-  "avg": 1.36,
-  "n": 3
- },
- {
-  "username": "morningbrew",
-  "group": "주제",
-  "key": "테슬라",
-  "avg": 1.23,
-  "n": 3
- },
- {
-  "username": "morningbrew",
-  "group": "주제",
-  "key": "ETF·지수투자",
-  "avg": 2.17,
-  "n": 2
- },
- {
-  "username": "morningbrew",
-  "group": "주제",
-  "key": "정치·관세",
-  "avg": 1.72,
-  "n": 3
- },
- {
-  "username": "morningbrew",
-  "group": "주제",
-  "key": "빅테크",
-  "avg": 0.85,
-  "n": 4
- },
- {
   "username": "theassembly_kr",
   "group": "형식",
   "key": "릴스",
@@ -1832,6 +1650,188 @@
   "key": "국내 대형주",
   "avg": 0.61,
   "n": 3
+ },
+ {
+  "username": "morningbrew",
+  "group": "형식",
+  "key": "캐러셀(카드뉴스)",
+  "avg": 1.34,
+  "n": 49
+ },
+ {
+  "username": "morningbrew",
+  "group": "형식",
+  "key": "단일 이미지",
+  "avg": 0.88,
+  "n": 22
+ },
+ {
+  "username": "morningbrew",
+  "group": "형식",
+  "key": "릴스",
+  "avg": 1.69,
+  "n": 23
+ },
+ {
+  "username": "morningbrew",
+  "group": "첫 문장",
+  "key": "일반 서술형",
+  "avg": 1.28,
+  "n": 72
+ },
+ {
+  "username": "morningbrew",
+  "group": "첫 문장",
+  "key": "정리·요약형",
+  "avg": 2.79,
+  "n": 2
+ },
+ {
+  "username": "morningbrew",
+  "group": "첫 문장",
+  "key": "질문형",
+  "avg": 1.44,
+  "n": 12
+ },
+ {
+  "username": "morningbrew",
+  "group": "첫 문장",
+  "key": "경고·실수형",
+  "avg": 0.34,
+  "n": 2
+ },
+ {
+  "username": "morningbrew",
+  "group": "첫 문장",
+  "key": "짧은 한 줄",
+  "avg": 1.8,
+  "n": 3
+ },
+ {
+  "username": "morningbrew",
+  "group": "첫 문장",
+  "key": "1인칭 경험형",
+  "avg": 1.27,
+  "n": 2
+ },
+ {
+  "username": "morningbrew",
+  "group": "시간대",
+  "key": "아침(6~9시)",
+  "avg": 1.26,
+  "n": 25
+ },
+ {
+  "username": "morningbrew",
+  "group": "시간대",
+  "key": "새벽(0~6시)",
+  "avg": 1.4,
+  "n": 41
+ },
+ {
+  "username": "morningbrew",
+  "group": "시간대",
+  "key": "오전(9~12시)",
+  "avg": 1.19,
+  "n": 24
+ },
+ {
+  "username": "morningbrew",
+  "group": "시간대",
+  "key": "밤(21~24시)",
+  "avg": 1.66,
+  "n": 4
+ },
+ {
+  "username": "morningbrew",
+  "group": "요일",
+  "key": "월",
+  "avg": 1.72,
+  "n": 8
+ },
+ {
+  "username": "morningbrew",
+  "group": "요일",
+  "key": "일",
+  "avg": 0.69,
+  "n": 4
+ },
+ {
+  "username": "morningbrew",
+  "group": "요일",
+  "key": "토",
+  "avg": 1.34,
+  "n": 21
+ },
+ {
+  "username": "morningbrew",
+  "group": "요일",
+  "key": "화",
+  "avg": 1.2,
+  "n": 18
+ },
+ {
+  "username": "morningbrew",
+  "group": "요일",
+  "key": "수",
+  "avg": 1.22,
+  "n": 20
+ },
+ {
+  "username": "morningbrew",
+  "group": "요일",
+  "key": "목",
+  "avg": 1.4,
+  "n": 13
+ },
+ {
+  "username": "morningbrew",
+  "group": "요일",
+  "key": "금",
+  "avg": 1.51,
+  "n": 10
+ },
+ {
+  "username": "morningbrew",
+  "group": "주제",
+  "key": "AI·반도체",
+  "avg": 1.38,
+  "n": 29
+ },
+ {
+  "username": "morningbrew",
+  "group": "주제",
+  "key": "급락·변동성",
+  "avg": 1.39,
+  "n": 3
+ },
+ {
+  "username": "morningbrew",
+  "group": "주제",
+  "key": "테슬라",
+  "avg": 1.26,
+  "n": 3
+ },
+ {
+  "username": "morningbrew",
+  "group": "주제",
+  "key": "ETF·지수투자",
+  "avg": 2.21,
+  "n": 2
+ },
+ {
+  "username": "morningbrew",
+  "group": "주제",
+  "key": "정치·관세",
+  "avg": 1.74,
+  "n": 3
+ },
+ {
+  "username": "morningbrew",
+  "group": "주제",
+  "key": "빅테크",
+  "avg": 0.86,
+  "n": 4
  },
  {
   "username": "moneyletter",
@@ -2054,7 +2054,7 @@
   "username": "kma_skylove",
   "group": "첫 문장",
   "key": "짧은 한 줄",
-  "avg": 1.34,
+  "avg": 1.35,
   "n": 11
  },
  {
@@ -2096,7 +2096,7 @@
   "username": "kma_skylove",
   "group": "시간대",
   "key": "오후(14~18시)",
-  "avg": 1.64,
+  "avg": 1.65,
   "n": 22
  },
  {
@@ -2166,7 +2166,7 @@
   "username": "kma_skylove",
   "group": "요일",
   "key": "월",
-  "avg": 1.38,
+  "avg": 1.39,
   "n": 9
  },
  {
@@ -2621,8 +2621,8 @@
   "username": "yahoofinance",
   "group": "형식",
   "key": "캐러셀(카드뉴스)",
-  "avg": 2.22,
-  "n": 122
+  "avg": 2.18,
+  "n": 120
  },
  {
   "username": "yahoofinance",
@@ -2635,14 +2635,14 @@
   "username": "yahoofinance",
   "group": "첫 문장",
   "key": "일반 서술형",
-  "avg": 1.93,
-  "n": 160
+  "avg": 1.89,
+  "n": 158
  },
  {
   "username": "yahoofinance",
   "group": "첫 문장",
   "key": "숫자 강조형",
-  "avg": 1.61,
+  "avg": 1.62,
   "n": 20
  },
  {
@@ -2663,119 +2663,119 @@
   "username": "yahoofinance",
   "group": "첫 문장",
   "key": "속보·뉴스형",
-  "avg": 4.59,
+  "avg": 4.63,
   "n": 3
  },
  {
   "username": "yahoofinance",
   "group": "첫 문장",
   "key": "경고·실수형",
-  "avg": 2.34,
+  "avg": 2.36,
   "n": 3
  },
  {
   "username": "yahoofinance",
   "group": "시간대",
   "key": "아침(6~9시)",
-  "avg": 2.2,
+  "avg": 2.21,
   "n": 57
  },
  {
   "username": "yahoofinance",
   "group": "시간대",
   "key": "새벽(0~6시)",
-  "avg": 1.73,
-  "n": 102
+  "avg": 1.67,
+  "n": 101
  },
  {
   "username": "yahoofinance",
   "group": "시간대",
   "key": "오전(9~12시)",
-  "avg": 1.33,
+  "avg": 1.35,
   "n": 19
  },
  {
   "username": "yahoofinance",
   "group": "시간대",
   "key": "밤(21~24시)",
-  "avg": 1.42,
-  "n": 30
+  "avg": 1.36,
+  "n": 29
  },
  {
   "username": "yahoofinance",
   "group": "요일",
   "key": "월",
-  "avg": 2.93,
-  "n": 10
+  "avg": 2.9,
+  "n": 9
  },
  {
   "username": "yahoofinance",
   "group": "요일",
   "key": "일",
-  "avg": 0.72,
+  "avg": 0.73,
   "n": 2
  },
  {
   "username": "yahoofinance",
   "group": "요일",
   "key": "토",
-  "avg": 1.55,
+  "avg": 1.56,
   "n": 43
  },
  {
   "username": "yahoofinance",
   "group": "요일",
   "key": "화",
-  "avg": 2.28,
-  "n": 39
+  "avg": 2.14,
+  "n": 38
  },
  {
   "username": "yahoofinance",
   "group": "요일",
   "key": "수",
-  "avg": 1.52,
+  "avg": 1.53,
   "n": 36
  },
  {
   "username": "yahoofinance",
   "group": "요일",
   "key": "목",
-  "avg": 1.5,
+  "avg": 1.51,
   "n": 39
  },
  {
   "username": "yahoofinance",
   "group": "요일",
   "key": "금",
-  "avg": 1.85,
+  "avg": 1.86,
   "n": 40
  },
  {
   "username": "yahoofinance",
   "group": "주제",
   "key": "AI·반도체",
-  "avg": 2.34,
-  "n": 94
+  "avg": 2.35,
+  "n": 93
  },
  {
   "username": "yahoofinance",
   "group": "주제",
   "key": "빅테크",
-  "avg": 1.76,
+  "avg": 1.77,
   "n": 8
  },
  {
   "username": "yahoofinance",
   "group": "주제",
   "key": "정치·관세",
-  "avg": 1.93,
+  "avg": 1.94,
   "n": 13
  },
  {
   "username": "yahoofinance",
   "group": "주제",
   "key": "테슬라",
-  "avg": 3.8,
+  "avg": 3.81,
   "n": 13
  },
  {
@@ -2789,7 +2789,7 @@
   "username": "yahoofinance",
   "group": "주제",
   "key": "실적발표",
-  "avg": 2.62,
+  "avg": 2.63,
   "n": 4
  },
  {
@@ -2797,27 +2797,6 @@
   "group": "주제",
   "key": "급락·변동성",
   "avg": 1.46,
-  "n": 2
- },
- {
-  "username": "hibi_heebee",
-  "group": "형식",
-  "key": "캐러셀(카드뉴스)",
-  "avg": 0.45,
-  "n": 3
- },
- {
-  "username": "hibi_heebee",
-  "group": "첫 문장",
-  "key": "일반 서술형",
-  "avg": 0.21,
-  "n": 2
- },
- {
-  "username": "hibi_heebee",
-  "group": "시간대",
-  "key": "밤(21~24시)",
-  "avg": 0.58,
   "n": 2
  },
  {
@@ -2986,6 +2965,34 @@
   "group": "첫 문장",
   "key": "일반 서술형",
   "avg": 1.0,
+  "n": 2
+ },
+ {
+  "username": "hibi_heebee",
+  "group": "형식",
+  "key": "캐러셀(카드뉴스)",
+  "avg": 0.39,
+  "n": 4
+ },
+ {
+  "username": "hibi_heebee",
+  "group": "첫 문장",
+  "key": "일반 서술형",
+  "avg": 0.2,
+  "n": 3
+ },
+ {
+  "username": "hibi_heebee",
+  "group": "시간대",
+  "key": "밤(21~24시)",
+  "avg": 0.59,
+  "n": 2
+ },
+ {
+  "username": "hibi_heebee",
+  "group": "시간대",
+  "key": "저녁(18~21시)",
+  "avg": 0.18,
   "n": 2
  },
  {
@@ -3461,7 +3468,7 @@
   "username": "chosunbiz",
   "group": "요일",
   "key": "월",
-  "avg": 1.94,
+  "avg": 1.95,
   "n": 29
  },
  {
@@ -3545,7 +3552,7 @@
   "username": "fsskorea",
   "group": "형식",
   "key": "캐러셀(카드뉴스)",
-  "avg": 1.03,
+  "avg": 1.06,
   "n": 15
  },
  {
@@ -3566,7 +3573,7 @@
   "username": "fsskorea",
   "group": "첫 문장",
   "key": "일반 서술형",
-  "avg": 1.04,
+  "avg": 1.05,
   "n": 23
  },
  {
@@ -3601,7 +3608,7 @@
   "username": "fsskorea",
   "group": "시간대",
   "key": "저녁(18~21시)",
-  "avg": 1.31,
+  "avg": 1.4,
   "n": 4
  },
  {
@@ -3629,7 +3636,7 @@
   "username": "fsskorea",
   "group": "요일",
   "key": "월",
-  "avg": 1.42,
+  "avg": 1.51,
   "n": 4
  },
  {
@@ -3657,8 +3664,155 @@
   "username": "fsskorea",
   "group": "주제",
   "key": "AI·반도체",
-  "avg": 1.15,
+  "avg": 1.19,
   "n": 9
+ },
+ {
+  "username": "wsj",
+  "group": "형식",
+  "key": "릴스",
+  "avg": 1.44,
+  "n": 39
+ },
+ {
+  "username": "wsj",
+  "group": "형식",
+  "key": "캐러셀(카드뉴스)",
+  "avg": 1.42,
+  "n": 31
+ },
+ {
+  "username": "wsj",
+  "group": "형식",
+  "key": "단일 이미지",
+  "avg": 1.46,
+  "n": 12
+ },
+ {
+  "username": "wsj",
+  "group": "첫 문장",
+  "key": "일반 서술형",
+  "avg": 1.44,
+  "n": 72
+ },
+ {
+  "username": "wsj",
+  "group": "첫 문장",
+  "key": "경고·실수형",
+  "avg": 0.73,
+  "n": 3
+ },
+ {
+  "username": "wsj",
+  "group": "첫 문장",
+  "key": "숫자 강조형",
+  "avg": 1.73,
+  "n": 7
+ },
+ {
+  "username": "wsj",
+  "group": "시간대",
+  "key": "밤(21~24시)",
+  "avg": 1.43,
+  "n": 10
+ },
+ {
+  "username": "wsj",
+  "group": "시간대",
+  "key": "오전(9~12시)",
+  "avg": 1.23,
+  "n": 15
+ },
+ {
+  "username": "wsj",
+  "group": "시간대",
+  "key": "아침(6~9시)",
+  "avg": 1.77,
+  "n": 17
+ },
+ {
+  "username": "wsj",
+  "group": "시간대",
+  "key": "새벽(0~6시)",
+  "avg": 1.45,
+  "n": 36
+ },
+ {
+  "username": "wsj",
+  "group": "시간대",
+  "key": "저녁(18~21시)",
+  "avg": 0.66,
+  "n": 2
+ },
+ {
+  "username": "wsj",
+  "group": "시간대",
+  "key": "점심(12~14시)",
+  "avg": 0.74,
+  "n": 2
+ },
+ {
+  "username": "wsj",
+  "group": "요일",
+  "key": "월",
+  "avg": 1.1,
+  "n": 13
+ },
+ {
+  "username": "wsj",
+  "group": "요일",
+  "key": "일",
+  "avg": 1.69,
+  "n": 16
+ },
+ {
+  "username": "wsj",
+  "group": "요일",
+  "key": "토",
+  "avg": 1.46,
+  "n": 10
+ },
+ {
+  "username": "wsj",
+  "group": "요일",
+  "key": "화",
+  "avg": 1.58,
+  "n": 10
+ },
+ {
+  "username": "wsj",
+  "group": "요일",
+  "key": "수",
+  "avg": 1.02,
+  "n": 8
+ },
+ {
+  "username": "wsj",
+  "group": "요일",
+  "key": "목",
+  "avg": 1.54,
+  "n": 13
+ },
+ {
+  "username": "wsj",
+  "group": "요일",
+  "key": "금",
+  "avg": 1.51,
+  "n": 12
+ },
+ {
+  "username": "wsj",
+  "group": "주제",
+  "key": "AI·반도체",
+  "avg": 2.28,
+  "n": 13
+ },
+ {
+  "username": "wsj",
+  "group": "주제",
+  "key": "정치·관세",
+  "avg": 1.3,
+  "n": 6
  },
  {
   "username": "upbit_official",
@@ -4324,153 +4478,6 @@
   "key": "AI·반도체",
   "avg": 0.67,
   "n": 2
- },
- {
-  "username": "wsj",
-  "group": "형식",
-  "key": "릴스",
-  "avg": 1.46,
-  "n": 39
- },
- {
-  "username": "wsj",
-  "group": "형식",
-  "key": "캐러셀(카드뉴스)",
-  "avg": 1.46,
-  "n": 31
- },
- {
-  "username": "wsj",
-  "group": "형식",
-  "key": "단일 이미지",
-  "avg": 1.48,
-  "n": 12
- },
- {
-  "username": "wsj",
-  "group": "첫 문장",
-  "key": "일반 서술형",
-  "avg": 1.47,
-  "n": 72
- },
- {
-  "username": "wsj",
-  "group": "첫 문장",
-  "key": "경고·실수형",
-  "avg": 0.75,
-  "n": 3
- },
- {
-  "username": "wsj",
-  "group": "첫 문장",
-  "key": "숫자 강조형",
-  "avg": 1.77,
-  "n": 7
- },
- {
-  "username": "wsj",
-  "group": "시간대",
-  "key": "밤(21~24시)",
-  "avg": 1.47,
-  "n": 10
- },
- {
-  "username": "wsj",
-  "group": "시간대",
-  "key": "오전(9~12시)",
-  "avg": 1.26,
-  "n": 15
- },
- {
-  "username": "wsj",
-  "group": "시간대",
-  "key": "아침(6~9시)",
-  "avg": 1.8,
-  "n": 17
- },
- {
-  "username": "wsj",
-  "group": "시간대",
-  "key": "새벽(0~6시)",
-  "avg": 1.48,
-  "n": 36
- },
- {
-  "username": "wsj",
-  "group": "시간대",
-  "key": "저녁(18~21시)",
-  "avg": 0.68,
-  "n": 2
- },
- {
-  "username": "wsj",
-  "group": "시간대",
-  "key": "점심(12~14시)",
-  "avg": 0.63,
-  "n": 2
- },
- {
-  "username": "wsj",
-  "group": "요일",
-  "key": "월",
-  "avg": 1.07,
-  "n": 13
- },
- {
-  "username": "wsj",
-  "group": "요일",
-  "key": "일",
-  "avg": 1.73,
-  "n": 16
- },
- {
-  "username": "wsj",
-  "group": "요일",
-  "key": "토",
-  "avg": 1.49,
-  "n": 10
- },
- {
-  "username": "wsj",
-  "group": "요일",
-  "key": "화",
-  "avg": 1.62,
-  "n": 10
- },
- {
-  "username": "wsj",
-  "group": "요일",
-  "key": "수",
-  "avg": 1.05,
-  "n": 8
- },
- {
-  "username": "wsj",
-  "group": "요일",
-  "key": "목",
-  "avg": 1.58,
-  "n": 13
- },
- {
-  "username": "wsj",
-  "group": "요일",
-  "key": "금",
-  "avg": 1.55,
-  "n": 12
- },
- {
-  "username": "wsj",
-  "group": "주제",
-  "key": "AI·반도체",
-  "avg": 2.34,
-  "n": 13
- },
- {
-  "username": "wsj",
-  "group": "주제",
-  "key": "정치·관세",
-  "avg": 1.33,
-  "n": 6
  },
  {
   "username": "nyse",
@@ -5323,14 +5330,14 @@
   "username": "bloombergbusiness",
   "group": "형식",
   "key": "단일 이미지",
-  "avg": 1.67,
+  "avg": 1.68,
   "n": 155
  },
  {
   "username": "bloombergbusiness",
   "group": "형식",
   "key": "릴스",
-  "avg": 1.81,
+  "avg": 1.82,
   "n": 57
  },
  {
@@ -5344,15 +5351,15 @@
   "username": "bloombergbusiness",
   "group": "첫 문장",
   "key": "일반 서술형",
-  "avg": 1.6,
-  "n": 173
+  "avg": 1.62,
+  "n": 174
  },
  {
   "username": "bloombergbusiness",
   "group": "첫 문장",
   "key": "숫자 강조형",
-  "avg": 2.0,
-  "n": 22
+  "avg": 1.94,
+  "n": 21
  },
  {
   "username": "bloombergbusiness",
@@ -5379,21 +5386,21 @@
   "username": "bloombergbusiness",
   "group": "시간대",
   "key": "밤(21~24시)",
-  "avg": 1.24,
-  "n": 26
+  "avg": 1.21,
+  "n": 27
  },
  {
   "username": "bloombergbusiness",
   "group": "시간대",
   "key": "저녁(18~21시)",
-  "avg": 2.22,
+  "avg": 2.25,
   "n": 27
  },
  {
   "username": "bloombergbusiness",
   "group": "시간대",
   "key": "오후(14~18시)",
-  "avg": 1.97,
+  "avg": 2.09,
   "n": 35
  },
  {
@@ -5414,29 +5421,29 @@
   "username": "bloombergbusiness",
   "group": "시간대",
   "key": "새벽(0~6시)",
-  "avg": 1.37,
-  "n": 69
+  "avg": 1.34,
+  "n": 68
  },
  {
   "username": "bloombergbusiness",
   "group": "시간대",
   "key": "점심(12~14시)",
-  "avg": 1.47,
+  "avg": 1.48,
   "n": 13
  },
  {
   "username": "bloombergbusiness",
   "group": "요일",
   "key": "월",
-  "avg": 1.97,
-  "n": 32
+  "avg": 2.07,
+  "n": 33
  },
  {
   "username": "bloombergbusiness",
   "group": "요일",
   "key": "화",
-  "avg": 1.67,
-  "n": 39
+  "avg": 1.63,
+  "n": 38
  },
  {
   "username": "bloombergbusiness",
@@ -5477,15 +5484,15 @@
   "username": "bloombergbusiness",
   "group": "주제",
   "key": "AI·반도체",
-  "avg": 2.1,
-  "n": 62
+  "avg": 2.09,
+  "n": 61
  },
  {
   "username": "bloombergbusiness",
   "group": "주제",
   "key": "정치·관세",
-  "avg": 2.19,
-  "n": 30
+  "avg": 2.17,
+  "n": 29
  },
  {
   "username": "bloombergbusiness",
@@ -5521,6 +5528,195 @@
   "key": "테슬라",
   "avg": 3.97,
   "n": 5
+ },
+ {
+  "username": "bloombergbusiness",
+  "group": "주제",
+  "key": "연금·절세",
+  "avg": 0.27,
+  "n": 2
+ },
+ {
+  "username": "weolbu_official",
+  "group": "형식",
+  "key": "단일 이미지",
+  "avg": 0.32,
+  "n": 12
+ },
+ {
+  "username": "weolbu_official",
+  "group": "형식",
+  "key": "캐러셀(카드뉴스)",
+  "avg": 3.85,
+  "n": 25
+ },
+ {
+  "username": "weolbu_official",
+  "group": "형식",
+  "key": "릴스",
+  "avg": 1.16,
+  "n": 14
+ },
+ {
+  "username": "weolbu_official",
+  "group": "첫 문장",
+  "key": "질문형",
+  "avg": 3.06,
+  "n": 7
+ },
+ {
+  "username": "weolbu_official",
+  "group": "첫 문장",
+  "key": "짧은 한 줄",
+  "avg": 2.66,
+  "n": 12
+ },
+ {
+  "username": "weolbu_official",
+  "group": "첫 문장",
+  "key": "일반 서술형",
+  "avg": 2.32,
+  "n": 15
+ },
+ {
+  "username": "weolbu_official",
+  "group": "첫 문장",
+  "key": "인용형",
+  "avg": 0.52,
+  "n": 3
+ },
+ {
+  "username": "weolbu_official",
+  "group": "첫 문장",
+  "key": "숫자 강조형",
+  "avg": 2.48,
+  "n": 10
+ },
+ {
+  "username": "weolbu_official",
+  "group": "첫 문장",
+  "key": "숫자·리스트형",
+  "avg": 0.34,
+  "n": 3
+ },
+ {
+  "username": "weolbu_official",
+  "group": "시간대",
+  "key": "오전(9~12시)",
+  "avg": 0.44,
+  "n": 7
+ },
+ {
+  "username": "weolbu_official",
+  "group": "시간대",
+  "key": "오후(14~18시)",
+  "avg": 2.24,
+  "n": 13
+ },
+ {
+  "username": "weolbu_official",
+  "group": "시간대",
+  "key": "밤(21~24시)",
+  "avg": 3.03,
+  "n": 18
+ },
+ {
+  "username": "weolbu_official",
+  "group": "시간대",
+  "key": "점심(12~14시)",
+  "avg": 0.22,
+  "n": 2
+ },
+ {
+  "username": "weolbu_official",
+  "group": "시간대",
+  "key": "저녁(18~21시)",
+  "avg": 2.65,
+  "n": 11
+ },
+ {
+  "username": "weolbu_official",
+  "group": "요일",
+  "key": "목",
+  "avg": 2.02,
+  "n": 12
+ },
+ {
+  "username": "weolbu_official",
+  "group": "요일",
+  "key": "수",
+  "avg": 2.45,
+  "n": 10
+ },
+ {
+  "username": "weolbu_official",
+  "group": "요일",
+  "key": "화",
+  "avg": 1.67,
+  "n": 10
+ },
+ {
+  "username": "weolbu_official",
+  "group": "요일",
+  "key": "월",
+  "avg": 4.13,
+  "n": 5
+ },
+ {
+  "username": "weolbu_official",
+  "group": "요일",
+  "key": "금",
+  "avg": 2.9,
+  "n": 9
+ },
+ {
+  "username": "weolbu_official",
+  "group": "요일",
+  "key": "토",
+  "avg": 0.54,
+  "n": 3
+ },
+ {
+  "username": "weolbu_official",
+  "group": "요일",
+  "key": "일",
+  "avg": 1.24,
+  "n": 2
+ },
+ {
+  "username": "weolbu_official",
+  "group": "주제",
+  "key": "부동산",
+  "avg": 1.06,
+  "n": 15
+ },
+ {
+  "username": "weolbu_official",
+  "group": "주제",
+  "key": "초보·투자마인드",
+  "avg": 1.08,
+  "n": 8
+ },
+ {
+  "username": "weolbu_official",
+  "group": "주제",
+  "key": "AI·반도체",
+  "avg": 2.72,
+  "n": 4
+ },
+ {
+  "username": "weolbu_official",
+  "group": "주제",
+  "key": "국내 대형주",
+  "avg": 0.31,
+  "n": 2
+ },
+ {
+  "username": "weolbu_official",
+  "group": "주제",
+  "key": "급락·변동성",
+  "avg": 0.27,
+  "n": 2
  },
  {
   "username": "worldkiet",
@@ -5568,14 +5764,14 @@
   "username": "oh_neworld",
   "group": "형식",
   "key": "캐러셀(카드뉴스)",
-  "avg": 1.16,
+  "avg": 1.18,
   "n": 32
  },
  {
   "username": "oh_neworld",
   "group": "첫 문장",
   "key": "일반 서술형",
-  "avg": 0.91,
+  "avg": 1.01,
   "n": 6
  },
  {
@@ -5603,14 +5799,14 @@
   "username": "oh_neworld",
   "group": "시간대",
   "key": "점심(12~14시)",
-  "avg": 1.37,
+  "avg": 1.39,
   "n": 7
  },
  {
   "username": "oh_neworld",
   "group": "시간대",
   "key": "저녁(18~21시)",
-  "avg": 1.19,
+  "avg": 1.22,
   "n": 13
  },
  {
@@ -5631,14 +5827,14 @@
   "username": "oh_neworld",
   "group": "시간대",
   "key": "새벽(0~6시)",
-  "avg": 1.23,
+  "avg": 1.24,
   "n": 4
  },
  {
   "username": "oh_neworld",
   "group": "요일",
   "key": "월",
-  "avg": 0.72,
+  "avg": 0.82,
   "n": 6
  },
  {
@@ -5694,7 +5890,7 @@
   "username": "oh_neworld",
   "group": "주제",
   "key": "초보·투자마인드",
-  "avg": 1.0,
+  "avg": 1.02,
   "n": 2
  },
  {
@@ -6031,188 +6227,6 @@
   "group": "시간대",
   "key": "밤(21~24시)",
   "avg": 0.42,
-  "n": 2
- },
- {
-  "username": "weolbu_official",
-  "group": "형식",
-  "key": "단일 이미지",
-  "avg": 0.32,
-  "n": 12
- },
- {
-  "username": "weolbu_official",
-  "group": "형식",
-  "key": "캐러셀(카드뉴스)",
-  "avg": 3.85,
-  "n": 25
- },
- {
-  "username": "weolbu_official",
-  "group": "형식",
-  "key": "릴스",
-  "avg": 1.16,
-  "n": 14
- },
- {
-  "username": "weolbu_official",
-  "group": "첫 문장",
-  "key": "질문형",
-  "avg": 3.06,
-  "n": 7
- },
- {
-  "username": "weolbu_official",
-  "group": "첫 문장",
-  "key": "짧은 한 줄",
-  "avg": 2.66,
-  "n": 12
- },
- {
-  "username": "weolbu_official",
-  "group": "첫 문장",
-  "key": "일반 서술형",
-  "avg": 2.32,
-  "n": 15
- },
- {
-  "username": "weolbu_official",
-  "group": "첫 문장",
-  "key": "인용형",
-  "avg": 0.51,
-  "n": 3
- },
- {
-  "username": "weolbu_official",
-  "group": "첫 문장",
-  "key": "숫자 강조형",
-  "avg": 2.48,
-  "n": 10
- },
- {
-  "username": "weolbu_official",
-  "group": "첫 문장",
-  "key": "숫자·리스트형",
-  "avg": 0.34,
-  "n": 3
- },
- {
-  "username": "weolbu_official",
-  "group": "시간대",
-  "key": "오전(9~12시)",
-  "avg": 0.44,
-  "n": 7
- },
- {
-  "username": "weolbu_official",
-  "group": "시간대",
-  "key": "오후(14~18시)",
-  "avg": 2.24,
-  "n": 13
- },
- {
-  "username": "weolbu_official",
-  "group": "시간대",
-  "key": "밤(21~24시)",
-  "avg": 3.03,
-  "n": 18
- },
- {
-  "username": "weolbu_official",
-  "group": "시간대",
-  "key": "점심(12~14시)",
-  "avg": 0.22,
-  "n": 2
- },
- {
-  "username": "weolbu_official",
-  "group": "시간대",
-  "key": "저녁(18~21시)",
-  "avg": 2.65,
-  "n": 11
- },
- {
-  "username": "weolbu_official",
-  "group": "요일",
-  "key": "목",
-  "avg": 2.02,
-  "n": 12
- },
- {
-  "username": "weolbu_official",
-  "group": "요일",
-  "key": "수",
-  "avg": 2.45,
-  "n": 10
- },
- {
-  "username": "weolbu_official",
-  "group": "요일",
-  "key": "화",
-  "avg": 1.67,
-  "n": 10
- },
- {
-  "username": "weolbu_official",
-  "group": "요일",
-  "key": "월",
-  "avg": 4.13,
-  "n": 5
- },
- {
-  "username": "weolbu_official",
-  "group": "요일",
-  "key": "금",
-  "avg": 2.9,
-  "n": 9
- },
- {
-  "username": "weolbu_official",
-  "group": "요일",
-  "key": "토",
-  "avg": 0.54,
-  "n": 3
- },
- {
-  "username": "weolbu_official",
-  "group": "요일",
-  "key": "일",
-  "avg": 1.23,
-  "n": 2
- },
- {
-  "username": "weolbu_official",
-  "group": "주제",
-  "key": "부동산",
-  "avg": 1.06,
-  "n": 15
- },
- {
-  "username": "weolbu_official",
-  "group": "주제",
-  "key": "초보·투자마인드",
-  "avg": 1.08,
-  "n": 8
- },
- {
-  "username": "weolbu_official",
-  "group": "주제",
-  "key": "AI·반도체",
-  "avg": 2.72,
-  "n": 4
- },
- {
-  "username": "weolbu_official",
-  "group": "주제",
-  "key": "국내 대형주",
-  "avg": 0.31,
-  "n": 2
- },
- {
-  "username": "weolbu_official",
-  "group": "주제",
-  "key": "급락·변동성",
-  "avg": 0.27,
   "n": 2
  },
  {
@@ -7598,7 +7612,7 @@
   "username": "kisa118_",
   "group": "형식",
   "key": "캐러셀(카드뉴스)",
-  "avg": 1.15,
+  "avg": 1.16,
   "n": 21
  },
  {
@@ -7612,7 +7626,7 @@
   "username": "kisa118_",
   "group": "첫 문장",
   "key": "일반 서술형",
-  "avg": 1.14,
+  "avg": 1.15,
   "n": 20
  },
  {
@@ -7640,7 +7654,7 @@
   "username": "kisa118_",
   "group": "시간대",
   "key": "점심(12~14시)",
-  "avg": 2.27,
+  "avg": 2.37,
   "n": 2
  },
  {
@@ -7675,7 +7689,7 @@
   "username": "kisa118_",
   "group": "요일",
   "key": "월",
-  "avg": 1.82,
+  "avg": 1.91,
   "n": 2
  },
  {
@@ -7941,7 +7955,7 @@
   "username": "fsc.go.kr",
   "group": "형식",
   "key": "릴스",
-  "avg": 0.94,
+  "avg": 0.95,
   "n": 12
  },
  {
@@ -7969,7 +7983,7 @@
   "username": "fsc.go.kr",
   "group": "첫 문장",
   "key": "질문형",
-  "avg": 1.71,
+  "avg": 1.73,
   "n": 6
  },
  {
@@ -8067,7 +8081,7 @@
   "username": "fsc.go.kr",
   "group": "요일",
   "key": "월",
-  "avg": 1.33,
+  "avg": 1.35,
   "n": 5
  },
  {
@@ -9488,15 +9502,15 @@
   "username": "cryptosrus",
   "group": "형식",
   "key": "단일 이미지",
-  "avg": 2.58,
-  "n": 222
+  "avg": 2.55,
+  "n": 221
  },
  {
   "username": "cryptosrus",
   "group": "첫 문장",
   "key": "속보·뉴스형",
-  "avg": 4.48,
-  "n": 234
+  "avg": 4.45,
+  "n": 233
  },
  {
   "username": "cryptosrus",
@@ -9572,8 +9586,8 @@
   "username": "cryptosrus",
   "group": "시간대",
   "key": "밤(21~24시)",
-  "avg": 4.02,
-  "n": 100
+  "avg": 3.96,
+  "n": 99
  },
  {
   "username": "cryptosrus",
@@ -9614,8 +9628,8 @@
   "username": "cryptosrus",
   "group": "요일",
   "key": "월",
-  "avg": 2.4,
-  "n": 76
+  "avg": 2.3,
+  "n": 75
  },
  {
   "username": "cryptosrus",
@@ -9663,8 +9677,8 @@
   "username": "cryptosrus",
   "group": "주제",
   "key": "AI·반도체",
-  "avg": 3.19,
-  "n": 162
+  "avg": 3.15,
+  "n": 161
  },
  {
   "username": "cryptosrus",
@@ -9831,85 +9845,99 @@
   "username": "saramin_official",
   "group": "형식",
   "key": "캐러셀(카드뉴스)",
-  "avg": 0.68,
+  "avg": 0.76,
   "n": 6
  },
  {
   "username": "saramin_official",
   "group": "형식",
   "key": "릴스",
-  "avg": 2.11,
-  "n": 9
+  "avg": 2.09,
+  "n": 10
  },
  {
   "username": "saramin_official",
   "group": "첫 문장",
   "key": "질문형",
-  "avg": 0.96,
+  "avg": 1.08,
   "n": 6
  },
  {
   "username": "saramin_official",
   "group": "첫 문장",
   "key": "일반 서술형",
-  "avg": 0.75,
+  "avg": 0.83,
   "n": 6
+ },
+ {
+  "username": "saramin_official",
+  "group": "첫 문장",
+  "key": "대비형",
+  "avg": 5.42,
+  "n": 2
  },
  {
   "username": "saramin_official",
   "group": "시간대",
   "key": "점심(12~14시)",
-  "avg": 2.52,
+  "avg": 2.65,
   "n": 7
  },
  {
   "username": "saramin_official",
   "group": "시간대",
   "key": "오후(14~18시)",
-  "avg": 0.52,
-  "n": 4
+  "avg": 0.63,
+  "n": 5
  },
  {
   "username": "saramin_official",
   "group": "시간대",
   "key": "오전(9~12시)",
-  "avg": 0.84,
+  "avg": 0.94,
   "n": 4
  },
  {
   "username": "saramin_official",
   "group": "요일",
   "key": "금",
-  "avg": 0.8,
+  "avg": 0.9,
   "n": 3
  },
  {
   "username": "saramin_official",
   "group": "요일",
   "key": "목",
-  "avg": 0.73,
+  "avg": 0.82,
   "n": 3
  },
  {
   "username": "saramin_official",
   "group": "요일",
   "key": "수",
-  "avg": 0.95,
+  "avg": 1.06,
   "n": 4
  },
  {
   "username": "saramin_official",
   "group": "요일",
   "key": "화",
-  "avg": 3.19,
+  "avg": 3.27,
   "n": 4
+ },
+ {
+  "username": "saramin_official",
+  "group": "요일",
+  "key": "월",
+  "avg": 1.5,
+  "n": 2
  },
  {
   "username": "saramin_official",
   "group": "주제",
   "key": "AI·반도체",
-  "avg": 0.88,
-  "n": 4
+  "avg": 0.95,
+  "n": 5
  },
  {
   "username": "cointelegraph",
@@ -10069,7 +10097,7 @@
   "username": "koreadca",
   "group": "첫 문장",
   "key": "질문형",
-  "avg": 1.51,
+  "avg": 1.52,
   "n": 9
  },
  {
@@ -10083,7 +10111,7 @@
   "username": "koreadca",
   "group": "첫 문장",
   "key": "짧은 한 줄",
-  "avg": 2.43,
+  "avg": 2.44,
   "n": 9
  },
  {
@@ -10104,7 +10132,7 @@
   "username": "koreadca",
   "group": "시간대",
   "key": "저녁(18~21시)",
-  "avg": 1.07,
+  "avg": 1.08,
   "n": 9
  },
  {
@@ -10153,7 +10181,7 @@
   "username": "koreadca",
   "group": "요일",
   "key": "월",
-  "avg": 2.47,
+  "avg": 2.48,
   "n": 9
  },
  {
@@ -10321,7 +10349,7 @@
   "username": "snowball_economy",
   "group": "요일",
   "key": "월",
-  "avg": 0.78,
+  "avg": 0.79,
   "n": 7
  },
  {
@@ -10335,7 +10363,7 @@
   "username": "snowball_economy",
   "group": "요일",
   "key": "일",
-  "avg": 0.84,
+  "avg": 0.85,
   "n": 4
  },
  {
@@ -10356,7 +10384,7 @@
   "username": "snowball_economy",
   "group": "요일",
   "key": "토",
-  "avg": 0.75,
+  "avg": 0.76,
   "n": 6
  },
  {
@@ -10384,7 +10412,7 @@
   "username": "snowball_economy",
   "group": "주제",
   "key": "국내 대형주",
-  "avg": 0.85,
+  "avg": 0.86,
   "n": 4
  },
  {
@@ -10574,14 +10602,14 @@
   "group": "형식",
   "key": "단일 이미지",
   "avg": 1.53,
-  "n": 166
+  "n": 167
  },
  {
   "username": "theeconomist",
   "group": "형식",
   "key": "캐러셀(카드뉴스)",
-  "avg": 1.39,
-  "n": 8
+  "avg": 1.27,
+  "n": 9
  },
  {
   "username": "theeconomist",
@@ -10594,8 +10622,8 @@
   "username": "theeconomist",
   "group": "첫 문장",
   "key": "일반 서술형",
-  "avg": 1.68,
-  "n": 166
+  "avg": 1.67,
+  "n": 168
  },
  {
   "username": "theeconomist",
@@ -10636,21 +10664,21 @@
   "username": "theeconomist",
   "group": "시간대",
   "key": "밤(21~24시)",
-  "avg": 1.55,
-  "n": 45
+  "avg": 1.52,
+  "n": 47
  },
  {
   "username": "theeconomist",
   "group": "시간대",
   "key": "오후(14~18시)",
-  "avg": 1.1,
+  "avg": 1.11,
   "n": 22
  },
  {
   "username": "theeconomist",
   "group": "시간대",
   "key": "오전(9~12시)",
-  "avg": 1.69,
+  "avg": 1.7,
   "n": 24
  },
  {
@@ -10664,7 +10692,7 @@
   "username": "theeconomist",
   "group": "시간대",
   "key": "새벽(0~6시)",
-  "avg": 1.52,
+  "avg": 1.53,
   "n": 70
  },
  {
@@ -10678,8 +10706,8 @@
   "username": "theeconomist",
   "group": "요일",
   "key": "월",
-  "avg": 1.62,
-  "n": 30
+  "avg": 1.58,
+  "n": 32
  },
  {
   "username": "theeconomist",
@@ -10734,8 +10762,8 @@
   "username": "theeconomist",
   "group": "주제",
   "key": "정치·관세",
-  "avg": 2.1,
-  "n": 26
+  "avg": 2.03,
+  "n": 27
  },
  {
   "username": "hanwha_asset_official",
@@ -10797,8 +10825,8 @@
   "username": "cnbc",
   "group": "형식",
   "key": "릴스",
-  "avg": 1.95,
-  "n": 44
+  "avg": 1.78,
+  "n": 43
  },
  {
   "username": "cnbc",
@@ -10811,8 +10839,8 @@
   "username": "cnbc",
   "group": "첫 문장",
   "key": "일반 서술형",
-  "avg": 1.95,
-  "n": 180
+  "avg": 1.91,
+  "n": 179
  },
  {
   "username": "cnbc",
@@ -10867,8 +10895,8 @@
   "username": "cnbc",
   "group": "시간대",
   "key": "새벽(0~6시)",
-  "avg": 2.89,
-  "n": 41
+  "avg": 2.73,
+  "n": 40
  },
  {
   "username": "cnbc",
@@ -10902,14 +10930,14 @@
   "username": "cnbc",
   "group": "요일",
   "key": "화",
-  "avg": 2.98,
-  "n": 31
+  "avg": 2.77,
+  "n": 30
  },
  {
   "username": "cnbc",
   "group": "요일",
   "key": "수",
-  "avg": 2.3,
+  "avg": 2.31,
   "n": 29
  },
  {
@@ -10937,8 +10965,8 @@
   "username": "cnbc",
   "group": "주제",
   "key": "AI·반도체",
-  "avg": 3.38,
-  "n": 57
+  "avg": 3.28,
+  "n": 56
  },
  {
   "username": "cnbc",
@@ -10965,8 +10993,8 @@
   "username": "cnbc",
   "group": "주제",
   "key": "정치·관세",
-  "avg": 2.37,
-  "n": 34
+  "avg": 2.16,
+  "n": 33
  },
  {
   "username": "cnbc",
@@ -11007,7 +11035,7 @@
   "username": "hana_securities_official",
   "group": "형식",
   "key": "캐러셀(카드뉴스)",
-  "avg": 0.36,
+  "avg": 0.37,
   "n": 7
  },
  {
@@ -11021,7 +11049,7 @@
   "username": "hana_securities_official",
   "group": "첫 문장",
   "key": "짧은 한 줄",
-  "avg": 0.19,
+  "avg": 0.2,
   "n": 6
  },
  {
@@ -11042,7 +11070,7 @@
   "username": "hana_securities_official",
   "group": "시간대",
   "key": "점심(12~14시)",
-  "avg": 0.15,
+  "avg": 0.16,
   "n": 3
  },
  {
@@ -11056,7 +11084,7 @@
   "username": "hana_securities_official",
   "group": "요일",
   "key": "월",
-  "avg": 0.39,
+  "avg": 0.4,
   "n": 6
  },
  {
@@ -11071,7 +11099,7 @@
   "group": "형식",
   "key": "릴스",
   "avg": 1.19,
-  "n": 273
+  "n": 272
  },
  {
   "username": "seoul_economic",
@@ -11119,8 +11147,8 @@
   "username": "seoul_economic",
   "group": "첫 문장",
   "key": "숫자·리스트형",
-  "avg": 2.79,
-  "n": 23
+  "avg": 2.9,
+  "n": 22
  },
  {
   "username": "seoul_economic",
@@ -11196,8 +11224,8 @@
   "username": "seoul_economic",
   "group": "시간대",
   "key": "새벽(0~6시)",
-  "avg": 0.72,
-  "n": 3
+  "avg": 0.83,
+  "n": 2
  },
  {
   "username": "seoul_economic",
@@ -11238,8 +11266,8 @@
   "username": "seoul_economic",
   "group": "요일",
   "key": "화",
-  "avg": 2.12,
-  "n": 76
+  "avg": 2.14,
+  "n": 75
  },
  {
   "username": "seoul_economic",
@@ -11252,8 +11280,8 @@
   "username": "seoul_economic",
   "group": "주제",
   "key": "국내 대형주",
-  "avg": 3.06,
-  "n": 44
+  "avg": 3.12,
+  "n": 43
  },
  {
   "username": "seoul_economic",
@@ -11294,8 +11322,8 @@
   "username": "seoul_economic",
   "group": "주제",
   "key": "AI·반도체",
-  "avg": 2.35,
-  "n": 117
+  "avg": 2.36,
+  "n": 116
  },
  {
   "username": "seoul_economic",
@@ -11329,8 +11357,8 @@
   "username": "seoul_economic",
   "group": "주제",
   "key": "ETF·지수투자",
-  "avg": 2.93,
-  "n": 5
+  "avg": 3.54,
+  "n": 4
  },
  {
   "username": "seoul_economic",
@@ -11763,7 +11791,7 @@
   "username": "bullstory1",
   "group": "시간대",
   "key": "점심(12~14시)",
-  "avg": 2.04,
+  "avg": 2.05,
   "n": 9
  },
  {
@@ -11868,14 +11896,14 @@
   "username": "bullstory1",
   "group": "주제",
   "key": "금리·연준",
-  "avg": 0.59,
+  "avg": 0.6,
   "n": 7
  },
  {
   "username": "bullstory1",
   "group": "주제",
   "key": "물가·경기",
-  "avg": 0.24,
+  "avg": 0.26,
   "n": 6
  },
  {
@@ -11889,7 +11917,7 @@
   "username": "bullstory1",
   "group": "주제",
   "key": "실적발표",
-  "avg": 0.86,
+  "avg": 0.87,
   "n": 11
  },
  {
@@ -11910,7 +11938,7 @@
   "username": "bullstory1",
   "group": "주제",
   "key": "비트코인",
-  "avg": 1.53,
+  "avg": 1.54,
   "n": 7
  },
  {
