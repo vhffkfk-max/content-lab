@@ -1,6 +1,24 @@
 [
  {
   "geo": "KR",
+  "term": "공중화장실",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "화장실서 ‘퍽’ 소리에 깔깔…달려가보니 여학생들 ‘휴지 테러’",
+  "news_link": "https://www.donga.com/news/Society/article/all/20261130/135113837/2"
+ },
+ {
+  "geo": "KR",
+  "term": "우승",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "심현우, 마지막 홀 버디로 골프존 혼성 스크린골프 시즌 최종전 우승",
+  "news_link": "https://www.newspim.com/news/view/20261130000341"
+ },
+ {
+  "geo": "KR",
   "term": "간호조무사",
   "traffic": 500,
   "topics": "",
@@ -19,21 +37,12 @@
  },
  {
   "geo": "KR",
-  "term": "김장훈",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "200억 기부 김장훈 \"전 재산 3000만원\"…네티즌 \"설마\"",
-  "news_link": "https://www.newsis.com/view/NISX20261129_0003887812"
- },
- {
-  "geo": "KR",
   "term": "사이드카",
   "traffic": 500,
   "topics": "국내 대형주",
   "econ": true,
-  "news_title": "[속보] 코스피, 4%대 급등‥매수 사이드카 발동",
-  "news_link": "https://imnews.imbc.com/news/2026/econo/article/6869672_36932.html"
+  "news_title": "[속보] 코스피 급등세에 매수 사이드카 발동",
+  "news_link": "https://www.ytn.co.kr/_cs/_ln_0102_202611301238518120_005.html"
  },
  {
   "geo": "KR",
@@ -50,22 +59,13 @@
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "인천 제물포구, 신한은행 구 금고 약정 체결",
-  "news_link": "https://www.dtoday.co.kr/news/articleView.html?idxno=807014"
- },
- {
-  "geo": "KR",
-  "term": "스페이스x",
-  "traffic": 200,
-  "topics": "테슬라",
-  "econ": true,
-  "news_title": "스페이스X·테슬라 이르면 연내 합병…세계 4위 규모 ‘머스크 제국’ 탄생하나",
-  "news_link": "https://www.chosun.com/economy/tech_it/2026/11/30/NO3Z5DVIZBHXFGHJ4WU6PMPSCI/"
+  "news_title": "제물포구, 신한은행과 구 금고 약정…2027년부터 4년간 운영",
+  "news_link": "https://www.newstown.co.kr/news/articleView.html?idxno=723665"
  },
  {
   "geo": "KR",
   "term": "119",
-  "traffic": 100,
+  "traffic": 200,
   "topics": "",
   "econ": false,
   "news_title": "",
@@ -74,7 +74,7 @@
  {
   "geo": "KR",
   "term": "전력",
-  "traffic": 100,
+  "traffic": 200,
   "topics": "AI·반도체",
   "econ": true,
   "news_title": "SK에코플랜트·효성중공업, AI 데이터센터 차세대 전력 인프라 협력",
@@ -82,12 +82,12 @@
  },
  {
   "geo": "KR",
-  "term": "포브스",
+  "term": "한국거래소",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "암호화폐 3대 스타트업 실패…포브스 ‘불명예의 전당' 선정",
-  "news_link": "https://kr.beincrypto.com/crypto-founders-forbes-hall-of-shame/"
+  "news_title": "한국거래소 상장공시시스템 뚫렸다…138명 이름 등 개인정보 유출",
+  "news_link": "https://news.jtbc.co.kr/article/NB12330437"
  },
  {
   "geo": "US",
@@ -110,10 +110,10 @@
  {
   "geo": "US",
   "term": "iran news",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "US says it destroyed an Iranian mine-laying vessel in the Strait of Hormuz",
+  "news_title": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
   "news_link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
  },
  {
@@ -122,26 +122,17 @@
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Giants To Sign Kenley Jansen",
-  "news_link": "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html"
+  "news_title": "Giants adding closer Jansen on free-agent deal (source)",
+  "news_link": "https://www.mlb.com/news/kenley-jansen-giants-contract"
  },
  {
   "geo": "US",
-  "term": "walmart pokemon cyber monday",
+  "term": "sunday post thanksgiving flight status",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration and Delta Reign at Walmart Today",
-  "news_link": "https://comicbook.com/crate/pokemon-tcg-walmart-drawing/"
- },
- {
-  "geo": "US",
-  "term": "michael soroka",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Dodgers should look to RHP Michael Soroka to fill SP/RP vacancy",
-  "news_link": "https://dodgersdigest.com/2026/11/29/dodgers-should-look-to-rhp-michael-soroka-to-fill-the-sp-rp-vacancy/"
+  "news_title": "Flights delayed across US on one of busiest travel days of the year",
+  "news_link": "https://www.bbc.com/news/articles/c6x29nl15n9po"
  },
  {
   "geo": "US",
@@ -154,6 +145,15 @@
  },
  {
   "geo": "US",
+  "term": "russia news",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
+  "news_link": "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port"
+ },
+ {
+  "geo": "US",
   "term": "when is spotify wrapped coming out",
   "traffic": 500,
   "topics": "",
@@ -163,20 +163,20 @@
  },
  {
   "geo": "US",
-  "term": "russia news",
+  "term": "christchurch weather",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
-  "news_link": "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port"
+  "news_title": "NZ vs IND, 2nd Test, India tour of New Zealand 2026 - Live Stream",
+  "news_link": "https://www.cricbuzz.com/live-cricket-stream/161296/nz-vs-ind-2nd-test-india-tour-of-new-zealand-2026"
  },
  {
   "geo": "US",
-  "term": "target cyber monday deals",
+  "term": "paul walker",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "All the Best Cyber Monday Discounts at Target",
-  "news_link": "https://www.nytimes.com/wirecutter/money/target-cyber-monday-deals-2026/"
+  "news_title": "How to find Paul Walker’s Mitsubishi Eclipse in GTA VI",
+  "news_link": "https://www.prestigeonline.com/hk/lifestyle/culture-plus-entertainment/how-to-find-paul-walkers-mitsubishi-eclipse-in-gta-vi/"
  }
 ]
