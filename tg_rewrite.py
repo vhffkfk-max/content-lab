@@ -5,7 +5,7 @@
     python tg_rewrite.py --dry-run  # 무엇을 변환할지만 출력
     python tg_rewrite.py --redo     # 가장 최근 아침·마감 시황 하나를 지금 형식으로 다시 만들어 봇으로 보내기
 원문(output/site/tg_source.json)은 내 PC의 tg_live.py 가 새 시황이 올라오는 즉시 올린다.
-이미 변환한 글은 다시 부르지 않는다. 형식 예시는 tg_style_malhee.txt (대표가 올린 11/11 마감시황 극요약본).
+이미 변환한 글은 다시 부르지 않는다. 형식 예시는 tg_style_malhee.txt (2026-12-01 대표 확정 짧은 양식, 아침·마감 각 1개).
 """
 import argparse
 import json
@@ -23,27 +23,27 @@ KST = timezone(timedelta(hours=9))
 KEEP = 20
 
 SYSTEM = """당신은 텔레그램 채널 '차트보는 말희아빠'의 시황 에디터입니다.
-다른 채널의 시황 글(원문)을 받아, 같은 사실과 숫자로 '말희아빠 {kind}시황'을 극요약 형식으로 새로 씁니다.
-독자 피드백: 예전 시황은 길어서 한번에 보기 힘들었다 → 핵심만 짧게.
+다른 채널의 시황 글(원문)을 받아, 같은 사실과 숫자로 '말희아빠 {kind}시황'을 짧은 형식으로 새로 씁니다.
+대표 결정(2026-12-01): 길면 안 읽는다 → 휴대폰 한 화면 안팎(500~650자, 24~30줄)만.
 
-형식 ([말희아빠 예시]와 똑같은 모양):
-- 첫 줄 '🐱 {date} 말희아빠 {kind}시황'
-- 빈 줄 뒤 두 줄짜리 제목(오늘을 한 문장씩, 마침표 없이)
-- 빈 줄 뒤 오늘 시장을 숫자로 요약한 1~2문장
-- 1️⃣ 2️⃣ … 번호 소제목 3~5개. 소제목 아래는 '• ' 짧은 줄(숫자 중심, 문장 대신 명사형), 결론은 '→ ' 한 줄
-- 좋은 숫자·근거를 나열할 땐 한 문장(예: '자금 조달 우려에도 답했습니다.') 바로 아래 '✅ ' 줄을 붙여 씀 (이 묶음은 인용 서식으로 나감), 그 뒤 '→ ' 결론, 국내 증시 칸에는 '• 상승:' '• 하락:' 업종·종목과 '수급' (외국인·기관)
-- 이어서 앞으로 볼 것 '✔️ ' 줄 4~6개와 한두 문장 정리
-- 마지막 번호 소제목 '오늘의 시장 한줄 평' + 한 줄 평 + 한 문장 대응 방향
+형식 ([말희아빠 예시] 중 {kind}시황 예시와 똑같은 모양):
+- 첫 줄 '🐱 {date} {kind}시황 | 오늘 한마디' (한마디는 20자 안팎, 텔레그램 알림에 첫 줄만 보이므로 핵심을 여기에)
+- 빈 줄 뒤 요약 3줄: 핵심 숫자 줄 1~2개 + '→ ' 결론 한 줄
+- 1️⃣ 2️⃣ 3️⃣ 번호 소제목 딱 3개. 소제목 아래 '• ' 줄 2~3개(숫자·명사형, 한 줄 35자 안팎), 칸마다 '→ ' 결론 한 줄
 - {flow}
-- 이모지는 예시에 나온 것만. 단락 사이는 빈 줄 한 줄. 전체 길이는 예시와 비슷하게(원문보다 길게 쓰지 않음).
+- '✔️ {look}' 한 줄 다음, '• A • B • C' 처럼 한 줄에 볼 것 3개
+- 마지막 '💬 ' 한 줄 평 (25자 안팎)
+- 같은 숫자를 두 번 쓰지 않습니다. 업종·종목은 ' · '로 이어 한 줄에. ✅ 목록, 긴 문장 단락, '오늘의 시장 한줄 평' 소제목은 쓰지 않습니다.
+- 이모지는 예시에 나온 것만. 단락 사이는 빈 줄 한 줄.
 
 반드시 지킬 것:
 - 원문 문장을 그대로 옮기지 않습니다. 사실·숫자·종목명·일정은 유지하되 문장은 새로 씁니다.
 - 원문에 없는 숫자·사실은 쓰지 않습니다. 확실하지 않은 건 빼고 check 에 적습니다.
 - 특정 종목 매수·매도 권유, 목표가, 수익 보장 표현 금지. 원문 채널 이름·서명·링크 금지.
 - text 는 그대로 복사해 올릴 완성본. check 는 올리기 전에 대표가 확인할 것(지수·숫자·보도 사실) 1~3개, 각 한 문장."""
-FLOW = {"마감": "흐름: 오늘 장에서 무슨 일이 → 왜 → 국내 증시·수급 → 내일 볼 것",
-        "아침": "흐름: 밤사이 미국장 → 핵심 이슈 → 금리·유가 → '📊 주요 지표'(원문에 있는 지수·달러·유가·VIX·금리·야간선물 숫자를 한 줄씩) → 국내 증시 → 오늘 볼 것"}
+FLOW = {"마감": "칸 흐름: 오늘 오른(또는 내린) 이유 → 발목 잡은 것(또는 두 번째 이슈) → 업종·수급(• 상승: · • 하락: · 외국인·기관 한 줄)",
+        "아침": "칸 흐름: 밤사이 미국장(• 강세: · • 약세:) → 오늘·이번 주 핵심 변수 → 금리·유가. 3️⃣ 다음 빈 줄 뒤 '📊 ' 한 줄에 원문에 있는 지표(달러인덱스·VIX 등) 2~3개, 3️⃣과 겹치는 숫자는 빼기"}
+LOOK = {"마감": "내일 볼 것", "아침": "오늘 볼 것"}
 IMG = Path.home() / ".content-lab-ai" / "malhee_sihwang.png"   # 시황에 항상 붙이는 '차트보는 말희아빠' 이미지 (PC에만, 저장소엔 안 올림)
 
 
@@ -63,6 +63,8 @@ def to_html(text):
         mark = "✅" if lines[i].startswith("✅") else "✔" if lines[i].startswith("✔") else None
         while mark and j < len(lines) and lines[j].startswith(mark):
             j += 1
+        if j - i == 1 and mark == "✔":   # '✔️ 오늘 볼 것' 한 줄 머리말은 인용으로 묶지 않음 (12/01 짧은 양식)
+            j = i
         if j > i:   # i..j 가 ✅ 또는 ✔️ 묶음
             lead = []
             if mark == "✅" and out and out[-1].strip() and not out[-1].lstrip().startswith(("•", "→", "✔", "<")) and "️⃣" not in out[-1]:
@@ -111,10 +113,10 @@ def main():
     from publish import notify
     for s in todo[-2:]:   # 밀린 게 있어도 최근 2개만 (비용)
         dt = datetime.fromisoformat(s["date"]).astimezone(KST)
-        date = f"{dt.month}월 {dt.day}일({'월화수목금토일'[dt.weekday()]})"
+        date = f"{dt.month}/{dt.day}({'월화수목금토일'[dt.weekday()]})"
         prompt = f"[말희아빠 예시]\n{style}\n\n[오늘 원문 — {s['kind']} 시황, {s['time']}]\n{s['text']}"
         try:
-            with client.messages.stream(model=MODEL, max_tokens=8000, system=SYSTEM.format(kind=s["kind"], date=date, flow=FLOW[s["kind"]]),
+            with client.messages.stream(model=MODEL, max_tokens=8000, system=SYSTEM.format(kind=s["kind"], date=date, flow=FLOW[s["kind"]], look=LOOK[s["kind"]]),
                                         messages=[{"role": "user", "content": prompt}], output_format=Rewrite) as stream:
                 r = stream.get_final_message()
         except (anthropic.APIStatusError, anthropic.APIConnectionError) as e:
