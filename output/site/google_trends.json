@@ -2,7 +2,7 @@
  {
   "geo": "KR",
   "term": "강풍",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "",
   "econ": false,
   "news_title": "이례적 12월 큰 산불‥'최강 엘니뇨'에 극과 극 치닫는 올겨울",
@@ -10,12 +10,12 @@
  },
  {
   "geo": "KR",
-  "term": "전광훈",
+  "term": "기아",
   "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "‘교회 자금 102억 불법 기부’ 전광훈, 구속영장 기각",
-  "news_link": "https://www.hani.co.kr/arti/society/society_general/1290055.html"
+  "topics": "국내 대형주",
+  "econ": true,
+  "news_title": "현대차 14개월 연속 판매 감소‥기아는 9개월 연속 성장",
+  "news_link": "https://imnews.imbc.com/news/2026/econo/article/6870105_36932.html"
  },
  {
   "geo": "KR",
@@ -37,26 +37,8 @@
  },
  {
   "geo": "KR",
-  "term": "기아",
-  "traffic": 500,
-  "topics": "국내 대형주",
-  "econ": true,
-  "news_title": "현대차 14개월 연속 판매 감소‥기아는 9개월 연속 성장",
-  "news_link": "https://imnews.imbc.com/news/2026/econo/article/6870105_36932.html"
- },
- {
-  "geo": "KR",
-  "term": "샌디스크",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "마이크론 PER 4배·샌디스크 3배…월가의 메모리주 저가 매수론 [월가 업&다운]",
-  "news_link": "https://www.hankyung.com/article/202612012989i"
- },
- {
-  "geo": "KR",
   "term": "임영웅",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "임영웅, 30만 팬심으로 빛난 정상…아이돌차트 300주 대기록 눈앞",
@@ -64,12 +46,30 @@
  },
  {
   "geo": "KR",
+  "term": "ai",
+  "traffic": 200,
+  "topics": "AI·반도체, 빅테크",
+  "econ": true,
+  "news_title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+  "news_link": "https://www.aboutamazon.com/amazon-ergo"
+ },
+ {
+  "geo": "KR",
   "term": "더와이즈그룹",
-  "traffic": 100,
+  "traffic": 200,
   "topics": "부동산",
   "econ": true,
   "news_title": "홈플러스 인수협상 대상자는 부동산 개발사 더와이즈그룹",
   "news_link": "https://www.chosun.com/economy/market_trend/2026/12/01/GQF6OQX2MRECFFSAWRZBIPPWYE/"
+ },
+ {
+  "geo": "KR",
+  "term": "간호조무사",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "아픈 병원장 간병하던 간호조무사…침대 밑 아내의 유품 발견하자 '슬쩍'",
+  "news_link": "https://weekly.chosun.com/news/articleView.html?idxno=60267"
  },
  {
   "geo": "KR",
@@ -91,39 +91,48 @@
  },
  {
   "geo": "US",
-  "term": "tyler shough",
+  "term": "extremadura - real betis",
   "traffic": 5000,
   "topics": "",
   "econ": false,
-  "news_title": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder",
-  "news_link": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least"
- },
- {
-  "geo": "US",
-  "term": "coventry vs ipswich town",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Coventry City vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
-  "news_link": "https://www.bbc.com/sport/football/live/cxm2mv8j8173t"
- },
- {
-  "geo": "US",
-  "term": "inter - genoa",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Inter-Genoa, Chivu cambia ma non rinuncia a Lautaro: ecco chi gioca in Coppa Italia",
-  "news_link": "https://video.gazzetta.it/calcio/video-inter-genoa-probabili-formazioni-di-coppa-italia-thuram-riposa-pio-con-lautaro/701062cd-3f58-4de6-860d-fa23614abxlk"
+  "news_title": "El reencuentro de Manchón con Ángel Ortiz en el Extremadura - Betis: «Es como un hermano de toda la vida»",
+  "news_link": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/reencuentro-manchon-angel-ortiz-extremadura-betis-hermano-20261201111407-nts.html"
  },
  {
   "geo": "US",
   "term": "inter vs genoa",
-  "traffic": 2000,
+  "traffic": 5000,
   "topics": "",
   "econ": false,
   "news_title": "Thuram's nine-game home run lifts Inter 11 points clear of Juventus -",
   "news_link": "https://www.juvefc.com/thurams-nine-game-home-run-lifts-inter-11-points-clear-of-juventus/"
+ },
+ {
+  "geo": "US",
+  "term": "baaja",
+  "traffic": 2000,
+  "topics": "정치·관세",
+  "econ": true,
+  "news_title": "US House advances Trump-backed energy permitting bill",
+  "news_link": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries"
+ },
+ {
+  "geo": "US",
+  "term": "bayern munich",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Preview: Bayern vs. Hertha Berlin, DFB Cup round of 16",
+  "news_link": "https://fcbayern.com/en/news/matchpreviews/2026/11/preview-bayern-hertha-berlin-dfb-cup-round-of-16"
+ },
+ {
+  "geo": "US",
+  "term": "singer",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "American singer who erred on 'O Canada' lyrics aces second chance in Toronto",
+  "news_link": "https://www.espn.com/nhl/story/_/id/50649395/singer-erred-o-canada-lyrics-aces-anthem-toronto"
  },
  {
   "geo": "US",
@@ -136,12 +145,12 @@
  },
  {
   "geo": "US",
-  "term": "huw edwards",
+  "term": "cartagena - elche c. f.",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Channel 4 drops broadcast of Huw Edwards documentary after backlash",
-  "news_link": "https://www.bbc.com/news/live/cmregzrj72ylt"
+  "news_title": "Anselmi: “Hay que ser inteligentes y saber rotar y dosificar”",
+  "news_link": "https://as.com/futbol/anselmi-hay-que-ser-inteligentes-y-saber-rotar-y-dosificar-f202611-n/"
  },
  {
   "geo": "US",
@@ -154,29 +163,20 @@
  },
  {
   "geo": "US",
-  "term": "cartagena - elche c. f.",
+  "term": "europa - rayo vallecano",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Anselmi: “Hay que ser inteligentes y saber rotar y dosificar”",
-  "news_link": "https://as.com/futbol/anselmi-hay-que-ser-inteligentes-y-saber-rotar-y-dosificar-f202611-n/"
+  "news_title": "CE Europa vs Rayo Vallecano de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España",
+  "news_link": "https://www.dazn.com/es-ES/news/futbol/ce-europa-vs-rayo-vallecano-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/u0pbws7jxv78137m4hz8j6r0w"
  },
  {
   "geo": "US",
-  "term": "kickstarter",
+  "term": "patty hearst",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "GlowHint III touchscreen keyboard is crowdfunding for $389",
-  "news_link": "https://mezha.net/eng/news/mezha-df2a52994c4e80d6ae0fdad2_glowhint_iii_touchscreen/"
- },
- {
-  "geo": "US",
-  "term": "malika andrews",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "ESPN’s Malika Andrews details unusual invitation to Luka Doncic’s house",
-  "news_link": "https://sports.yahoo.com/nba/articles/espn-malika-andrews-details-unusual-184540595.html"
+  "news_title": "Patty Hearst's Family Gets Order Prohibiting Boyfriend From Controlling Health, Assets",
+  "news_link": "https://www.tmz.com/2026/12/01/patty-hearsts-family-files-guardianship-petition/"
  }
 ]
