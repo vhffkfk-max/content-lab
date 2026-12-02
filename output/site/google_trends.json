@@ -1,15 +1,6 @@
 [
  {
   "geo": "KR",
-  "term": "워렌버핏",
-  "traffic": 20000,
-  "topics": "",
-  "econ": false,
-  "news_title": "[속보] ‘투자의 신’ 워런 버핏 하늘로 돌아가다, 96세",
-  "news_link": "https://www.chosun.com/economy/int_economy/2026/12/02/ZFR4S6W5PJAGTCSTNHMZFE5LPU/"
- },
- {
-  "geo": "KR",
   "term": "퇴직",
   "traffic": 10000,
   "topics": "연금·절세",
@@ -28,30 +19,39 @@
  },
  {
   "geo": "KR",
-  "term": "마우리시오 포체티노",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "'세계적인 명문 구단의 처참한 몰락' 맨유, 52년 만의 강등 위기...BBC가 분석한 최악의 시나리오, 선수 대거 매각에 후원 계약 해지까지",
-  "news_link": "https://www.chosun.com/sports/world-football/2026/12/01/GQ3WINRTMJSDEZBVMIYWIZJRGQ/"
- },
- {
-  "geo": "KR",
-  "term": "송지효",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "김유정 친엄마 송지효…‘100일의 거짓말’ 비하인드 공개",
-  "news_link": "https://www.donga.com/news/Culture/article/all/20261202/135126626/1"
+  "term": "엔화",
+  "traffic": 1000,
+  "topics": "환율·달러",
+  "econ": true,
+  "news_title": "1320원대 안착한 환율…연말 '24조 역외송금' 변수될까 [분석+]",
+  "news_link": "https://www.hankyung.com/article/2026120121136"
  },
  {
   "geo": "KR",
   "term": "인천발 ktx",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "박해철 의원, 초지역 KTX 공사 현장 점검...역사 증축 공정률 84.7%",
   "news_link": "https://www.kmaeil.com/news/articleView.html?idxno=660530"
+ },
+ {
+  "geo": "KR",
+  "term": "필라데피아 대 멤피스",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Grizzlies vs. 76ers Injury Report: 9 Players Ruled Out",
+  "news_link": "https://sports.yahoo.com/nba/articles/grizzlies-vs-76ers-injury-report-194752197.html"
+ },
+ {
+  "geo": "KR",
+  "term": "일본 u-17 축구 국가대표팀",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "조별리그에만 9만 6천 관중 운집, 한국 해트트릭 작렬한 월드컵 ‘U-17 분위기 활활’",
+  "news_link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022604"
  },
  {
   "geo": "KR",
@@ -68,8 +68,8 @@
   "traffic": 100,
   "topics": "실적발표",
   "econ": true,
-  "news_title": "마벨, 3분기 실적 가까스로 상회에 시간 외서 6%↓",
-  "news_link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447547"
+  "news_title": "마벨, 실적 발표 후 시간외거래서↓…4Q 가이던스 '실망'",
+  "news_link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01659686645674584"
  },
  {
   "geo": "KR",
@@ -82,101 +82,101 @@
  },
  {
   "geo": "KR",
-  "term": "탈세",
+  "term": "전주시장",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "\"저 사람 탈세한 것 같아요\"…국세청 계장까지 끼어든 이유",
-  "news_link": "https://www.hankyung.com/article/2026113099251"
+  "news_title": "전북시민단체 \"전주시장, 옛 대한방직 부지 협약 해지해야\"",
+  "news_link": "https://www.yna.co.kr/view/AKR20261130084600055"
  },
  {
   "geo": "US",
-  "term": "arkansas vs unc",
-  "traffic": 5000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Men's Basketball Hosting Arkansas Tuesday Night In SEC/ACC Challenge - University of North Carolina Athletics",
-  "news_link": "https://goheels.com/news/2026/11/30/mens-basketball-hosting-arkansas-tuesday-night-in-sec-acc-challenge"
- },
- {
-  "geo": "US",
-  "term": "raptors vs rockets",
-  "traffic": 5000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Toronto Raptors @ Houston Rockets Odds",
-  "news_link": "https://sportsbook.fanduel.com/basketball/nba/toronto-raptors-@-houston-rockets-36377759"
- },
- {
-  "geo": "US",
-  "term": "jarren duran",
+  "term": "clippers vs suns",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Phillies exit Jarren Duran trade market to Red Sox’s dismay with underwhelming signings",
-  "news_link": "https://bosoxinjection.com/phillies-exit-jarren-duran-trade-market-to-red-soxs-dismay-with-underwhelming-signings"
+  "news_title": "Game Preview: Suns have a chance to stop the bleeding against the Clippers",
+  "news_link": "https://sports.yahoo.com/nba/articles/game-preview-suns-chance-stop-210000067.html"
  },
  {
   "geo": "US",
-  "term": "conference championship games",
-  "traffic": 500,
+  "term": "michigan basketball",
+  "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Inside the death of college football conference championship games, and what comes next",
-  "news_link": "https://sports.yahoo.com/college-football/article/inside-the-death-of-college-football-conference-championship-games-and-what-comes-next-195549180.html"
+  "news_title": "Wolverines to Return to Crisler Center to Host Mississippi Valley State",
+  "news_link": "https://mgoblue.com/news/2026/11/28/mens-basketball-wolverines-to-return-to-crisler-center-to-host-mississippi-valley-state"
  },
  {
   "geo": "US",
-  "term": "estatus de protección temporal",
-  "traffic": 500,
+  "term": "rutgers vs indiana",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Nueva York pierde 3,170 millones de dólares tras cancelación del TPS a 40,000 inmigrantes",
-  "news_link": "https://www.univision.com/noticias/inmigracion/nueva-york-pierde-3-170-millones-de-dolares-tras-cancelacion-del-tps-a-40-000-inmigrantes"
+  "news_title": "Scouting report & preview: No. 19 Indiana basketball vs. Rutgers",
+  "news_link": "https://247sports.com/college/indiana/longformarticle/scouting-report-preview-no-19-indiana-basketball-vs-rutgers-293684510/"
  },
  {
   "geo": "US",
-  "term": "jack dingle packers roster move",
-  "traffic": 500,
+  "term": "ty jerome",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Packers release rookie LB from practice squad",
-  "news_link": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/01/packers-release-rookie-lb-jack-dingle-from-practice-squad/93038996007/"
+  "news_title": "Darryn Peterson 'Didn't Even Know' Who Ty Jerome Was Before 45-Point Game for Grizzlies vs. Jazz",
+  "news_link": "https://bleacherreport.com/articles/25540058-darryn-peterson-didnt-even-know-who-ty-jerome-was-45-point-game-grizzlies-vs-jazz"
  },
  {
   "geo": "US",
-  "term": "kris murray",
-  "traffic": 500,
+  "term": "uni vs kansas",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Grizzlies’ Forward Kris Murray Making Strong Case for Bigger Role",
-  "news_link": "https://sports.yahoo.com/nba/articles/grizzlies-forward-kris-murray-making-204554912.html"
+  "news_title": "Preview: KU to be without Stokes as it hosts Northern Iowa",
+  "news_link": "https://www2.ljworld.com/sports/ku-mens-basketball/2026/nov/30/preview-ku-to-be-without-stokes-as-it-hosts-northern-iowa/"
  },
  {
   "geo": "US",
-  "term": "laura ingraham",
+  "term": "alcorn state vs iowa state",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "USAID documents reveal agency's push to control \"disinformation\"",
-  "news_link": "https://www.cbsnews.com/news/usaid-documents-tech-companies-disinformation/"
+  "news_title": "Iowa State basketball vs. Alcorn State live game updates, TV channel",
+  "news_link": "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-mens/2026/12/01/iowa-state-basketball-alcorn-state-live-game-updates-tv-channel-cyclones--live/93028901007/"
  },
  {
   "geo": "US",
-  "term": "oil tanker",
+  "term": "cedric coward",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet",
-  "news_link": "https://www.reuters.com/world/europe/western-allies-weigh-more-ship-boardings-disrupt-russias-shadow-fleet-2026-12-01/"
+  "news_title": "Dominick Barlow And 76ers Take On Grizzlies On Dec. 1",
+  "news_link": "https://www.fanduel.com/research/nba/player-news/game-updates/dominick-barlow-and-76ers-play-grizzlies-on-december-1-2026"
  },
  {
   "geo": "US",
-  "term": "venezuela",
+  "term": "cillian murphy",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Machado Proposes Venezuela Oil Law to Spur Investment Boom",
-  "news_link": "https://www.bloomberg.com/news/articles/2026-11-30/venezuela-s-machado-plans-new-oil-law-to-unleash-investment-boom"
+  "news_title": "James Bond: Cillian Murphy Villain Casting for Robert Pattinson’s 007 Movie Gets Encouraging Update",
+  "news_link": "https://www.yahoo.com/entertainment/movies/articles/james-bond-cillian-murphy-villain-173451271.html"
+ },
+ {
+  "geo": "US",
+  "term": "emma ai",
+  "traffic": 500,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "TikTok Can’t Get Enough of AI Emma, a Hyper-Realistic Black Avatar",
+  "news_link": "https://www.theroot.com/tiktok-can-t-get-enough-of-ai-emma-a-hyper-realistic-b-2000136706"
+ },
+ {
+  "geo": "US",
+  "term": "kelly osbourne sid wilson split",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Kelly Osbourne reveals why she ended engagement with Sid Wilson",
+  "news_link": "https://globalnews.ca/news/12171887/kelly-osbourne-reveals-why-ended-sid-wilson-engagement/"
  }
 ]
