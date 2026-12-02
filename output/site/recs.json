@@ -8,27 +8,13 @@
   "format": "릴스",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.21,
+  "kr_avg": 1.22,
   "kr_n": 61,
-  "foreign_avg": 2.59,
-  "foreign_n": 19
+  "foreign_avg": 2.54,
+  "foreign_n": 20
  },
  {
   "rank": 2,
-  "topic": "정치·관세",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.73,
-  "kr_n": 93,
-  "foreign_avg": 2.25,
-  "foreign_n": 175
- },
- {
-  "rank": 3,
   "topic": "테슬라",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -38,8 +24,22 @@
   "slot": "오후(14~18시)",
   "kr_avg": 2.77,
   "kr_n": 37,
-  "foreign_avg": 2.47,
+  "foreign_avg": 2.46,
   "foreign_n": 40
+ },
+ {
+  "rank": 3,
+  "topic": "정치·관세",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.71,
+  "kr_n": 94,
+  "foreign_avg": 2.25,
+  "foreign_n": 172
  },
  {
   "rank": 4,
@@ -52,8 +52,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 4.26,
   "kr_n": 3,
-  "foreign_avg": 2.25,
-  "foreign_n": 52
+  "foreign_avg": 2.14,
+  "foreign_n": 51
  },
  {
   "rank": 5,
@@ -65,23 +65,23 @@
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 1.89,
-  "kr_n": 731,
+  "kr_n": 732,
   "foreign_avg": 2.54,
-  "foreign_n": 500
+  "foreign_n": 499
  },
  {
   "rank": 6,
   "topic": "비트코인",
-  "kind": "해외 선행 주제 (선점 기회)",
+  "kind": "국내·해외 모두 강세",
   "confidence": "높음",
   "title_idea": "[오늘] 비트코인에 무슨 일이? 1분 요약",
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.19,
+  "kr_avg": 1.21,
   "kr_n": 14,
-  "foreign_avg": 1.7,
-  "foreign_n": 202
+  "foreign_avg": 1.65,
+  "foreign_n": 200
  },
  {
   "rank": 7,
@@ -92,7 +92,7 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.11,
+  "kr_avg": 2.12,
   "kr_n": 90,
   "foreign_avg": 2.22,
   "foreign_n": 39
@@ -106,8 +106,8 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.58,
-  "kr_n": 47,
+  "kr_avg": 1.57,
+  "kr_n": 48,
   "foreign_avg": 1.25,
   "foreign_n": 33
  }
