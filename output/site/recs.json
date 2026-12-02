@@ -8,8 +8,8 @@
   "format": "릴스",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.22,
-  "kr_n": 61,
+  "kr_avg": 1.21,
+  "kr_n": 62,
   "foreign_avg": 2.59,
   "foreign_n": 19
  },
@@ -22,27 +22,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.69,
-  "kr_n": 95,
+  "kr_avg": 1.73,
+  "kr_n": 93,
   "foreign_avg": 2.25,
   "foreign_n": 174
  },
  {
   "rank": 3,
-  "topic": "알트코인",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 알트코인에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 4.28,
-  "kr_n": 3,
-  "foreign_avg": 2.26,
-  "foreign_n": 52
- },
- {
-  "rank": 4,
   "topic": "테슬라",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -50,10 +36,24 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.66,
-  "kr_n": 39,
+  "kr_avg": 2.71,
+  "kr_n": 38,
   "foreign_avg": 2.54,
   "foreign_n": 39
+ },
+ {
+  "rank": 4,
+  "topic": "알트코인",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] 알트코인에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 4.26,
+  "kr_n": 3,
+  "foreign_avg": 2.26,
+  "foreign_n": 52
  },
  {
   "rank": 5,
@@ -65,7 +65,7 @@
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 1.87,
-  "kr_n": 733,
+  "kr_n": 735,
   "foreign_avg": 2.53,
   "foreign_n": 500
  },
@@ -78,10 +78,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.14,
+  "kr_avg": 1.17,
   "kr_n": 14,
   "foreign_avg": 1.71,
-  "foreign_n": 202
+  "foreign_n": 201
  },
  {
   "rank": 7,
@@ -92,23 +92,23 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.15,
+  "kr_avg": 2.11,
   "kr_n": 90,
   "foreign_avg": 2.15,
   "foreign_n": 41
  },
  {
   "rank": 8,
-  "topic": "빅테크",
+  "topic": "물가·경기",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
-  "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
+  "title_idea": "[오늘] 물가·경기에 무슨 일이? 1분 요약",
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.45,
-  "kr_n": 36,
-  "foreign_avg": 1.91,
-  "foreign_n": 61
+  "kr_avg": 1.55,
+  "kr_n": 48,
+  "foreign_avg": 1.25,
+  "foreign_n": 33
  }
 ]
