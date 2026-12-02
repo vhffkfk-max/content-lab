@@ -1,33 +1,6 @@
 [
  {
   "geo": "KR",
-  "term": "영동 고속도로",
-  "traffic": 10000,
-  "topics": "",
-  "econ": false,
-  "news_title": "‘영동고속도로서 역주행’…승용차·버스 정면 충돌...80대 운전자와 동승자 사망",
-  "news_link": "https://www.munhwa.com/article/11635565"
- },
- {
-  "geo": "KR",
-  "term": "이상화",
-  "traffic": 10000,
-  "topics": "",
-  "econ": false,
-  "news_title": "\"눈치 볼 수밖에\" 강남, 이상화와 결혼 7년만 합의서...왜?",
-  "news_link": "https://www.mt.co.kr/entertainment/2026/12/02/2026120205445064373"
- },
- {
-  "geo": "KR",
-  "term": "일본",
-  "traffic": 5000,
-  "topics": "",
-  "econ": false,
-  "news_title": "축구 막내들도 일본에 졌다... U-17 월드컵 32강서 탈락",
-  "news_link": "https://www.chosun.com/international/international_general/2026/12/01/WSVZV6YDVBDVRILP754D3JNXSQ/"
- },
- {
-  "geo": "KR",
   "term": "로스 앤젤레스 fc",
   "traffic": 1000,
   "topics": "",
@@ -37,12 +10,21 @@
  },
  {
   "geo": "KR",
+  "term": "거점 국립 대학교",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "[단독]李 “TK 안고 가야”…‘서울대 10개 만들기’에 경북대 추가 지시",
+  "news_link": "https://www.donga.com/news/Politics/article/all/20261202/135128290/1"
+ },
+ {
+  "geo": "KR",
   "term": "경기남부광역철도",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "성남 지나는 ‘GTX-D’ 5차 국가철도망 반영…도촌야탑역 신설 대안되나",
-  "news_link": "https://www.kyeongin.com/article/1775822"
+  "news_title": "부울경 숙원 ‘동대구~창원~가덕도신공항 고속화철도’ 5차 국가철도망 반영",
+  "news_link": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261202.99099000544"
  },
  {
   "geo": "KR",
@@ -50,8 +32,26 @@
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "[속보]여야 예산안 합의…정부안서 4.1조원 증액",
-  "news_link": "https://www.donga.com/news/Politics/article/all/20261202/135127525/1"
+  "news_title": "장동혁, 여야 합의 예산안 맹비난‥\"대통령이 100조 털어먹겠다는 것\"",
+  "news_link": "https://imnews.imbc.com/news/2026/politics/article/6870334_36911.html"
+ },
+ {
+  "geo": "KR",
+  "term": "더스쿠프",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "",
+  "news_link": ""
+ },
+ {
+  "geo": "KR",
+  "term": "미래에셋",
+  "traffic": 200,
+  "topics": "ETF·지수투자",
+  "econ": true,
+  "news_title": "[게시판] 미래에셋 런던법인, 英리테일 ETF 시장 유동성 공급",
+  "news_link": "https://www.yna.co.kr/view/AKR20261202071600008"
  },
  {
   "geo": "KR",
@@ -64,12 +64,21 @@
  },
  {
   "geo": "KR",
+  "term": "신세계백화점",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "이마트는 합치고 롯데는 나누고…'유통 맞수'의 다른 선택",
+  "news_link": "https://zdnet.co.kr/view/?no=20261201161201"
+ },
+ {
+  "geo": "KR",
   "term": "오마이뉴스",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "\"유시민 작가, 고맙다\"는 박용진의 반어법",
-  "news_link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290525"
+  "news_title": "'집사는 누구를 위해 일하나', 데이터저널리즘 어워드 수상",
+  "news_link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290611"
  },
  {
   "geo": "KR",
@@ -79,15 +88,6 @@
   "econ": false,
   "news_title": "싼 맛에 중국산 TV 사는 줄 알았는데…2030 '뜻밖의 선택' [텔레비전(戰)]",
   "news_link": "https://www.hankyung.com/article/202612012715g"
- },
- {
-  "geo": "KR",
-  "term": "미래에셋",
-  "traffic": 100,
-  "topics": "ETF·지수투자",
-  "econ": true,
-  "news_title": "[게시판] 미래에셋 런던법인, 英리테일 ETF 시장 유동성 공급",
-  "news_link": "https://www.yna.co.kr/view/AKR20261202071600008"
  },
  {
   "geo": "US",
@@ -100,15 +100,6 @@
  },
  {
   "geo": "US",
-  "term": "wolves",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "There Are Two More Dire Wolf Puppies In the World",
-  "news_link": "https://time.com/article/2026/12/01/dire-wolf-puppies-colossal-biosciences/"
- },
- {
-  "geo": "US",
   "term": "ayo dosunmu",
   "traffic": 500,
   "topics": "",
@@ -118,12 +109,21 @@
  },
  {
   "geo": "US",
-  "term": "joan beringer",
+  "term": "mortgage loan rates today",
+  "traffic": 500,
+  "topics": "부동산",
+  "econ": true,
+  "news_title": "Mortgage Rates Jump Higher",
+  "news_link": "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12012026"
+ },
+ {
+  "geo": "US",
+  "term": "aislinn derbez",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Rudy Gobert’s Timberwolves Protégé Is Starting to Figure It Out",
-  "news_link": "https://www.newsbreak.com/sportsnaut-509592/5041693982485-rudy-gobert-s-timberwolves-prot-g-is-starting-to-figure-it-out"
+  "news_title": "Aislinn Derbez y Mauricio Ochmann celebran juntos la llegada de nuevo integrante a la familia",
+  "news_link": "https://www.univision.com/famosos/aislinn-derbez-mauricio-ochmann-nuevo-integrante-familia"
  },
  {
   "geo": "US",
@@ -131,35 +131,35 @@
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Jim Caviezel’s Latest Action Flop Officially Removed From 1,300 Theaters",
-  "news_link": "https://collider.com/jim-caviezel-ghost-soldier-action-movie-removed-from-1300-theaters-box-office/"
+  "news_title": "R-Rated Mel Gibson Classic, Called 'One of the Greatest Movies Ever' is Officially Being Removed From Paramount+",
+  "news_link": "https://www.mensjournal.com/entertainment/r-rated-mel-gibson-classic-called-one-of-the-greatest-movies-ever-is-officially-being-removed-from-paramount"
  },
  {
   "geo": "US",
-  "term": "sebastian stan",
+  "term": "scoot henderson",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Sebastian Stan: Thunderbolts Was Success Despite Box Office, Had Nuance",
-  "news_link": "https://variety.com/2026/film/news/sebastian-stan-thunderbolts-marvel-success-box-office-1236959632/"
+  "news_title": "Blazers Send Scoot Henderson to Clippers in Intriguing Trade Idea",
+  "news_link": "https://www.si.com/nba/trailblazers/onsi/blazers-send-scoot-henderson-clippers-intriguing-trade-idea"
  },
  {
   "geo": "US",
-  "term": "trey lyles",
+  "term": "singapore airlines",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "RandBall: This bench player’s ‘winning plays’ are fueling Timberwolves’ winning ways",
-  "news_link": "https://www.startribune.com/minnesota-timberwolves-oklahoma-city-thunder-game-time-tv-trey-lyles-stats-anthony-edwards-injury/601926784"
+  "news_title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India",
+  "news_link": "https://www.wsj.com/business/airlines/singapore-airlines-to-invest-up-to-940-7m-in-struggling-air-india-98921a2e"
  },
  {
   "geo": "US",
-  "term": "wolves vs blazers",
+  "term": "what time will spotify wrapped come out",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Trail Blazers 112-109 Pelicans (Nov 29, 2026) Final Score",
-  "news_link": "https://www.espn.com/nba/game/_/gameId/401910058/pelicans-trail-blazers"
+  "news_title": "When Is Spotify Wrapped 2026 Coming Out? Here’s The Likely Release Date",
+  "news_link": "https://www.forbes.com/sites/monicamercuri/2026/11/30/spotify-wrapped-2026-is-likely-dropping-this-week-heres-when/"
  },
  {
   "geo": "US",
@@ -172,11 +172,11 @@
  },
  {
   "geo": "US",
-  "term": "zyon pullin",
-  "traffic": 200,
+  "term": "salli newman",
+  "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Timberwolves Two-Way Zyon Pullin Reflects on Opportunity in LaMelo Ball’s Absence",
-  "news_link": "https://sports.yahoo.com/nba/articles/timberwolves-two-way-zyon-pullin-152417356.html"
+  "news_title": "‘The Hunting Wives’ Dedicates Season 2 Finale Episode to Salli Newman",
+  "news_link": "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135"
  }
 ]
