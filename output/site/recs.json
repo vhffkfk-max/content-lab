@@ -8,7 +8,7 @@
   "format": "릴스",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.21,
+  "kr_avg": 1.2,
   "kr_n": 62,
   "foreign_avg": 2.59,
   "foreign_n": 19
@@ -24,7 +24,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.73,
   "kr_n": 93,
-  "foreign_avg": 2.24,
+  "foreign_avg": 2.25,
   "foreign_n": 175
  },
  {
@@ -57,20 +57,6 @@
  },
  {
   "rank": 5,
-  "topic": "비트코인",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 비트코인에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.22,
-  "kr_n": 14,
-  "foreign_avg": 1.71,
-  "foreign_n": 201
- },
- {
-  "rank": 6,
   "topic": "AI·반도체",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -81,7 +67,21 @@
   "kr_avg": 1.9,
   "kr_n": 729,
   "foreign_avg": 2.53,
-  "foreign_n": 499
+  "foreign_n": 500
+ },
+ {
+  "rank": 6,
+  "topic": "비트코인",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] 비트코인에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.2,
+  "kr_n": 14,
+  "foreign_avg": 1.71,
+  "foreign_n": 201
  },
  {
   "rank": 7,
@@ -94,8 +94,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 2.12,
   "kr_n": 90,
-  "foreign_avg": 2.16,
-  "foreign_n": 41
+  "foreign_avg": 2.19,
+  "foreign_n": 40
  },
  {
   "rank": 8,
