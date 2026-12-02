@@ -1,6 +1,15 @@
 [
  {
   "geo": "KR",
+  "term": "영동 고속도로",
+  "traffic": 10000,
+  "topics": "",
+  "econ": false,
+  "news_title": "‘영동고속도로서 역주행’…승용차·버스 정면 충돌...80대 운전자와 동승자 사망",
+  "news_link": "https://www.munhwa.com/article/11635565"
+ },
+ {
+  "geo": "KR",
   "term": "이상화",
   "traffic": 10000,
   "topics": "",
@@ -10,12 +19,21 @@
  },
  {
   "geo": "KR",
-  "term": "영동 고속도로",
+  "term": "일본",
   "traffic": 5000,
   "topics": "",
   "econ": false,
-  "news_title": "고속도로 잘못 진입한 승용차 역주행…버스 충돌해 80대 부부 사망",
-  "news_link": "https://www.donga.com/news/Society/article/all/20261202/135126727/2"
+  "news_title": "축구 막내들도 일본에 졌다... U-17 월드컵 32강서 탈락",
+  "news_link": "https://www.chosun.com/international/international_general/2026/12/01/WSVZV6YDVBDVRILP754D3JNXSQ/"
+ },
+ {
+  "geo": "KR",
+  "term": "로스 앤젤레스 fc",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "‘총력전 예고!’ 손흥민의 대활약이 절실하다, LAFC 감독 “사실상 결승전, 힘든 승부가 될 것” PO 3차전...",
+  "news_link": "https://sports.khan.co.kr/article/202612020909003"
  },
  {
   "geo": "KR",
@@ -28,39 +46,21 @@
  },
  {
   "geo": "KR",
-  "term": "일본",
-  "traffic": 500,
-  "topics": "환율·달러",
-  "econ": true,
-  "news_title": "K농기자재, 일본·튀르키예서 116만달러 수출협약",
-  "news_link": "https://www.etnews.com/20261202000333"
- },
- {
-  "geo": "KR",
-  "term": "거점국립대학교",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "[단독]李 “TK 안고 가야”…‘서울대 10개 만들기’에 경북대 추가 지시",
-  "news_link": "https://www.donga.com/news/Politics/article/all/20261202/135128290/1"
- },
- {
-  "geo": "KR",
-  "term": "구직",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "“400명 뽑는데 800명 몰렸다”…쿠팡 물류센터로 쏠린 구직 열기, 왜?",
-  "news_link": "https://www.donga.com/news/Society/article/all/20261202/135126635/1"
- },
- {
-  "geo": "KR",
   "term": "국채",
   "traffic": 200,
-  "topics": "금리·연준",
-  "econ": true,
-  "news_title": "\"연준 워시 의장, 2011년 유럽의 큰 실수 답습 말라\"",
-  "news_link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447667"
+  "topics": "",
+  "econ": false,
+  "news_title": "[속보]여야 예산안 합의…정부안서 4.1조원 증액",
+  "news_link": "https://www.donga.com/news/Politics/article/all/20261202/135127525/1"
+ },
+ {
+  "geo": "KR",
+  "term": "빈곤",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "고령층, 지인과 만남 줄고 6.5년은 아픈 채 살아",
+  "news_link": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612021113581504"
  },
  {
   "geo": "KR",
@@ -73,15 +73,6 @@
  },
  {
   "geo": "KR",
-  "term": "이수현",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
-  "news_link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034"
- },
- {
-  "geo": "KR",
   "term": "텔레비전",
   "traffic": 200,
   "topics": "",
@@ -90,85 +81,76 @@
   "news_link": "https://www.hankyung.com/article/202612012715g"
  },
  {
-  "geo": "US",
-  "term": "josh green",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Josh Green will not return against the Warriors",
-  "news_link": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/josh-green-will-not-return-against-the-warriors"
+  "geo": "KR",
+  "term": "미래에셋",
+  "traffic": 100,
+  "topics": "ETF·지수투자",
+  "econ": true,
+  "news_title": "[게시판] 미래에셋 런던법인, 英리테일 ETF 시장 유동성 공급",
+  "news_link": "https://www.yna.co.kr/view/AKR20261202071600008"
  },
  {
   "geo": "US",
-  "term": "weather las vegas",
-  "traffic": 1000,
+  "term": "las vegas weather",
+  "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Live updates: Storm brings rain, flood to Las Vegas valley",
-  "news_link": "https://www.8newsnow.com/weather/las-vegas-storm-live-updates/"
+  "news_title": "Flood Watch issued for Las Vegas as heavy rain moves in Tuesday evening",
+  "news_link": "https://www.fox5vegas.com/2026/11/30/stormy-week-ahead-las-vegas/"
  },
  {
   "geo": "US",
-  "term": "draymond green",
+  "term": "wolves",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "There Are Two More Dire Wolf Puppies In the World",
+  "news_link": "https://time.com/article/2026/12/01/dire-wolf-puppies-colossal-biosciences/"
+ },
+ {
+  "geo": "US",
+  "term": "ayo dosunmu",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Are the Warriors better without Draymond Green? Georges Niang disagrees - The Athletic",
-  "news_link": "https://www.nytimes.com/athletic/7826761/2026/12/01/georges-niang-draymond-green-warriors-nba/"
+  "news_title": "Timberwolves 116-98 Kings (Nov 29, 2026) Game Recap",
+  "news_link": "https://www.espn.com/nba/recap/_/gameId/401910060"
  },
  {
   "geo": "US",
-  "term": "aaron judge",
+  "term": "joan beringer",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Aaron Judge Injury Concern Addressed in New Update by Yankees' Brian Cashman",
-  "news_link": "https://bleacherreport.com/articles/25540286-aaron-judge-injury-concern-addressed-new-update-yankees-brian-cashman"
+  "news_title": "Rudy Gobert’s Timberwolves Protégé Is Starting to Figure It Out",
+  "news_link": "https://www.newsbreak.com/sportsnaut-509592/5041693982485-rudy-gobert-s-timberwolves-prot-g-is-starting-to-figure-it-out"
  },
  {
   "geo": "US",
-  "term": "los angeles kings",
+  "term": "mel gibson",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "LA Kings to Host Annual Toy Drive at Crypto.com Arena",
-  "news_link": "https://www.nhl.com/kings/news/la-kings-to-host-annual-toy-drive-at-crypto-com-arena"
+  "news_title": "Jim Caviezel’s Latest Action Flop Officially Removed From 1,300 Theaters",
+  "news_link": "https://collider.com/jim-caviezel-ghost-soldier-action-movie-removed-from-1300-theaters-box-office/"
  },
  {
   "geo": "US",
-  "term": "recent earthquakes in alaska",
+  "term": "sebastian stan",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Earthquakes have rattled California, Alaska and Mexico in 3 days. Here’s what’s going on",
-  "news_link": "https://www.cnn.com/2026/12/01/us/earthquakes-alaska-california-mexico-vis"
+  "news_title": "Sebastian Stan: Thunderbolts Was Success Despite Box Office, Had Nuance",
+  "news_link": "https://variety.com/2026/film/news/sebastian-stan-thunderbolts-marvel-success-box-office-1236959632/"
  },
  {
   "geo": "US",
-  "term": "vegas golden knights",
+  "term": "trey lyles",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Golden Knights rookie Connelly injured in collision with Kings' Kempe",
-  "news_link": "https://www.sportsnet.ca/nhl/article/golden-knights-rookie-connelly-injured-in-collision-with-kings-kempe/"
- },
- {
-  "geo": "US",
-  "term": "vgk",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "12/1 Preview - Kuemper Expected, Laughton In + Laviolette on Home vs. Road Splits, Special Teams Improving, Test Of A Week",
-  "news_link": "https://lakingsinsider.com/2026/12/01/12-1-preview-kuemper-expected-laughton-in-laviolette-on-home-vs-road-splits-special-teams-improving-test-of-a-week/"
- },
- {
-  "geo": "US",
-  "term": "warriors game today",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Warriors 105-103 Clippers (Nov 29, 2026) Game Recap",
-  "news_link": "https://www.espn.com/nba/recap/_/gameId/401910059"
+  "news_title": "RandBall: This bench player’s ‘winning plays’ are fueling Timberwolves’ winning ways",
+  "news_link": "https://www.startribune.com/minnesota-timberwolves-oklahoma-city-thunder-game-time-tv-trey-lyles-stats-anthony-edwards-injury/601926784"
  },
  {
   "geo": "US",
@@ -178,5 +160,23 @@
   "econ": false,
   "news_title": "Trail Blazers 112-109 Pelicans (Nov 29, 2026) Final Score",
   "news_link": "https://www.espn.com/nba/game/_/gameId/401910058/pelicans-trail-blazers"
+ },
+ {
+  "geo": "US",
+  "term": "yaroslav amosov",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Ian Machado Garry Says Yaroslav Amosov Has a Padded Record",
+  "news_link": "https://sports.yahoo.com/mma/articles/ian-machado-garry-says-yaroslav-045131493.html"
+ },
+ {
+  "geo": "US",
+  "term": "zyon pullin",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Timberwolves Two-Way Zyon Pullin Reflects on Opportunity in LaMelo Ball’s Absence",
+  "news_link": "https://sports.yahoo.com/nba/articles/timberwolves-two-way-zyon-pullin-152417356.html"
  }
 ]
