@@ -1,44 +1,35 @@
 [
  {
   "geo": "KR",
-  "term": "현대 싼타페",
+  "term": "주가",
+  "traffic": 20000,
+  "topics": "초보·투자마인드",
+  "econ": true,
+  "news_title": "“공짜인데 복리처럼 불어나”…버핏이 전한 마지막 투자 철학? [지금뉴스]",
+  "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8728851"
+ },
+ {
+  "geo": "KR",
+  "term": "김건희",
   "traffic": 2000,
-  "topics": "국내 대형주",
-  "econ": true,
-  "news_title": "현대차, 더 뉴 싼타페 티저 이미지 최초 공개 | 뉴스 | 현대자동차그룹",
-  "news_link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-new-santa-fe-teaser-image-first-reveal"
- },
- {
-  "geo": "KR",
-  "term": "뉴올리언스 대 la 레이커스",
-  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Los Angeles Lakers at New Orleans Pelicans - NBA Game Summary - Dec 02, 2026",
-  "news_link": "https://www.usatoday.com/sports/nba/event/2026/3018913/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=5"
+  "news_title": "[속보] 대법, 김건희 ‘매관매직’ 징역 5년 확정…총 형량 9년",
+  "news_link": "https://www.khan.co.kr/article/202612031114011"
  },
  {
   "geo": "KR",
-  "term": "대기업",
-  "traffic": 500,
-  "topics": "국내 대형주",
-  "econ": true,
-  "news_title": "삼성전자, 장애인 2146명 고용 ‘최다’…대기업 증가세는 둔화",
-  "news_link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02066406645674912"
- },
- {
-  "geo": "KR",
-  "term": "보이스 피싱",
-  "traffic": 500,
+  "term": "cgv",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "[단독] 전화금융 사기범, 도주 우려에도 영장 기각…결국 해외로 달아나",
-  "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8727950"
+  "news_title": "Director Na Hong-jin's 'HOPE' Heads to Netflix Worldwide on December 9",
+  "news_link": "http://mnews.sbs.co.kr/news/endPage.do?serviceDt=&newsId=N1008874048&gubun=95"
  },
  {
   "geo": "KR",
   "term": "sk텔레콤",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은?",
@@ -46,21 +37,39 @@
  },
  {
   "geo": "KR",
-  "term": "보현산댐 출렁다리",
-  "traffic": 200,
+  "term": "일본 엔",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "",
-  "news_link": ""
+  "news_title": "원화 강세에 엔저까지… 100엔당 820원대, 19년 만에 최저",
+  "news_link": "https://www.chosun.com/economy/economy_general/2026/12/03/HYWRUQCQVJEMLLZF6M5CFA4V7M/"
  },
  {
   "geo": "KR",
-  "term": "일본 엔",
+  "term": "둠스데이 예매",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "“연말 일본여행이나 가볼까”…10만엔 환전 82만원대 ‘19년 만에 최저’",
-  "news_link": "https://www.mk.co.kr/news/economy/12224716"
+  "news_title": "연말 극장가 최대 빅매치…’듄스데이’ 출격 대기",
+  "news_link": "https://www.yonhapnewstv.co.kr/news/MYH20261202130820toT"
+ },
+ {
+  "geo": "KR",
+  "term": "번 노어 블레이즈",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "쿠로게임즈의 PvE 액션 대작 '번 노어 블레이즈' 최초 공개",
+  "news_link": "https://www.thisisgame.com/articles/433737"
+ },
+ {
+  "geo": "KR",
+  "term": "이창동",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "\"이창동 감독님, 뭐든 할게요\"‥한국말로 애원한 미국 여배우",
+  "news_link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870546_37012.html"
  },
  {
   "geo": "KR",
@@ -73,110 +82,101 @@
  },
  {
   "geo": "KR",
-  "term": "둠스데이 예매",
+  "term": "수소",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "연말 극장가 최대 빅매치…’듄스데이’ 출격 대기",
-  "news_link": "https://www.yonhapnewstv.co.kr/news/MYH20261202130820toT"
- },
- {
-  "geo": "KR",
-  "term": "아이폰 듀오",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "애플 첫 폴더블폰, 화면 균열·힌지 문제 속출에 수리 부품마저 부족",
-  "news_link": "https://www.chosun.com/economy/tech_it/2026/12/03/KRK6FDZBG5H2XNW36ZRIAQRB5A/"
+  "news_title": "비타민 C 녹인 물에 햇빛 쪼여 수소 만든다!",
+  "news_link": "https://www.electimes.com/news/articleView.html?idxno=375622"
  },
  {
   "geo": "US",
-  "term": "timberwolves vs clippers",
-  "traffic": 10000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Game Preview #23: Wolves at Clippers Game Thread",
-  "news_link": "https://www.canishoopus.com/timberwolves-game-previews/72701/nba-thread-los-angeles-clippers-darius-garland"
- },
- {
-  "geo": "US",
-  "term": "cruz azul",
+  "term": "mavs",
   "traffic": 5000,
   "topics": "",
   "econ": false,
-  "news_title": "Licensable picture: Liga MX - Semi Final - First Leg - Toluca v Cruz Azul",
-  "news_link": "https://www.reutersconnect.com/item/liga-mx-semi-final-first-leg-toluca-v-cruz-azul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzMwNkdUMTA"
+  "news_title": "Mavericks' arena reversal leaves Valley View Mall site facing another setback",
+  "news_link": "https://www.nbcdfw.com/news/local/mavericks-arena-reversal-leaves-valley-view-mall-site-facing-another-setback/4113504/"
  },
  {
   "geo": "US",
-  "term": "alabama basketball",
+  "term": "luka dončić",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Miami 87-81 Alabama (Nov 27, 2026) Game Recap",
-  "news_link": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401920543"
+  "news_title": "Lakers' Luka Doncic believes his red-hot start to season is 'very sustainable'",
+  "news_link": "https://www.espn.com/nba/story/_/id/50655112/lakers-doncic-believes-torrid-start-very-sustainable"
  },
  {
   "geo": "US",
-  "term": "houston dynamo vs san jose",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "San Jose Earthquakes, Houston Dynamo brace for dramatic series finale",
-  "news_link": "https://www.mlssoccer.com/news/san-jose-houston-brace-for-dramatic-series-finale"
- },
- {
-  "geo": "US",
-  "term": "nicole scherzinger",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Nicole Scherzinger and Fiancé Thom Evans End Engagement After 7 Years Together",
-  "news_link": "https://people.com/nicole-scherzinger-and-fiance-thom-evans-end-engagement-after-7-years-together-12283133"
- },
- {
-  "geo": "US",
-  "term": "jayson tatum",
+  "term": "dylan harper",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Longtime Celtics Insider Drops Blunt Take on Struggles Without Jaylen Brown",
-  "news_link": "https://sports.yahoo.com/nba/articles/longtime-celtics-insider-drops-blunt-001132508.html"
+  "news_title": "Dylan Harper to start Wednesday vs. Toronto",
+  "news_link": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/dylan-harper-to-start-wednesday-vs-toronto"
  },
  {
   "geo": "US",
-  "term": "mls playoff bracket",
+  "term": "ziaire williams",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Lakers’ Ziaire Williams knew ‘off the rip’ JJ Redick was right for his career",
+  "news_link": "https://www.ocregister.com/2026/12/02/lakers-ziaire-williams-knew-off-the-rip-jj-redick-was-right-for-his-career/"
+ },
+ {
+  "geo": "US",
+  "term": "carter bryant",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "The Verdict: Road to MLS Cup is wide open after Nashville, Miami fall early. Is that a good thing?",
-  "news_link": "https://www.nytimes.com/athletic/7824007/2026/11/30/mls-cup-playoffs-upsets-nashville-miami-round-one/"
+  "news_title": "It takes a team and a city to raise 'San Antonio’s mijo' Carter Bryant",
+  "news_link": "https://www.expressnews.com/sports/spurs/article/takes-team-city-raise-san-antonio-s-mijo-carter-22558625.php"
  },
  {
   "geo": "US",
-  "term": "jamal shead",
-  "traffic": 200,
+  "term": "darius garland",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "TOR starts Shead, Walter, Battle, Graves, Poeltl",
-  "news_link": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/tor-starts-shead-walter-battle-graves-poeltl"
+  "news_title": "Clippers 104-94 Suns (Dec 1, 2026) Game Recap",
+  "news_link": "https://www.espn.com/nba/recap/_/gameId/401910073"
  },
  {
   "geo": "US",
-  "term": "jamie dornan aragorn",
-  "traffic": 200,
+  "term": "michael porter jr.",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Jamie Dornan Says Viggo Mortensen Approved His Aragorn Casting",
-  "news_link": "https://mezha.net/eng/news/mezha-fa222d29849e617609fefb6c_jamie_dornan_says/"
+  "news_title": "Nets’ crunch-time woes becoming a growing trend after brutal collapse to Thunder",
+  "news_link": "https://nypost.com/2026/12/01/sports/nets-crunch-time-woes-becoming-a-growing-trend/"
  },
  {
   "geo": "US",
-  "term": "philadelphia union vs new england revolution standings",
+  "term": "nfl thanksgiving eve game ratings",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "First-ever Thanksgiving Eve NFL game draws 16.5 million to Netflix",
+  "news_link": "https://www.nytimes.com/athletic/7829221/2026/12/01/netflix-nfl-thanksgiving-eve-tv-ratings/"
+ },
+ {
+  "geo": "US",
+  "term": "ella rubin",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "PHOTOS: Best of Charlotte FC vs. Chicago Fire FC | November 28, 2026",
-  "news_link": "https://www.charlottefootballclub.com/photos/photos-best-of-charlotte-fc-vs-chicago-fire-fc-november-28-2026"
+  "news_title": "Rylee Arnold’s Boyfriend Walker Lyons Shares Message on Her DWTS Finale With Connor Wood",
+  "news_link": "https://www.eonline.com/news/1438392/dwts-rylee-arnold-shares-boyfriends-support-for-connor-wood-in-finale"
+ },
+ {
+  "geo": "US",
+  "term": "joan beringer",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "MIN starts Ayo, Shannon, Jaden, Kuminga, Beringer",
+  "news_link": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/min-starts-ayo-shannon-jaden-kuminga-beringer"
  }
 ]
