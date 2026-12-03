@@ -8,7 +8,7 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.92,
+  "kr_avg": 0.93,
   "kr_n": 52,
   "foreign_avg": 2.74,
   "foreign_n": 19
@@ -36,8 +36,8 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.74,
-  "kr_n": 91,
+  "kr_avg": 1.79,
+  "kr_n": 89,
   "foreign_avg": 2.29,
   "foreign_n": 171
  },
@@ -50,10 +50,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.89,
+  "kr_avg": 1.88,
   "kr_n": 717,
   "foreign_avg": 2.56,
-  "foreign_n": 501
+  "foreign_n": 500
  },
  {
   "rank": 5,
@@ -64,7 +64,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.16,
+  "kr_avg": 1.14,
   "kr_n": 14,
   "foreign_avg": 1.59,
   "foreign_n": 196
@@ -78,13 +78,27 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.99,
-  "kr_n": 84,
+  "kr_avg": 2.04,
+  "kr_n": 83,
   "foreign_avg": 2.28,
   "foreign_n": 36
  },
  {
   "rank": 7,
+  "topic": "빅테크",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 2.07,
+  "kr_n": 32,
+  "foreign_avg": 1.88,
+  "foreign_n": 62
+ },
+ {
+  "rank": 8,
   "topic": "테슬라",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -96,19 +110,5 @@
   "kr_n": 36,
   "foreign_avg": 2.65,
   "foreign_n": 35
- },
- {
-  "rank": 8,
-  "topic": "빅테크",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 2.08,
-  "kr_n": 32,
-  "foreign_avg": 1.88,
-  "foreign_n": 62
  }
 ]

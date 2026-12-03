@@ -2,34 +2,34 @@
  {
   "dim": "길이",
   "key": "100자 미만",
-  "n": 134,
+  "n": 135,
   "spread": 0.61,
   "rate": 1.6,
-  "vs": 3.04,
+  "vs": 3.06,
   "small": false
  },
  {
   "dim": "길이",
   "key": "100~300자",
-  "n": 257,
+  "n": 261,
   "spread": 0.19,
   "rate": 1.6,
-  "vs": 0.95,
+  "vs": 0.94,
   "small": false
  },
  {
   "dim": "길이",
   "key": "300~500자",
-  "n": 79,
-  "spread": 0.13,
-  "rate": 1.8,
-  "vs": 0.65,
+  "n": 84,
+  "spread": 0.12,
+  "rate": 1.9,
+  "vs": 0.6,
   "small": false
  },
  {
   "dim": "미디어",
   "key": "글만",
-  "n": 472,
+  "n": 482,
   "spread": 0.2,
   "rate": 1.7,
   "vs": 1.0,
@@ -39,44 +39,44 @@
   "dim": "첫 줄",
   "key": "속보형",
   "n": 13,
-  "spread": 0.68,
+  "spread": 0.69,
   "rate": 0.5,
-  "vs": 3.41,
+  "vs": 3.46,
+  "small": true
+ },
+ {
+  "dim": "첫 줄",
+  "key": "경험형",
+  "n": 15,
+  "spread": 0.26,
+  "rate": 2.4,
+  "vs": 1.28,
   "small": true
  },
  {
   "dim": "첫 줄",
   "key": "평서형",
-  "n": 334,
+  "n": 340,
   "spread": 0.25,
   "rate": 1.7,
-  "vs": 1.25,
+  "vs": 1.26,
   "small": false
  },
  {
   "dim": "첫 줄",
-  "key": "경험형",
-  "n": 14,
-  "spread": 0.23,
-  "rate": 2.7,
-  "vs": 1.17,
-  "small": true
- },
- {
-  "dim": "첫 줄",
   "key": "숫자형",
-  "n": 72,
-  "spread": 0.11,
+  "n": 73,
+  "spread": 0.12,
   "rate": 1.5,
-  "vs": 0.56,
+  "vs": 0.58,
   "small": false
  },
  {
   "dim": "첫 줄",
   "key": "질문형",
-  "n": 33,
+  "n": 35,
   "spread": 0.09,
-  "rate": 1.9,
+  "rate": 1.8,
   "vs": 0.45,
   "small": false
  }
