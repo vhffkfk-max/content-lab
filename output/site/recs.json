@@ -22,7 +22,7 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.92,
+  "kr_avg": 0.91,
   "kr_n": 48,
   "foreign_avg": 2.74,
   "foreign_n": 19
@@ -58,13 +58,13 @@
  {
   "rank": 5,
   "topic": "비트코인",
-  "kind": "국내·해외 모두 강세",
+  "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
   "title_idea": "[오늘] 비트코인에 무슨 일이? 1분 요약",
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.2,
+  "kr_avg": 1.19,
   "kr_n": 14,
   "foreign_avg": 1.6,
   "foreign_n": 196
@@ -78,13 +78,27 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.05,
+  "kr_avg": 2.06,
   "kr_n": 81,
   "foreign_avg": 2.28,
   "foreign_n": 36
  },
  {
   "rank": 7,
+  "topic": "테슬라",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "테슬라, 한 줄 정리",
+  "format": "단일 이미지",
+  "hook": "짧은 한 줄",
+  "slot": "오후(14~18시)",
+  "kr_avg": 2.82,
+  "kr_n": 36,
+  "foreign_avg": 2.6,
+  "foreign_n": 35
+ },
+ {
+  "rank": 8,
   "topic": "빅테크",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -96,19 +110,5 @@
   "kr_n": 32,
   "foreign_avg": 1.88,
   "foreign_n": 62
- },
- {
-  "rank": 8,
-  "topic": "테슬라",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "테슬라, 한 줄 정리",
-  "format": "단일 이미지",
-  "hook": "짧은 한 줄",
-  "slot": "오후(14~18시)",
-  "kr_avg": 2.9,
-  "kr_n": 35,
-  "foreign_avg": 2.59,
-  "foreign_n": 35
  }
 ]
