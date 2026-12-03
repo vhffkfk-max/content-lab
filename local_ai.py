@@ -227,6 +227,7 @@ def run_cycle():
         py("futures_brief.py", "--send", timeout=15 * 60)
         did.append("선물 브리핑")
 
+    AUTO_TRADERS = False   # 12/03 대표: 트레이더스 글은 담당자가 따로 있어 자동으로 안 만든다 (사이트 버튼 요청만)
     trds = [r["args"].get("room") for r in todo if r["job"] == "trd"]   # 사이트 버튼: 폴더별 요청은 모아서 한 번에, 전체 요청이 하나라도 있으면 전부
     if trds:
         refresh_news()
@@ -235,7 +236,7 @@ def run_cycle():
         else:
             py("trd_posts.py", "--force")
         did.append("트레이더스 글(요청)")
-    elif slot_once(state, "trd", (7, 18)) and py("trd_posts.py", "--due") == 0:
+    elif AUTO_TRADERS and slot_once(state, "trd", (7, 18)) and py("trd_posts.py", "--due") == 0:
         refresh_news()
         py("trd_posts.py")
         did.append("트레이더스 글")
