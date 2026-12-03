@@ -1,12 +1,12 @@
 {
- "at": "2026-12-04T04:08+09:00",
+ "at": "2026-12-04T05:08+09:00",
  "took_sec": 447,
  "steps": [
   {
    "step": "free_import.py",
    "ok": true,
    "sec": 16,
-   "note": "무료 크롤러 → 인스타 글 1767개 · 쓰레드 글 1754개 · X 글 4294개 · 인스타 계정 팔로워 141곳 (PC가 0.2시간 전에 올림)"
+   "note": "무료 크롤러 → 인스타 글 1775개 · 쓰레드 글 1757개 · X 글 4318개 · 인스타 계정 팔로워 141곳 (PC가 0.1시간 전에 올림)"
   },
   {
    "step": "threads_viral.py --export",
@@ -29,14 +29,14 @@
   {
    "step": "account_rank.py",
    "ok": true,
-   "sec": 43,
-   "note": "✅ 계정 순위: 1395곳, 벤치마킹(채널 상위 10%) 136곳, 아이템 참고 글 59개"
+   "sec": 48,
+   "note": "✅ 계정 순위: 1395곳, 벤치마킹(채널 상위 10%) 136곳, 아이템 참고 글 63개"
   },
   {
    "step": "threads_analyze.py",
    "ok": true,
-   "sec": 79,
-   "note": "✅ 쓰레드 글 29개 분석 · 공식 5개 (입력 13,152 / 출력 10,428 토큰)"
+   "sec": 65,
+   "note": "✅ 쓰레드 글 29개 분석 · 공식 5개 (입력 13,153 / 출력 8,577 토큰)"
   },
   {
    "step": "threads_types.py",
@@ -47,14 +47,14 @@
   {
    "step": "x_analyze.py",
    "ok": true,
-   "sec": 33,
-   "note": "✅ X·트루스 글 20개 분석 (입력 6,039 / 출력 6,289 토큰)"
+   "sec": 32,
+   "note": "✅ X·트루스 글 20개 분석 (입력 6,016 / 출력 6,347 토큰)"
   },
   {
    "step": "threads_mine_analyze.py",
    "ok": true,
-   "sec": 242,
-   "note": "✅ 황소개미 진단 (등급 C-, AI 티 2.6) · 입력 45,891 / 출력 33,223 토큰"
+   "sec": 253,
+   "note": "✅ 황소개미 진단 (등급 C, AI 티 2.7) · 입력 46,127 / 출력 34,585 토큰"
   },
   {
    "step": "generate_drafts.py",
@@ -65,8 +65,8 @@
   {
    "step": "import_ideas.py",
    "ok": true,
-   "sec": 26,
-   "note": "✅ 한국 미출시 해외 아이디어 2개 (입력 32,238 / 출력 4,627 토큰)"
+   "sec": 25,
+   "note": "✅ 한국 미출시 해외 아이디어 1개 (입력 32,239 / 출력 4,649 토큰)"
   }
  ],
  "updated": [
@@ -81,7 +81,9 @@
   "fo_topics",
   "ig_slides",
   "imports",
+  "insights",
   "patterns",
+  "rec_examples",
   "rec_reasons",
   "recs",
   "summary",
@@ -113,63 +115,63 @@
   {
    "name": "매시간 분석",
    "file": "hourly_meta.json",
-   "age_min": 53,
+   "age_min": 52,
    "limit": 90,
    "stale": false
   },
   {
    "name": "뉴스 수집(30분)",
    "file": "live_meta.json",
-   "age_min": 8,
+   "age_min": 1,
    "limit": 90,
    "stale": false
   },
   {
    "name": "쓰레드 실시간 추적(30분)",
    "file": "thx_live_meta.json",
-   "age_min": 8,
+   "age_min": 1,
    "limit": 90,
    "stale": false
   },
   {
    "name": "인스타 실시간 추적(30분)",
    "file": "igx_live_meta.json",
-   "age_min": 8,
+   "age_min": 1,
    "limit": 90,
    "stale": false
   },
   {
    "name": "무료 크롤러 원자료(30분)",
    "file": "free_crawl.json",
-   "age_min": 8,
+   "age_min": 1,
    "limit": 90,
    "stale": false
   },
   {
    "name": "텔레그램 수집(30분)",
    "file": "tg_meta.json",
-   "age_min": 17,
+   "age_min": 16,
    "limit": 90,
    "stale": false
   },
   {
    "name": "뜬 글 공식(릴스·카드뉴스, 매시간)",
    "file": "viral.json",
-   "age_min": 42,
+   "age_min": 35,
    "limit": 120,
    "stale": false
   },
   {
    "name": "지금 쓸 거리(2시간)",
    "file": "hot_now.json",
-   "age_min": 242,
+   "age_min": 302,
    "limit": 150,
    "stale": true
   },
   {
    "name": "X 크롤러 새 글",
    "file": "free_crawl.json#x",
-   "age_min": 22,
+   "age_min": 11,
    "limit": 360,
    "stale": false
   }
