@@ -1,6 +1,24 @@
 [
  {
   "geo": "KR",
+  "term": "구속영장",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "'세무사 수석' 구속영장 기각...한양대 커닝 20대 \"사업 목적으로 범행\"",
+  "news_link": "https://www.ytn.co.kr/_ln/0103_202612040939057026"
+ },
+ {
+  "geo": "KR",
+  "term": "장윤정",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "“네 노래냐?”…장윤정, 선배 곡 ‘자기 노래’처럼 부르는 후배들에 일침",
+  "news_link": "https://www.mk.co.kr/news/hot-issues/12225848"
+ },
+ {
+  "geo": "KR",
   "term": "nep vs ita",
   "traffic": 2000,
   "topics": "",
@@ -10,35 +28,17 @@
  },
  {
   "geo": "KR",
-  "term": "구속영장",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "'세무사 수석' 구속영장 기각...한양대 커닝 20대 \"사업 목적으로 범행\"",
-  "news_link": "https://www.ytn.co.kr/_ln/0103_202612040939057026"
- },
- {
-  "geo": "KR",
   "term": "온천",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "북항 바다 수로 넘어 육지 온천까지 진출한 ‘부캉이’…부산 대표 캐릭터 ‘부기’ 위상 넘보나",
-  "news_link": "https://www.munhwa.com/article/11636207"
- },
- {
-  "geo": "KR",
-  "term": "한화에어로스페이스",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "2026년 재외공관 업무보고 - 사진 | 멀티미디어",
-  "news_link": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74618"
+  "news_title": "\"한일, 1월 초 日 후쿠이 온천마을서 정상회담 조율 중\"-日 언론",
+  "news_link": "https://imnews.imbc.com/news/2026/world/article/6870932_36925.html"
  },
  {
   "geo": "KR",
   "term": "과천시",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "과천시, '2026년 지역여성 화합의 장' 열려… 소통과 화합으로 한 해 마무리",
@@ -46,21 +46,30 @@
  },
  {
   "geo": "KR",
-  "term": "박승수",
+  "term": "open ai",
   "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "이기혁·양민혁·박승수 군대 갈 뻔…AG 한국전 선제골 '중국 메시', 유럽 첫 팀서 조규성과 한솥밥→덴마크 미트윌란 이적 임박",
-  "news_link": "https://www.xportsnews.com/article/2225598"
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+  "news_link": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
  },
  {
   "geo": "KR",
-  "term": "영공",
+  "term": "타이거 우즈",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "인접국까지 넘어온 러 미사일 피해…나토, ‘선제적 격추’ 놓고 의견 분분",
-  "news_link": "https://www.khan.co.kr/article/202612032049015"
+  "news_title": "‘골프 황제’ 우즈, 2년 5개월 만의 복귀전서 20명 중 최하위 머물러",
+  "news_link": "https://www.chosun.com/international/international_general/2026/12/04/IQFEYCVRNFA3PJWNWLMYTOS7KQ/"
+ },
+ {
+  "geo": "KR",
+  "term": "강재준",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "’영포티 금지 목록 돌파’ 강재준...“이렇게 입으면 안 되나“",
+  "news_link": "https://www.yonhapnewstv.co.kr/news/AKR20261203091732ZEY"
  },
  {
   "geo": "KR",
@@ -73,110 +82,101 @@
  },
  {
   "geo": "KR",
-  "term": "타이거 우즈",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "‘골프 황제’ 우즈, 2년 5개월 만의 복귀전서 20명 중 최하위 머물러",
-  "news_link": "https://www.chosun.com/international/international_general/2026/12/04/IQFEYCVRNFA3PJWNWLMYTOS7KQ/"
- },
- {
-  "geo": "KR",
   "term": "토스뱅크",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "[단독]토스뱅크, 애플페이 오늘 시작",
-  "news_link": "https://www.etnews.com/20261203000065"
+  "news_title": "[애플페이 지각변동] 토스뱅크 딜레마 빠진 하나카드",
+  "news_link": "https://news.dealsitetv.com/articles/179313"
  },
  {
   "geo": "US",
-  "term": "don toliver",
+  "term": "nfl playoff picture",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Tune in for Don Toliver’s exclusive NITROUS livestream on YouTube",
-  "news_link": "https://blog.youtube/culture-and-trends/don-toliver-nitrous-livestream-youtube/"
+  "news_title": "AFC playoff picture, probability updated after Chiefs' win vs Rams",
+  "news_link": "https://www.cincinnati.com/story/sports/nfl/bengals/2026/12/03/afc-playoff-picture-probability-updated-chiefs-beat-rams/93079926007/"
  },
  {
   "geo": "US",
-  "term": "kim kardashian",
-  "traffic": 2000,
+  "term": "ja morant",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Did Kendall Jenner Date Lewis Hamilton Before Kim Kardashian? The Truth",
-  "news_link": "https://www.eonline.com/news/1438587/kim-kardashians-sister-kendall-jenner-slams-lewis-hamilton-dating-rumors"
+  "news_title": "NBA Final Score: Wolves 113, Blazers 104",
+  "news_link": "https://www.canishoopus.com/timberwolves-scores-results/72707/nba-final-recap-portland-trail-blazers-bones-hyland-rudy-gobert"
  },
  {
   "geo": "US",
-  "term": "portland trail blazers",
-  "traffic": 2000,
+  "term": "seahawks schedule",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Blazers ownership group says Portland's demands threaten Moda Center renovation funding",
-  "news_link": "https://www.kgw.com/article/news/community/moda-center/blazers-ownership-group-criticizes-city-portland-moda-center-negotiations/283-f05ad8ec-4329-4e2e-829c-523c717b6aa0"
+  "news_title": "Seahawks' Drew Lock might need surgery, likely done for season",
+  "news_link": "https://www.espn.com/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season"
  },
  {
   "geo": "US",
-  "term": "kliff kingsbury",
+  "term": "knight of the seven kingdoms",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Colts Predicted to Ditch Anthony Richardson for Top Free Agent Passer in 2027",
-  "news_link": "https://sports.yahoo.com/nfl/articles/colts-predicted-ditch-anthony-richardson-203317789.html"
+  "news_title": "Game Of Thrones Prequel A Knight Of The Seven Kingdoms Season 2 Details Revealed",
+  "news_link": "https://www.imdb.com/news/ni66138851/?ref_=nmnw_art_perm"
  },
  {
   "geo": "US",
-  "term": "nfc playoff picture",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "NFL playoff picture: Postseason probabilities entering Week 13 of the 2026 season",
-  "news_link": "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season"
- },
- {
-  "geo": "US",
-  "term": "nfc west",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Rams haven’t had to play a backup quarterback, yet",
-  "news_link": "https://www.turfshowtimes.com/los-angeles-rams-news/156450/rams-stafford-49ers-seahawks-cardinals-chiefs"
- },
- {
-  "geo": "US",
-  "term": "scoot henderson",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Scoot Henderson is proving Joe Cronin right about his volatility",
-  "news_link": "https://ripcityproject.com/scoot-henderson-proving-joe-cronin-right-volatility"
- },
- {
-  "geo": "US",
-  "term": "beast games",
+  "term": "anthony constantino",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "‘Beast Games’ Season 3: $10 Million Winner Returns in New Role, Full Episode Release Schedule & Trailer Revealed",
-  "news_link": "https://www.yahoo.com/entertainment/tv/articles/beast-games-season-3-10-211512519.html"
+  "news_title": "Rep.-elect who wants ‘every gay American to be Republican’ demands The Bulwark fire gay podcast host",
+  "news_link": "https://www.advocate.com/politics/national/anthony-constantino-fire-tim-miller"
  },
  {
   "geo": "US",
-  "term": "kelce",
+  "term": "jusuf nurkic injury",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Taylor Swift & Travis Kelce Sang a Duet at Their Wedding, According to This Guest: ‘I Was So Impressed’",
-  "news_link": "https://www.billboard.com/music/music-news/taylor-swift-travis-kelce-duet-wedding-1236394121/"
+  "news_title": "How Jusuf Nurkić’s Return Has Elevated the Utah Jazz",
+  "news_link": "https://utahjazz.com/news/how-jusuf-nurkics-return-has-elevated-the-utah-jazz"
  },
  {
   "geo": "US",
-  "term": "naz reid",
+  "term": "kristi noem",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Charles Lee confident Brandon Miller, Naz Reid will break out of shooting slumps",
-  "news_link": "https://sports.yahoo.com/nba/articles/charles-lee-confident-brandon-miller-231259413.html"
+  "news_title": "Kristi Noem Gets $500K Settlement from Ex Bryon as They Finalize Divorce After Reports of His Online Double Life",
+  "news_link": "https://people.com/kristi-noem-finalizes-divorce-and-secures-usd500k-settlement-from-husband-bryon-noem-after-34-years-of-marriage-12324751"
+ },
+ {
+  "geo": "US",
+  "term": "long beach state basketball",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Long Beach State vs Utah Valley - Where to Watch, Stream Info, TV Channel, and Live Updates (December 03, 2026)",
+  "news_link": "https://www.fubo.tv/news/ncaam/long-beach-state-vs-utah-valley-where-to-watch-stream-info-tv-channel-and-live-updates-december-03-2026/"
+ },
+ {
+  "geo": "US",
+  "term": "nfr round 1 results",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Game On: 2026 NFR Team Roping Round 1 Cheat Sheet",
+  "news_link": "https://teamropingjournal.com/news/2026-nfr-team-roping-round-1-cheat-sheet/"
+ },
+ {
+  "geo": "US",
+  "term": "nitrous",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Ocean Beach smoke shop accused of ‘laughing gas’ sales against California law",
+  "news_link": "https://fox5sandiego.com/news/local-news/san-diego/san-diego-smokers-nitrous-oxide-lawsuit/"
  }
 ]
