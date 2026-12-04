@@ -1,30 +1,39 @@
 [
  {
   "geo": "KR",
-  "term": "롯데하이마트",
+  "term": "번개",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "최대 120㎜...주말 전국에 겨울비 쏟아진다",
+  "news_link": "https://www.chosun.com/national/transport-environment/2026/12/04/UVNP2DQSARGG3IH73RQGX6RAAU/"
+ },
+ {
+  "geo": "KR",
+  "term": "lg전자",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "[단독]LG전자, TV사업 재편…中업체에 중저가 모델 넘긴다",
+  "news_link": "https://www.mt.co.kr/industry/2026/12/03/2026120313490312921"
+ },
+ {
+  "geo": "KR",
+  "term": "단타",
+  "traffic": 1000,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
+  "news_link": "https://www.hankyung.com/article/2026120384817"
+ },
+ {
+  "geo": "KR",
+  "term": "하이마트",
   "traffic": 1000,
   "topics": "",
   "econ": false,
   "news_title": "아이폰·갤럭시를 10원에 판다고?…10년 만에 '역대급 세일'",
   "news_link": "https://www.hankyung.com/article/202612037928g"
- },
- {
-  "geo": "KR",
-  "term": "기상",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "기상측기 검정 통합 관리, 기상관측자료의 신뢰도 높인다",
-  "news_link": "https://www.megaccnews.com/news/articleView.html?idxno=21733"
- },
- {
-  "geo": "KR",
-  "term": "킨텍스",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "일러스트 화집 살펴보는 관람객들",
-  "news_link": "https://www.newsis.com/view/NISI20261204_0021555893"
  },
  {
   "geo": "KR",
@@ -37,15 +46,6 @@
  },
  {
   "geo": "KR",
-  "term": "한경",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "한경협, EU ‘유럽산 우대’ 대응 논의…韓 기업 동등대우 강조",
-  "news_link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02341926645674912"
- },
- {
-  "geo": "KR",
   "term": "미국 항공 우주국",
   "traffic": 200,
   "topics": "",
@@ -55,21 +55,30 @@
  },
  {
   "geo": "KR",
-  "term": "qwen4",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Qwen4 MoE Leak: vLLM Is Preparing a Small Open-Weight Model",
-  "news_link": "https://www.orcarouter.ai/blog/qwen4-moe-vllm-leak"
+  "term": "인도네시아 대통령",
+  "traffic": 200,
+  "topics": "환율·달러",
+  "econ": true,
+  "news_title": "인니 대통령 \"지난달 2000억 달러 희토류 발견\"",
+  "news_link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120323094727888c1ed9d56c_1"
  },
  {
   "geo": "KR",
-  "term": "머랭롤",
+  "term": "kma",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "디저트 열풍에… 제과점 올해 4140곳 오픈 역대최대",
-  "news_link": "https://www.donga.com/news/Economy/article/all/20261202/135133034/2"
+  "news_title": "Iowa gas price freefall continues",
+  "news_link": "https://www.kmaland.com/news/iowa-gas-price-freefall-continues/article_fbfb4d35-d002-4dee-9ce4-514f1ebd8eed.html"
+ },
+ {
+  "geo": "KR",
+  "term": "오픈ai 매출",
+  "traffic": 100,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "오픈AI, 연환산 매출 목표치 20% 밑돌아…IPO 앞두고 '빨간불'",
+  "news_link": "https://www.newsis.com/view/NISX20261204_0003895931"
  },
  {
   "geo": "KR",
@@ -77,17 +86,8 @@
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "퇴임 앞둔 윤호중 \"유시민은 진보적 지성의 몰락\"",
-  "news_link": "https://www.chosun.com/national/national_general/2026/12/04/7PTZBPP6Y5AYXD67DFQNBIL6QE/"
- },
- {
-  "geo": "KR",
-  "term": "인도네시아 대통령",
-  "traffic": 100,
-  "topics": "환율·달러",
-  "econ": true,
-  "news_title": "인니 대통령 \"지난달 2000억 달러 희토류 발견\"",
-  "news_link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120323094727888c1ed9d56c_1"
+  "news_title": "퇴임 앞둔 윤호중 장관 “유시민, 진보적 지성의 몰락···추미애, 재정위기 과장” 작심 발언",
+  "news_link": "https://www.khan.co.kr/article/202612040932001"
  },
  {
   "geo": "US",
@@ -100,26 +100,17 @@
  },
  {
   "geo": "US",
-  "term": "uc san diego basketball",
-  "traffic": 1000,
+  "term": "prince harry meghan markle",
+  "traffic": 10000,
   "topics": "",
   "econ": false,
-  "news_title": "California Baptist Lancers vs. UC San Diego Tritons: Game Highlights",
-  "news_link": "https://www.espn.com/video/clip/_/id/50682166/game-highlights"
- },
- {
-  "geo": "US",
-  "term": "carrie coon",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "‘The Gilded Age’ Hits Series High of 5.2 Million Viewers in Three Days",
-  "news_link": "https://variety.com/2026/tv/news/the-gilded-age-episode-5-ratings-1236964703/"
+  "news_title": "Meghan Markle Reveals the Family Photo That’s Displayed on Her Fireplace in New Video",
+  "news_link": "https://people.com/meghan-markle-family-photo-displayed-fireplace-new-video-12324706"
  },
  {
   "geo": "US",
   "term": "dispatch season 2",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "Dispatch Season 2 announced",
@@ -128,11 +119,20 @@
  {
   "geo": "US",
   "term": "don toliver concert",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "Jewel thieves ‘likely’ released CS gas into crowd at Don Toliver Manchester gig",
   "news_link": "https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig"
+ },
+ {
+  "geo": "US",
+  "term": "chris evans",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Avengers: Doomsday Video Includes Surprise Chris Pratt Appearance After MCU Return Rumors",
+  "news_link": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-video-includes-surprise-211944979.html"
  },
  {
   "geo": "US",
@@ -142,24 +142,6 @@
   "econ": false,
   "news_title": "Don Toliver supercharges the new Orchid Nitrous edition from Telepathic Instruments",
   "news_link": "https://www.wallpaper.com/tech/don-toliver-telepathic-instruments-orchid-nitrous-launch-interview"
- },
- {
-  "geo": "US",
-  "term": "jesper wallstedt",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Must See: Unbothered by snake, Woods sinks 47-foot birdie on 17",
-  "news_link": "https://www.tsn.ca/video/2026/12/03/must-see-unbothered-by-snake-woods-sinks-47-foot-birdie-on-17/"
- },
- {
-  "geo": "US",
-  "term": "kings hockey",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "This Date in LA Kings History: December 3rd",
-  "news_link": "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-3rd/"
  },
  {
   "geo": "US",
@@ -178,5 +160,23 @@
   "econ": false,
   "news_title": "VGK radio announcer Dan D’Uva reflects on Season 10 with the Franchise",
   "news_link": "https://www.fox5vegas.com/2026/12/03/vgk-radio-announcer-dan-duva-reflects-season-10-with-franchise/"
+ },
+ {
+  "geo": "US",
+  "term": "black panther",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "David Jonsson And Paul Dano To Star In Psychological Horror Pic ‘I Am The River’; Jonsson To Also Produce",
+  "news_link": "https://deadline.com/2026/12/david-jonsson-paul-dano-i-am-the-river-1237238733/"
+ },
+ {
+  "geo": "US",
+  "term": "salli newman",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "‘The Hunting Wives’ Dedicates Season 2 Finale Episode to Salli Newman",
+  "news_link": "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135"
  }
 ]
