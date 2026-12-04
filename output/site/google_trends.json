@@ -1,48 +1,21 @@
 [
  {
   "geo": "KR",
-  "term": "하이마트",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "아이폰·갤럭시를 10원에 판다고?…10년 만에 '역대급 세일'",
-  "news_link": "https://www.hankyung.com/article/202612037928g"
- },
- {
-  "geo": "KR",
-  "term": "lg전자",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "[단독]LG전자, TV사업 재편…中업체에 중저가 모델 넘긴다",
-  "news_link": "https://www.mt.co.kr/industry/2026/12/03/2026120313490312921"
- },
- {
-  "geo": "KR",
   "term": "단타",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "\"수익 나면 '이것'부터 뺀다\"…올해만 63억 번 베테랑의 생존법",
-  "news_link": "https://marketin.edaily.co.kr/News/ReadE?newsId=04716646645674912"
+  "traffic": 2000,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "SK하이닉스로 '14억' 날린 뒤 깨달았다…올해 63억 번 고수의 단타 비결",
+  "news_link": "https://www.fnnews.com/news/202612040612074267"
  },
  {
   "geo": "KR",
-  "term": "판결",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "서울버스 통상임금 기준 ‘209시간’ 인정…기사 1인당 2776만원 추가지급",
-  "news_link": "https://news.jtbc.co.kr/article/NB12331335"
- },
- {
-  "geo": "KR",
-  "term": "번개",
+  "term": "반품",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "최대 120㎜...주말 전국에 겨울비 쏟아진다",
-  "news_link": "https://www.chosun.com/national/transport-environment/2026/12/04/UVNP2DQSARGG3IH73RQGX6RAAU/"
+  "news_title": "반품 택배 속 ’가출 냥이’…965km 여정의 결말은",
+  "news_link": "https://www.yonhapnewstv.co.kr/news/AKR20261203114051jF2"
  },
  {
   "geo": "KR",
@@ -50,26 +23,44 @@
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "하일성과 야구 중계 콤비…유수호 전 KBS 캐스터 별세",
-  "news_link": "https://www.khan.co.kr/article/202612041346001"
+  "news_title": "'스포츠 중계의 전설' 유수호 前 KBS 캐스터 별세…향년 79세",
+  "news_link": "https://www.newspim.com/news/view/20261204000715"
  },
  {
   "geo": "KR",
-  "term": "미국 항공 우주국",
+  "term": "강진광주고속도로",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "미 NASA 달 탐사차 바퀴 중고장터 올렸다 덜미···전직 공군, 절도 혐의 인정",
-  "news_link": "https://www.khan.co.kr/article/202612041122011"
+  "news_title": "강진군, 강진~광주 고속도로 개통 앞두고 '첫 관문' 꽃단장",
+  "news_link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089315"
  },
  {
   "geo": "KR",
-  "term": "인도네시아 대통령",
+  "term": "이수현",
   "traffic": 200,
-  "topics": "환율·달러",
-  "econ": true,
-  "news_title": "인니 대통령 \"지난달 2000억 달러 희토류 발견\"",
-  "news_link": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120323094727888c1ed9d56c_1"
+  "topics": "",
+  "econ": false,
+  "news_title": "일본 여대생 선로로 민 중국인...'한국인 의인' 재조명 [앵커리포트]",
+  "news_link": "https://www.ytn.co.kr/_ln/0103_202612021825069250"
+ },
+ {
+  "geo": "KR",
+  "term": "한학자",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "대통령까지 나섰다가 역풍…이래서 ‘특검’ 거부했나",
+  "news_link": "https://news.jtbc.co.kr/article/NB12331235"
+ },
+ {
+  "geo": "KR",
+  "term": "홍준표 구자욱",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "‘FA 최대어’ 구자욱은 SSG로 떠났다…삼성맨 원태인은 어디로",
+  "news_link": "https://www.joongang.co.kr/article/25484584"
  },
  {
   "geo": "KR",
@@ -90,58 +81,31 @@
   "news_link": "https://www.newsis.com/view/NISX20261204_0003895931"
  },
  {
-  "geo": "US",
-  "term": "cryptography",
-  "traffic": 10000,
+  "geo": "KR",
+  "term": "인공위성",
+  "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
-  "news_link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
- },
- {
-  "geo": "US",
-  "term": "jesper wallstedt",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Jesper Wallstedt with a Goal vs. Los Angeles Kings",
-  "news_link": "https://www.nhl.com/video/jesper-wallstedt-with-a-goal-vs-los-angeles-kings-6409253792112"
- },
- {
-  "geo": "US",
-  "term": "dispatch season 2",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "AdHoc Studio announces Dispatch Season 2, and the script gets top billing",
-  "news_link": "https://digg.com/gaming/lg4kiz2g"
- },
- {
-  "geo": "US",
-  "term": "don toliver concert",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Jewel thieves ‘likely’ released CS gas into crowd at Don Toliver Manchester gig",
-  "news_link": "https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig"
+  "news_title": "결로-펼치는 폰… 우주 기술에 호기심 더하니 ‘새 발명’ 보였다",
+  "news_link": "https://www.donga.com/news/It/article/all/20261203/135140300/2"
  },
  {
   "geo": "US",
   "term": "chris evans",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Avengers: Doomsday Video Includes Surprise Chris Pratt Appearance After MCU Return Rumors",
-  "news_link": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-video-includes-surprise-211944979.html"
+  "news_title": "Monopoly Go! Turns Scarlett Johansson and Chris Evans Into Frenemies",
+  "news_link": "https://www.adweek.com/creativity/monopoly-go-turns-scarlett-johansson-and-chris-evans-into-frenemies/"
  },
  {
   "geo": "US",
-  "term": "paris hilton",
+  "term": "mario kart world patch notes",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Paris Hilton’s Next Act: Building Her Own Hotel Empire",
-  "news_link": "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796"
+  "news_title": "Mario Kart World Has Been Updated To Version 1.9.1, Here Are The Full Patch Notes",
+  "news_link": "https://www.nintendolife.com/news/2026/12/mario-kart-world-has-been-updated-to-version-1-9-1-here-are-the-full-patch-notes"
  },
  {
   "geo": "US",
@@ -154,6 +118,15 @@
  },
  {
   "geo": "US",
+  "term": "hilary duff",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "Hilary Duff’s Holiday Gift Guide Has So Many Good Ideas for the Hard-to-Shop-For People on Your List",
+  "news_link": "https://www.cosmopolitan.com/style-beauty/a74579536/hilary-duff-gift-guide/"
+ },
+ {
+  "geo": "US",
   "term": "kate winslet",
   "traffic": 100,
   "topics": "",
@@ -163,12 +136,30 @@
  },
  {
   "geo": "US",
-  "term": "salli newman",
+  "term": "qwen4",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "‘The Hunting Wives’ Dedicates Season 2 Finale Episode to Salli Newman",
-  "news_link": "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135"
+  "news_title": "Qwen 4 lands with a million-token context window, Hugging Face says",
+  "news_link": "https://digg.com/tech/5f1qq8u6"
+ },
+ {
+  "geo": "US",
+  "term": "riot",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "Malaysian Court Jails Nigerian Student Over Knife-Wielding Riot, Orders Immediate Imprisonment",
+  "news_link": "https://saharareporters.com/2026/12/04/malaysian-court-jails-nigerian-student-over-knife-wielding-riot-orders-immediate"
+ },
+ {
+  "geo": "US",
+  "term": "skylrk",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "Justin Bieber Is Selling Wired Earbuds Now and They Look… Kind of Sick?",
+  "news_link": "https://gizmodo.com/skylrk-headphones-speakers-earbuds-target-2000848580"
  },
  {
   "geo": "US",
@@ -178,5 +169,14 @@
   "econ": false,
   "news_title": "Pittsburgh could have a December with no measurable snow for the first time on record",
   "news_link": "https://www.cbsnews.com/pittsburgh/news/pittsburgh-could-have-a-december-with-no-measurable-snow-for-the-first-time-on-record/"
+ },
+ {
+  "geo": "US",
+  "term": "yaroslav amosov",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+  "news_link": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev"
  }
 ]
