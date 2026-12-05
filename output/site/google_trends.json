@@ -1,39 +1,30 @@
 [
  {
   "geo": "KR",
-  "term": "날씨",
-  "traffic": 500000,
-  "topics": "",
-  "econ": false,
-  "news_title": "[오늘 날씨] 전국 '최대 120㎜' 요란한 비…낮 기온 10~18도 포근",
-  "news_link": "https://www.mt.co.kr/society/2026/12/05/2026120417172695609"
- },
- {
-  "geo": "KR",
-  "term": "thời tiết",
+  "term": "김호령",
   "traffic": 5000,
   "topics": "",
   "econ": false,
-  "news_title": "[Video] Dự báo thời tiết ngày 5/12/2026: Ngày cuối tuần cả nước đón nắng trên diện rộng",
-  "news_link": "https://nhandan.vn/video-du-bao-thoi-tiet-ngay-5122026-ngay-cuoi-tuan-ca-nuoc-don-nang-tren-dien-rong-post1007555.html"
+  "news_title": "[태평로] MLB에서 외면당한 300억 야구 스타들",
+  "news_link": "https://www.chosun.com/opinion/taepyeongro/2026/12/04/UIZY2F2AX5F35JI34SE6WQYLEU/"
  },
  {
   "geo": "KR",
-  "term": "weather",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Denver’s biggest snow of the season incoming: Here’s what to expect",
-  "news_link": "https://www.denvergazette.com/2026/12/04/denver-snow-forecast-weekend-impacts/"
+  "term": "nvda",
+  "traffic": 1000,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+  "news_link": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
  },
  {
   "geo": "KR",
-  "term": "สภาพอากาศ",
-  "traffic": 2000,
+  "term": "우승",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "มาแล้ว! กรมอุตุฯ คาดหมายอากาศ 7 วันข้างหน้า ตั้งแต่ 4 -10 ธ.ค.69",
-  "news_link": "https://www.naewna.com/n/national-news/228086/"
+  "news_title": "조명우도 꺾었다…고교생 김현우, 당구 한국오픈 우승",
+  "news_link": "https://www.yonhapnewstv.co.kr/news/AKR20261204162830eWB"
  },
  {
   "geo": "KR",
@@ -46,12 +37,12 @@
  },
  {
   "geo": "KR",
-  "term": "nvda",
-  "traffic": 200,
-  "topics": "AI·반도체, 비트코인",
+  "term": "필라델피아 반도체 지수",
+  "traffic": 500,
+  "topics": "AI·반도체, 급락·변동성",
   "econ": true,
-  "news_title": "Stock Market Today: Bitcoin Falls Below $50,000 as Nvidia Leads Tech Stock Slide",
-  "news_link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026"
+  "news_title": "Direxion Daily Semiconductor Bull 3X Shares, 오늘 급락한 이유는?",
+  "news_link": "https://kr.investing.com/news/stock-market-news/article-93CH-2199688"
  },
  {
   "geo": "KR",
@@ -59,53 +50,62 @@
   "traffic": 200,
   "topics": "ETF·지수투자",
   "econ": true,
-  "news_title": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
-  "news_link": "https://www.investing.com/news/stock-market-news/cheniere-energy-roivant-sciences-set-to-join-sp-500-in-quarterly-rebalance-5068266"
+  "news_title": "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leaving.",
+  "news_link": "https://www.barrons.com/articles/sp500-index-rebalancing-cheniere-atlassian-7b693159"
  },
  {
   "geo": "KR",
-  "term": "天気",
+  "term": "vix",
+  "traffic": 200,
+  "topics": "급락·변동성",
+  "econ": true,
+  "news_title": "Fear Index Plunges at Historic Speed, Santa Rally Hopes Rise",
+  "news_link": "https://www.chosun.com/english/market-money-en/2026/12/03/YLWQ3IEY3JAL7H5FTW3QAJUXFM/"
+ },
+ {
+  "geo": "KR",
+  "term": "국민주권",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "日中は季節外れの暖かさが続く 夜は九州北部から北陸を中心に雨 5日(土)の天気(気象予報士 日直主任)",
-  "news_link": "https://tenki.jp/forecaster/deskpart/2026/12/05/41542.html"
+  "news_title": "윤석열, '국민주권의 날' 제정에 \"참 잘 만들었다\"‥또 계엄 정당화",
+  "news_link": "https://imnews.imbc.com/news/2026/society/article/6870953_36918.html"
  },
  {
   "geo": "KR",
-  "term": "cj그룹",
+  "term": "btc usd",
   "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "중앙일보 인수 나선 CJ, 그룹내 전담부서 신설",
-  "news_link": "https://www.donga.com/news/People/article/all/20261204/135147004/2"
- },
- {
-  "geo": "KR",
-  "term": "국가보훈부",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "보훈부, 보훈대상자 주거 개선 원스톱 지원…관계기관 업무협약",
-  "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8730115"
- },
- {
-  "geo": "US",
-  "term": "sharks vs islanders",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Sharks at Islanders projected lineups",
-  "news_link": "https://www.nhl.com/news/san-jose-sharks-new-york-islanders-game-preview-december-4-2026"
- },
- {
-  "geo": "US",
-  "term": "crypto news",
-  "traffic": 1000,
-  "topics": "알트코인",
+  "topics": "AI·반도체, 비트코인",
   "econ": true,
-  "news_title": "Where Will Ethereum Be in 3 Years?",
-  "news_link": "https://www.fool.com/investing/2026/12/02/where-will-ethereum-be-in-3-years/"
+  "news_title": "AI Fears Send Bitcoin Below $50,000 for First Time Since August 2024",
+  "news_link": "https://www.mk.co.kr/en/stock/12226730"
+ },
+ {
+  "geo": "KR",
+  "term": "ionq",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "IonQ & C-DAC Sign MoU to Expand Quantum Access via Qniverse",
+  "news_link": "https://www.ionq.com/news/ionq-and-c-dac-sign-memorandum-of-understanding-to-advance-quantum-technologies-in-india"
+ },
+ {
+  "geo": "US",
+  "term": "paris jackson michael jackson estate ruling",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Paris Jackson Gets Big-Money Win Over Michael Jackson Estate; Praised By Judge",
+  "news_link": "https://deadline.com/2026/12/paris-jackson-legal-win-1237241122/"
+ },
+ {
+  "geo": "US",
+  "term": "rocky",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "'I Play Rocky' Producer Christian Baha Talks Betting On The Underdog",
+  "news_link": "https://deadline.com/2026/12/i-play-rocky-christian-baha-underdog-sylvester-stallone-1237233268/"
  },
  {
   "geo": "US",
@@ -113,8 +113,8 @@
   "traffic": 1000,
   "topics": "알트코인",
   "econ": true,
-  "news_title": "Is XRP the Best Cryptocurrency You Can Buy Right Now?",
-  "news_link": "https://finance.yahoo.com/markets/crypto/articles/xrp-best-cryptocurrency-buy-now-163502953.html"
+  "news_title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+  "news_link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning"
  },
  {
   "geo": "US",
@@ -127,30 +127,39 @@
  },
  {
   "geo": "US",
-  "term": "eth price",
+  "term": "jewish hanukkah 2026",
   "traffic": 500,
-  "topics": "알트코인",
+  "topics": "",
+  "econ": false,
+  "news_title": "8 days of Hanukkah celebrations across Oregon and Southwest Washington",
+  "news_link": "https://www.opb.org/article/2026/12/03/oregon-southwest-washington-hanukkah-celebrations/"
+ },
+ {
+  "geo": "US",
+  "term": "bryant basketball",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Brown vs Bryant Prediction, Picks & Odds | 04 Dec 2026",
+  "news_link": "https://www.sportsgambler.com/betting-tips/basketball/brown-bears-vs-bryant-bulldogs-prediction-odds-2026-12-04/"
+ },
+ {
+  "geo": "US",
+  "term": "columbia basketball",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Columbia vs New Haven Prediction, Picks & Odds | 04 Dec 2026",
+  "news_link": "https://www.sportsgambler.com/betting-tips/basketball/columbia-lions-vs-new-haven-chargers-prediction-odds-2026-12-04/"
+ },
+ {
+  "geo": "US",
+  "term": "michael saylor",
+  "traffic": 200,
+  "topics": "비트코인",
   "econ": true,
-  "news_title": "Ethereum Price Prediction for December 2026",
-  "news_link": "https://247wallst.com/investing/cryptocurrency/2026/11/30/ethereum-price-prediction-for-december-2026/"
- },
- {
-  "geo": "US",
-  "term": "f16",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
-  "news_link": "https://www.wsj.com/world/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05"
- },
- {
-  "geo": "US",
-  "term": "mars dust nasa perseverance rover",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Scientists Discover a Microscopic Danger Awaiting Astronauts on Mars",
-  "news_link": "https://scitechdaily.com/scientists-discover-a-microscopic-danger-awaiting-astronauts-on-mars/"
+  "news_title": "Bitcoin faces a race against time to prepare for quantum threat",
+  "news_link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
  },
  {
   "geo": "US",
@@ -158,25 +167,16 @@
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
-  "news_link": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo"
+  "news_title": "El Pentágono asegura que China probó un arma en el espacio",
+  "news_link": "https://www.univision.com/noticias/el-pentagono-asegura-que-china-probo-un-arma-en-el-espacio-video"
  },
  {
   "geo": "US",
-  "term": "nino niederreiter",
+  "term": "vj edgecombe",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Nashville Predators acquire Nino Niederreiter from Winnipeg Jets",
-  "news_link": "https://sports.yahoo.com/nhl/articles/nashville-predators-acquire-nino-niederreiter-230659500.html"
- },
- {
-  "geo": "US",
-  "term": "solana price",
-  "traffic": 200,
-  "topics": "알트코인",
-  "econ": true,
-  "news_title": "BlackRock says blockchain adoption alone does not guarantee value for native crypto assets",
-  "news_link": "https://www.theblock.co/news/ecosystems/2026-12-03-blackrock-says-blockchain-adoption-alone-does-not-guarantee-value-for-native-crypto-assets-449667"
+  "news_title": "Maxey uses dustup with Nuggets' Gordon to jumpstart blowout win",
+  "news_link": "https://www.espn.com/nba/story/_/id/50672256/maxey-uses-dust-nuggets-gordon-key-blowout-win"
  }
 ]
