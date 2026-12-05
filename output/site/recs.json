@@ -10,7 +10,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 4.26,
   "kr_n": 3,
-  "foreign_avg": 2.25,
+  "foreign_avg": 2.34,
   "foreign_n": 55
  },
  {
@@ -19,13 +19,13 @@
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
   "title_idea": "[오늘] 비트코인에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
+  "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 1.02,
   "kr_n": 14,
-  "foreign_avg": 1.72,
-  "foreign_n": 211
+  "foreign_avg": 1.74,
+  "foreign_n": 213
  },
  {
   "rank": 3,
@@ -38,8 +38,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.94,
   "kr_n": 689,
-  "foreign_avg": 2.48,
-  "foreign_n": 540
+  "foreign_avg": 2.47,
+  "foreign_n": 543
  },
  {
   "rank": 4,
@@ -50,8 +50,8 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "오후(14~18시)",
-  "kr_avg": 3.01,
-  "kr_n": 32,
+  "kr_avg": 3.12,
+  "kr_n": 31,
   "foreign_avg": 3.18,
   "foreign_n": 39
  },
@@ -64,7 +64,7 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.93,
+  "kr_avg": 0.94,
   "kr_n": 41,
   "foreign_avg": 2.74,
   "foreign_n": 19
@@ -80,25 +80,11 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.41,
   "kr_n": 70,
-  "foreign_avg": 2.24,
-  "foreign_n": 173
+  "foreign_avg": 2.26,
+  "foreign_n": 174
  },
  {
   "rank": 7,
-  "topic": "급락·변동성",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 급락·변동성에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 2.05,
-  "kr_n": 77,
-  "foreign_avg": 2.17,
-  "foreign_n": 40
- },
- {
-  "rank": 8,
   "topic": "빅테크",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -108,7 +94,21 @@
   "slot": "오후(14~18시)",
   "kr_avg": 2.12,
   "kr_n": 32,
-  "foreign_avg": 1.96,
-  "foreign_n": 62
+  "foreign_avg": 1.93,
+  "foreign_n": 63
+ },
+ {
+  "rank": 8,
+  "topic": "급락·변동성",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] 급락·변동성에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 2.05,
+  "kr_n": 77,
+  "foreign_avg": 2.18,
+  "foreign_n": 40
  }
 ]
