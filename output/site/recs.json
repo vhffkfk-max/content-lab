@@ -22,7 +22,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.02,
+  "kr_avg": 1.05,
   "kr_n": 14,
   "foreign_avg": 1.75,
   "foreign_n": 217
@@ -36,8 +36,8 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.93,
-  "kr_n": 688,
+  "kr_avg": 1.94,
+  "kr_n": 686,
   "foreign_avg": 2.46,
   "foreign_n": 542
  },
@@ -57,20 +57,6 @@
  },
  {
   "rank": 5,
-  "topic": "금리·연준",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "높음",
-  "title_idea": "[오늘] 금리·연준에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.94,
-  "kr_n": 41,
-  "foreign_avg": 2.74,
-  "foreign_n": 19
- },
- {
-  "rank": 6,
   "topic": "정치·관세",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -78,10 +64,24 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.43,
+  "kr_avg": 1.45,
   "kr_n": 69,
-  "foreign_avg": 2.24,
+  "foreign_avg": 2.27,
   "foreign_n": 179
+ },
+ {
+  "rank": 6,
+  "topic": "금리·연준",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "[오늘] 금리·연준에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.96,
+  "kr_n": 40,
+  "foreign_avg": 2.74,
+  "foreign_n": 19
  },
  {
   "rank": 7,
@@ -94,7 +94,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 2.12,
   "kr_n": 32,
-  "foreign_avg": 1.92,
+  "foreign_avg": 1.93,
   "foreign_n": 63
  },
  {
@@ -106,7 +106,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.98,
+  "kr_avg": 1.0,
   "kr_n": 47,
   "foreign_avg": 1.93,
   "foreign_n": 89
