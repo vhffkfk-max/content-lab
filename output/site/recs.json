@@ -22,9 +22,9 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.05,
+  "kr_avg": 0.53,
   "kr_n": 14,
-  "foreign_avg": 1.75,
+  "foreign_avg": 1.76,
   "foreign_n": 217
  },
  {
@@ -36,10 +36,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.94,
+  "kr_avg": 1.91,
   "kr_n": 686,
   "foreign_avg": 2.46,
-  "foreign_n": 542
+  "foreign_n": 543
  },
  {
   "rank": 4,
@@ -50,27 +50,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "인용형",
   "slot": "오후(14~18시)",
-  "kr_avg": 3.13,
+  "kr_avg": 3.14,
   "kr_n": 31,
-  "foreign_avg": 3.04,
+  "foreign_avg": 3.06,
   "foreign_n": 41
  },
  {
   "rank": 5,
-  "topic": "정치·관세",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.45,
-  "kr_n": 69,
-  "foreign_avg": 2.27,
-  "foreign_n": 179
- },
- {
-  "rank": 6,
   "topic": "금리·연준",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -78,24 +64,38 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.96,
-  "kr_n": 40,
+  "kr_avg": 0.95,
+  "kr_n": 41,
   "foreign_avg": 2.74,
   "foreign_n": 19
  },
  {
-  "rank": 7,
-  "topic": "빅테크",
+  "rank": 6,
+  "topic": "정치·관세",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
-  "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
+  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.12,
-  "kr_n": 32,
-  "foreign_avg": 1.93,
-  "foreign_n": 63
+  "kr_avg": 1.32,
+  "kr_n": 68,
+  "foreign_avg": 2.26,
+  "foreign_n": 180
+ },
+ {
+  "rank": 7,
+  "topic": "국내 대형주",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 국내 대형주",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 2.15,
+  "kr_n": 191,
+  "foreign_avg": 0.55,
+  "foreign_n": 8
  },
  {
   "rank": 8,
