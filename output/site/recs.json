@@ -24,7 +24,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.02,
   "kr_n": 14,
-  "foreign_avg": 1.74,
+  "foreign_avg": 1.75,
   "foreign_n": 213
  },
  {
@@ -37,7 +37,7 @@
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 1.94,
-  "kr_n": 689,
+  "kr_n": 688,
   "foreign_avg": 2.47,
   "foreign_n": 543
  },
@@ -79,12 +79,26 @@
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 1.41,
-  "kr_n": 70,
+  "kr_n": 69,
   "foreign_avg": 2.26,
   "foreign_n": 174
  },
  {
   "rank": 7,
+  "topic": "급락·변동성",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] 급락·변동성에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 2.08,
+  "kr_n": 76,
+  "foreign_avg": 2.18,
+  "foreign_n": 40
+ },
+ {
+  "rank": 8,
   "topic": "빅테크",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -94,21 +108,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 2.12,
   "kr_n": 32,
-  "foreign_avg": 1.93,
+  "foreign_avg": 1.92,
   "foreign_n": 63
- },
- {
-  "rank": 8,
-  "topic": "급락·변동성",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 급락·변동성에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 2.05,
-  "kr_n": 77,
-  "foreign_avg": 2.18,
-  "foreign_n": 40
  }
 ]
