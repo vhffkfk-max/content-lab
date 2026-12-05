@@ -24,8 +24,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.02,
   "kr_n": 14,
-  "foreign_avg": 1.75,
-  "foreign_n": 213
+  "foreign_avg": 1.76,
+  "foreign_n": 212
  },
  {
   "rank": 3,
@@ -36,9 +36,9 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.94,
+  "kr_avg": 1.93,
   "kr_n": 688,
-  "foreign_avg": 2.47,
+  "foreign_avg": 2.46,
   "foreign_n": 543
  },
  {
@@ -50,9 +50,9 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "오후(14~18시)",
-  "kr_avg": 3.12,
+  "kr_avg": 3.13,
   "kr_n": 31,
-  "foreign_avg": 3.18,
+  "foreign_avg": 3.17,
   "foreign_n": 39
  },
  {
@@ -78,27 +78,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.41,
+  "kr_avg": 1.42,
   "kr_n": 69,
   "foreign_avg": 2.26,
-  "foreign_n": 174
+  "foreign_n": 175
  },
  {
   "rank": 7,
-  "topic": "급락·변동성",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 급락·변동성에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 2.08,
-  "kr_n": 76,
-  "foreign_avg": 2.18,
-  "foreign_n": 40
- },
- {
-  "rank": 8,
   "topic": "빅테크",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -110,5 +96,19 @@
   "kr_n": 32,
   "foreign_avg": 1.92,
   "foreign_n": 63
+ },
+ {
+  "rank": 8,
+  "topic": "급락·변동성",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] 급락·변동성에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 2.09,
+  "kr_n": 75,
+  "foreign_avg": 2.18,
+  "foreign_n": 40
  }
 ]
