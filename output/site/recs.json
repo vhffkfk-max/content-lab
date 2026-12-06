@@ -22,10 +22,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.63,
+  "kr_avg": 0.62,
   "kr_n": 14,
   "foreign_avg": 1.86,
-  "foreign_n": 224
+  "foreign_n": 223
  },
  {
   "rank": 3,
@@ -36,8 +36,8 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.9,
-  "kr_n": 671,
+  "kr_avg": 1.88,
+  "kr_n": 668,
   "foreign_avg": 2.48,
   "foreign_n": 538
  },
@@ -50,7 +50,7 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.93,
+  "kr_avg": 2.88,
   "kr_n": 30,
   "foreign_avg": 3.14,
   "foreign_n": 40
@@ -64,7 +64,7 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.84,
+  "kr_avg": 0.83,
   "kr_n": 37,
   "foreign_avg": 2.63,
   "foreign_n": 20
@@ -78,7 +78,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.11,
+  "kr_avg": 1.09,
   "kr_n": 64,
   "foreign_avg": 2.25,
   "foreign_n": 178
@@ -92,23 +92,23 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.87,
+  "kr_avg": 0.86,
   "kr_n": 43,
-  "foreign_avg": 1.87,
-  "foreign_n": 92
+  "foreign_avg": 1.88,
+  "foreign_n": 91
  },
  {
   "rank": 8,
-  "topic": "국내 대형주",
-  "kind": "국내 검증 주제",
+  "topic": "빅테크",
+  "kind": "국내·해외 모두 강세",
   "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 국내 대형주",
-  "format": "릴스",
-  "hook": "숫자 강조형",
+  "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.05,
-  "kr_n": 181,
-  "foreign_avg": 0.5,
-  "foreign_n": 7
+  "kr_avg": 1.86,
+  "kr_n": 32,
+  "foreign_avg": 1.95,
+  "foreign_n": 62
  }
 ]
