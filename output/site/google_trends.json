@@ -1,6 +1,24 @@
 [
  {
   "geo": "KR",
+  "term": "k리그1",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "대구FC, 서울 이랜드 꺾고 1부 리그 승격",
+  "news_link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731062"
+ },
+ {
+  "geo": "KR",
+  "term": "대전 대 울산",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "이기면 대역전 드라마! 3위 대전, 2위 울산과 준우승 건 '최종전'...목표는 2위!",
+  "news_link": "https://www.chosun.com/sports/football/2026/12/05/MZRTON3EHA4TSZRSG44DQOJTMU/"
+ },
+ {
+  "geo": "KR",
   "term": "전북 대 인천",
   "traffic": 5000,
   "topics": "",
@@ -23,22 +41,22 @@
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "[현장인터뷰] '유망주 대거 기용' 김대건 서울 수석코치 \"내년 준비하는 과정, 우리에게 어필해주길\"",
-  "news_link": "https://www.sportschosun.com/football/2026-12-06/202612060100036900002650"
+  "news_title": "[현장인터뷰] '최종전 3위 도전' 정경호 감독이 원하는 건 한 가지...\"마지막 홈경기 승리, 우리와의 싸움\"",
+  "news_link": "https://www.sportschosun.com/football/2026-12-06/202612060100037000002655"
  },
  {
   "geo": "KR",
-  "term": "대전 대 울산",
+  "term": "골프",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "이기면 대역전 드라마! 3위 대전, 2위 울산과 준우승 건 '최종전'...목표는 2위!",
-  "news_link": "https://www.chosun.com/sports/football/2026/12/05/MZRTON3EHA4TSZRSG44DQOJTMU/"
+  "news_title": "[대회] 남녀 동반 ‘1타 차 정상’…김점식·천영미, 제5회 진주시장배 파크골프 우승",
+  "news_link": "https://www.parkgolftoday.kr/news/articleView.html?idxno=19395"
  },
  {
   "geo": "KR",
   "term": "경제",
-  "traffic": 500,
+  "traffic": 1000,
   "topics": "",
   "econ": false,
   "news_title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
@@ -47,29 +65,11 @@
  {
   "geo": "KR",
   "term": "수원 kt 대 부산 kcc",
-  "traffic": 500,
+  "traffic": 1000,
   "topics": "AI·반도체",
   "econ": true,
   "news_title": "[AI프리뷰] 6일 KBL 수원 KT-KCC전, 적이 된 배스와 허훈의 맞대결",
   "news_link": "https://www.newspim.com/news/view/20261205000125"
- },
- {
-  "geo": "KR",
-  "term": "앤트로픽",
-  "traffic": 500,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "오픈AI·앤트로픽 \"인터넷암호 약점 발견‥내년 상반기 체계 전환\"",
-  "news_link": "https://imnews.imbc.com/news/2026/world/article/6871256_36925.html"
- },
- {
-  "geo": "KR",
-  "term": "대구신문",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "",
-  "news_link": ""
  },
  {
   "geo": "KR",
@@ -84,10 +84,10 @@
   "geo": "KR",
   "term": "로버트 기요사키",
   "traffic": 100,
-  "topics": "환율·달러, 비트코인",
+  "topics": "AI·반도체, 비트코인",
   "econ": true,
-  "news_title": "바닥 모르는 비트코인, 4만달러선도 위태…휴면 지갑도 '대피'",
-  "news_link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448193"
+  "news_title": "AI發 암호 위기…비트코인이 유독 민감한 4가지 이유",
+  "news_link": "https://www.hankyung.com/article/202612061794i"
  },
  {
   "geo": "US",
@@ -97,6 +97,15 @@
   "econ": false,
   "news_title": "Traylor flips seven UTSA recruits to Baylor as Roadrunners zero in on next head coach",
   "news_link": "https://news4sanantonio.com/sports/utsa/traylor-flips-seven-utsa-recruits-to-baylor-as-roadrunners-zero-in-on-next-head-coach-college-football-high-school-signing-day"
+ },
+ {
+  "geo": "US",
+  "term": "jenna ortega",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "‘The Gallerist’ Review: Sensing an Opportunity to Cash In",
+  "news_link": "https://www.nytimes.com/2026/12/03/movies/the-gallerist-review.html"
  },
  {
   "geo": "US",
@@ -118,39 +127,30 @@
  },
  {
   "geo": "US",
-  "term": "snl cast",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "At the American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast",
-  "news_link": "https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html"
- },
- {
-  "geo": "US",
-  "term": "canelo",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "9 boxeadores mexicanos que, según los aficionados, podrían haber derrotado al Canelo Álvarez",
-  "news_link": "https://www.debate.com.mx/9-boxeadores-mexicanos-que-segun-los-aficionados-podrian-haber-derrotado-al-canelo-alvarez-t202612040059.html"
- },
- {
-  "geo": "US",
-  "term": "jo bachay hain sang samait lo",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Review: Netflix’s first Pakistani drama brings global intrigue to a family saga",
-  "news_link": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/01/jo-bachay-hain-sang-samait-lo-review-netflix-pakistan/"
- },
- {
-  "geo": "US",
   "term": "liga mx final",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "Liga MX: Así se ve la Final del Apertura 2026, al momento",
   "news_link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17593926/liga-mx-final-apertura-2026-horarios-bracket"
+ },
+ {
+  "geo": "US",
+  "term": "bears vs jaguars",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Game Preview: Jaguars vs. Bears | 2026 Week 13",
+  "news_link": "https://www.chicagobears.com/news/game-preview-jaguars-vs-bears-2026-week-13"
+ },
+ {
+  "geo": "US",
+  "term": "memphis vs portland",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Trail Blazers 118-109 Jazz (Dec 3, 2026) Final Score",
+  "news_link": "https://www.espn.com/nba/game/_/gameId/401910089/jazz-trail-blazers"
  },
  {
   "geo": "US",
@@ -172,11 +172,11 @@
  },
  {
   "geo": "US",
-  "term": "usyk",
+  "term": "xaivian lee",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Oleksandr Usyk: Fight greedy Fury again? No problem — but never my friend AJ",
-  "news_link": "https://www.thetimes.com/sport/boxing/article/oleksandr-usyk-fight-tyson-fury-again-anthony-joshua-pclbc8n6v"
+  "news_title": "Gonzaga eventually pulls away from Eastern Oregon in tune-up game before UCLA",
+  "news_link": "https://www.slipperstillfits.com/gonzaga-mens-basketball/31798/gonzaga-eventually-pulls-away-from-eastern-oregon-in-tune-up-game-before-ucla"
  }
 ]
