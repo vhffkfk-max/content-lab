@@ -38,7 +38,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.9,
   "kr_n": 668,
-  "foreign_avg": 2.42,
+  "foreign_avg": 2.43,
   "foreign_n": 538
  },
  {
@@ -57,6 +57,20 @@
  },
  {
   "rank": 5,
+  "topic": "정치·관세",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.07,
+  "kr_n": 65,
+  "foreign_avg": 2.18,
+  "foreign_n": 177
+ },
+ {
+  "rank": 6,
   "topic": "금리·연준",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -70,21 +84,21 @@
   "foreign_n": 21
  },
  {
-  "rank": 6,
-  "topic": "정치·관세",
-  "kind": "해외 선행 주제 (선점 기회)",
+  "rank": 7,
+  "topic": "국내 대형주",
+  "kind": "국내 검증 주제",
   "confidence": "높음",
-  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
+  "title_idea": "숫자 하나로 보는 국내 대형주",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.07,
-  "kr_n": 65,
-  "foreign_avg": 2.17,
-  "foreign_n": 178
+  "kr_avg": 2.11,
+  "kr_n": 177,
+  "foreign_avg": 0.42,
+  "foreign_n": 5
  },
  {
-  "rank": 7,
+  "rank": 8,
   "topic": "ETF·지수투자",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -96,19 +110,5 @@
   "kr_n": 46,
   "foreign_avg": 1.88,
   "foreign_n": 91
- },
- {
-  "rank": 8,
-  "topic": "국내 대형주",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 국내 대형주",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 2.12,
-  "kr_n": 177,
-  "foreign_avg": 0.42,
-  "foreign_n": 5
  }
 ]
