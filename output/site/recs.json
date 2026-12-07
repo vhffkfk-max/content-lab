@@ -24,8 +24,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.62,
   "kr_n": 19,
-  "foreign_avg": 1.91,
-  "foreign_n": 221
+  "foreign_avg": 1.92,
+  "foreign_n": 219
  },
  {
   "rank": 3,
@@ -37,26 +37,40 @@
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 1.9,
-  "kr_n": 667,
-  "foreign_avg": 2.43,
-  "foreign_n": 539
+  "kr_n": 668,
+  "foreign_avg": 2.42,
+  "foreign_n": 538
  },
  {
   "rank": 4,
   "topic": "테슬라",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
-  "title_idea": "\"테슬라, 이것만 알면 돼요\"",
+  "title_idea": "[오늘] 테슬라에 무슨 일이? 1분 요약",
   "format": "릴스",
-  "hook": "인용형",
+  "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 2.77,
   "kr_n": 27,
-  "foreign_avg": 3.04,
-  "foreign_n": 38
+  "foreign_avg": 2.91,
+  "foreign_n": 40
  },
  {
   "rank": 5,
+  "topic": "금리·연준",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "[오늘] 금리·연준에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.89,
+  "kr_n": 32,
+  "foreign_avg": 2.63,
+  "foreign_n": 21
+ },
+ {
+  "rank": 6,
   "topic": "정치·관세",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -70,20 +84,6 @@
   "foreign_n": 178
  },
  {
-  "rank": 6,
-  "topic": "금리·연준",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "높음",
-  "title_idea": "[오늘] 금리·연준에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.89,
-  "kr_n": 32,
-  "foreign_avg": 2.62,
-  "foreign_n": 21
- },
- {
   "rank": 7,
   "topic": "ETF·지수투자",
   "kind": "해외 선행 주제 (선점 기회)",
@@ -92,10 +92,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.88,
+  "kr_avg": 0.89,
   "kr_n": 46,
-  "foreign_avg": 1.9,
-  "foreign_n": 90
+  "foreign_avg": 1.88,
+  "foreign_n": 91
  },
  {
   "rank": 8,
@@ -106,7 +106,7 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.11,
+  "kr_avg": 2.12,
   "kr_n": 177,
   "foreign_avg": 0.42,
   "foreign_n": 5
