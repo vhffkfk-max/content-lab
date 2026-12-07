@@ -10,8 +10,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 4.17,
   "kr_n": 3,
-  "foreign_avg": 2.47,
-  "foreign_n": 61
+  "foreign_avg": 2.5,
+  "foreign_n": 62
  },
  {
   "rank": 2,
@@ -24,8 +24,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.64,
   "kr_n": 19,
-  "foreign_avg": 1.96,
-  "foreign_n": 220
+  "foreign_avg": 2.0,
+  "foreign_n": 222
  },
  {
   "rank": 3,
@@ -38,8 +38,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.91,
   "kr_n": 668,
-  "foreign_avg": 2.42,
-  "foreign_n": 536
+  "foreign_avg": 2.43,
+  "foreign_n": 538
  },
  {
   "rank": 4,
@@ -52,7 +52,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 2.77,
   "kr_n": 27,
-  "foreign_avg": 2.77,
+  "foreign_avg": 2.86,
   "foreign_n": 44
  },
  {
@@ -66,7 +66,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.89,
   "kr_n": 32,
-  "foreign_avg": 2.63,
+  "foreign_avg": 2.69,
   "foreign_n": 21
  },
  {
@@ -80,25 +80,11 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.07,
   "kr_n": 65,
-  "foreign_avg": 2.16,
-  "foreign_n": 173
+  "foreign_avg": 2.18,
+  "foreign_n": 172
  },
  {
   "rank": 7,
-  "topic": "국내 대형주",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 국내 대형주",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 2.12,
-  "kr_n": 177,
-  "foreign_avg": 0.42,
-  "foreign_n": 5
- },
- {
-  "rank": 8,
   "topic": "ETF·지수투자",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -108,7 +94,21 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.89,
   "kr_n": 46,
-  "foreign_avg": 1.9,
+  "foreign_avg": 1.91,
   "foreign_n": 90
+ },
+ {
+  "rank": 8,
+  "topic": "국내 대형주",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 국내 대형주",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 2.12,
+  "kr_n": 177,
+  "foreign_avg": 0.44,
+  "foreign_n": 5
  }
 ]
