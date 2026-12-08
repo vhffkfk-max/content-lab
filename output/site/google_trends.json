@@ -1,17 +1,8 @@
 [
  {
   "geo": "KR",
-  "term": "미스터 트롯 4",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "TV CHOSUN [불타는 금요일] 眞 김용빈 vs 眞 이소나, 오디션 왕좌 넘어 팀의 명예 걸었다! TOP7 이끌고 출격",
-  "news_link": "https://www.pressna.com/news/newsview.php?ncode=1065597381840780"
- },
- {
-  "geo": "KR",
   "term": "ott 서비스",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "",
   "econ": false,
   "news_title": "'넷플릭스보다 좋다고?'…요즘 20대가 푹 빠진 '이 서비스'",
@@ -19,30 +10,30 @@
  },
  {
   "geo": "KR",
-  "term": "북런던 더비",
-  "traffic": 1000,
+  "term": "미스터 트롯 4",
+  "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "손흥민 \"내 자리 그냥 물려줄 생각 없어\" 경고 끝내 현실로...양민혁 어떡하나, 'SON 후계자' 북런던 더비 맹활약→EPL 레전드 \"특별한 재능, 우리가 지켜야\"",
-  "news_link": "https://www.sportschosun.com/football/2026-12-08/202612080100047290003511"
+  "news_title": "[방송소식] TV조선 '미스&미스터 불타는 금요일' 11일 첫 방송",
+  "news_link": "https://www.yna.co.kr/view/AKR20261207065800005"
+ },
+ {
+  "geo": "KR",
+  "term": "이기혁",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "\"군대 안 간다\" 이기혁 또 사과했는데...이미 불붙은 병역특례 폐지론",
+  "news_link": "https://www.mt.co.kr/society/2026/12/08/2026120810362741346"
  },
  {
   "geo": "KR",
   "term": "삼성증권",
   "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "한국예탁결제원 증권대행 홈페이지 해킹‥\"개인 주주 주소 유출 정황\"",
-  "news_link": "https://imnews.imbc.com/news/2026/econo/article/6871855_36932.html"
- },
- {
-  "geo": "KR",
-  "term": "이기혁",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "\"군대 안 간다\" 이기혁 또 사과했는데...이미 불붙은 병역특례 폐지론",
-  "news_link": "https://www.mt.co.kr/society/2026/12/08/2026120810362741346"
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "예탁결제원까지 뚫렸다…증권업계서도 '연쇄 AI해킹'",
+  "news_link": "https://www.hankyung.com/article/202612087076i"
  },
  {
   "geo": "KR",
@@ -52,6 +43,15 @@
   "econ": false,
   "news_title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
   "news_link": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html"
+ },
+ {
+  "geo": "KR",
+  "term": "박성한",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "유격수 부문 골든글러브 수상한 박성한",
+  "news_link": "https://mobile.newsis.com/photo/NISI20261208_0021560840"
  },
  {
   "geo": "KR",
@@ -73,15 +73,6 @@
  },
  {
   "geo": "KR",
-  "term": "이재강",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "\"탄핵? 정신 차리세요\" 이기인 벌컥‥\"당신이나 차려 이 사람아!\" [현장영상]",
-  "news_link": "https://imnews.imbc.com/news/2026/politics/article/6871863_36911.html"
- },
- {
-  "geo": "KR",
   "term": "분양가 상한제",
   "traffic": 100,
   "topics": "부동산",
@@ -90,13 +81,31 @@
   "news_link": "https://www.mk.co.kr/news/realestate/12228793"
  },
  {
+  "geo": "KR",
+  "term": "해고",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "회사 징계절차때 변호사 동석 허용?…조력 필요 vs 조사 해쳐",
+  "news_link": "https://www.yna.co.kr/view/AKR20261208177000004"
+ },
+ {
   "geo": "US",
-  "term": "radio",
+  "term": "government shutdown 2026",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Royal radio: Meghan’s Perfect Christmas Playlist warmed the airwaves with (mostly) good tunes",
-  "news_link": "https://www.theguardian.com/tv-and-radio/2026/dec/07/royal-radio-meghans-perfect-christmas-playlist-warmed-the-airwaves-with-mostly-good-tunes"
+  "news_title": "How a government shutdown could affect holiday travel",
+  "news_link": "https://travel.yahoo.com/advice/article/how-a-government-shutdown-could-affect-holiday-travel-033310915.html"
+ },
+ {
+  "geo": "US",
+  "term": "terremoto",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Mapa: un terremoto de magnitud 3,7 sacude Los Ángeles",
+  "news_link": "https://www.nytimes.com/interactive/2026/12/07/espanol/terremoto-los-angeles.html"
  },
  {
   "geo": "US",
@@ -109,16 +118,16 @@
  },
  {
   "geo": "US",
-  "term": "amc stock",
+  "term": "caitlin clark indiana fever contract",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "AMC Entertainment stock Analysis at $3.28, down 0.3%",
-  "news_link": "https://en.cryptonomist.ch/2026/12/07/amc-entertainment-stock-analysis-above-3-21-pivot/"
+  "news_title": "A $5 million offer, a historic opportunity and a surprising rejection: Caitlin Clark's road to the WNBA c",
+  "news_link": "https://timesofindia.indiatimes.com/sports/international-sports/a-5-million-offer-a-historic-opportunity-and-a-surprising-rejection-caitlin-clarks-road-to-the-wnba-could-have-looked-very-different/articleshow/136526444.cms"
  },
  {
   "geo": "US",
-  "term": "crwv",
+  "term": "coreweave stock",
   "traffic": 200,
   "topics": "",
   "econ": false,
@@ -127,30 +136,30 @@
  },
  {
   "geo": "US",
+  "term": "james taylor",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Structure fire leaves home on James Taylor's property a 'total loss'",
+  "news_link": "https://www.berkshireeagle.com/breaking/structure-fire-leaves-home-on-james-taylors-berkshire-property-a-total-loss/5693421"
+ },
+ {
+  "geo": "US",
   "term": "jobs",
   "traffic": 200,
   "topics": "AI·반도체",
   "econ": true,
-  "news_title": "AI is changing the labor market — even if it’s not killing jobs",
-  "news_link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+  "news_title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+  "news_link": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html"
  },
  {
   "geo": "US",
-  "term": "aaron taylor johnson",
+  "term": "cars",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "'Love Story's Sarah Pidgeon On 'Enigma Variations'",
-  "news_link": "https://deadline.com/2026/12/love-story-sarah-pidgeon-enigma-variations-1237242855/"
- },
- {
-  "geo": "US",
-  "term": "caitlin clark indiana fever contract",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "‘A Better Way to Build Around Caitlin (Clark)’ — WNBA Commentator Lays Out Blueprint for Fever To Strengthen Roster Around Star Guard",
-  "news_link": "https://www.aol.com/articles/better-way-build-around-caitlin-185020000.html"
+  "news_title": "U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042",
+  "news_link": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046"
  },
  {
   "geo": "US",
@@ -163,20 +172,11 @@
  },
  {
   "geo": "US",
-  "term": "james taylor",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Structure fire leaves home on James Taylor's property a 'total loss'",
-  "news_link": "https://www.berkshireeagle.com/breaking/structure-fire-leaves-home-on-james-taylors-berkshire-property-a-total-loss/5693421"
- },
- {
-  "geo": "US",
   "term": "sc lottery",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "VCPG warns of risks in gifting lottery tickets to children",
-  "news_link": "https://www.wric.com/news/virginia-news/vcpg-warns-of-risks-in-gifting-lottery-tickets-to-children/"
+  "news_title": "South Carolina Details Prize Claims After December 6 Draws",
+  "news_link": "https://suaragarut.id/en/south-carolina-prize-claim-rules"
  }
 ]
