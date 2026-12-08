@@ -8,9 +8,9 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 4.17,
+  "kr_avg": 4.15,
   "kr_n": 3,
-  "foreign_avg": 2.5,
+  "foreign_avg": 2.46,
   "foreign_n": 62
  },
  {
@@ -24,8 +24,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.64,
   "kr_n": 19,
-  "foreign_avg": 2.01,
-  "foreign_n": 221
+  "foreign_avg": 1.97,
+  "foreign_n": 222
  },
  {
   "rank": 3,
@@ -36,8 +36,8 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.68,
-  "kr_n": 28,
+  "kr_avg": 2.6,
+  "kr_n": 29,
   "foreign_avg": 2.79,
   "foreign_n": 47
  },
@@ -50,10 +50,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.92,
-  "kr_n": 666,
-  "foreign_avg": 2.41,
-  "foreign_n": 542
+  "kr_avg": 1.93,
+  "kr_n": 661,
+  "foreign_avg": 2.39,
+  "foreign_n": 543
  },
  {
   "rank": 5,
@@ -66,7 +66,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.91,
   "kr_n": 31,
-  "foreign_avg": 2.69,
+  "foreign_avg": 2.63,
   "foreign_n": 21
  },
  {
@@ -80,11 +80,25 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.07,
   "kr_n": 65,
-  "foreign_avg": 2.19,
+  "foreign_avg": 2.18,
   "foreign_n": 170
  },
  {
   "rank": 7,
+  "topic": "2차전지",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "2차전지, 한 줄 정리",
+  "format": "단일 이미지",
+  "hook": "짧은 한 줄",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.2,
+  "kr_n": 18,
+  "foreign_avg": 0.43,
+  "foreign_n": 2
+ },
+ {
+  "rank": 8,
   "topic": "ETF·지수투자",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -92,23 +106,9 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.89,
-  "kr_n": 46,
+  "kr_avg": 0.9,
+  "kr_n": 45,
   "foreign_avg": 1.93,
-  "foreign_n": 89
- },
- {
-  "rank": 8,
-  "topic": "국내 대형주",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 국내 대형주",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 2.13,
-  "kr_n": 176,
-  "foreign_avg": 0.44,
-  "foreign_n": 5
+  "foreign_n": 88
  }
 ]
