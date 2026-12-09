@@ -8,10 +8,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 6.17,
+  "kr_avg": 6.23,
   "kr_n": 2,
-  "foreign_avg": 2.55,
-  "foreign_n": 60
+  "foreign_avg": 2.59,
+  "foreign_n": 59
  },
  {
   "rank": 2,
@@ -22,10 +22,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.67,
+  "kr_avg": 0.64,
   "kr_n": 18,
   "foreign_avg": 2.0,
-  "foreign_n": 216
+  "foreign_n": 217
  },
  {
   "rank": 3,
@@ -36,7 +36,7 @@
   "format": "릴스",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.39,
+  "kr_avg": 2.38,
   "kr_n": 29,
   "foreign_avg": 2.81,
   "foreign_n": 49
@@ -50,10 +50,10 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.91,
-  "kr_n": 656,
+  "kr_avg": 1.9,
+  "kr_n": 653,
   "foreign_avg": 2.34,
-  "foreign_n": 529
+  "foreign_n": 531
  },
  {
   "rank": 5,
@@ -64,27 +64,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.12,
+  "kr_avg": 1.13,
   "kr_n": 67,
   "foreign_avg": 2.12,
   "foreign_n": 168
  },
  {
   "rank": 6,
-  "topic": "ETF·지수투자",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "[오늘] ETF·지수투자에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.93,
-  "kr_n": 45,
-  "foreign_avg": 1.85,
-  "foreign_n": 82
- },
- {
-  "rank": 7,
   "topic": "국내 대형주",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -92,10 +78,24 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.04,
-  "kr_n": 166,
+  "kr_avg": 2.03,
+  "kr_n": 165,
   "foreign_avg": 0.44,
   "foreign_n": 5
+ },
+ {
+  "rank": 7,
+  "topic": "ETF·지수투자",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "[오늘] ETF·지수투자에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.92,
+  "kr_n": 45,
+  "foreign_avg": 1.76,
+  "foreign_n": 81
  },
  {
   "rank": 8,
@@ -103,12 +103,12 @@
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
   "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
+  "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 1.73,
   "kr_n": 35,
-  "foreign_avg": 1.92,
-  "foreign_n": 57
+  "foreign_avg": 1.89,
+  "foreign_n": 58
  }
 ]
