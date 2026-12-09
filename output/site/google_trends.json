@@ -2,7 +2,7 @@
  {
   "geo": "KR",
   "term": "상속",
-  "traffic": 5000,
+  "traffic": 10000,
   "topics": "",
   "econ": false,
   "news_title": "“부모님 집 물려받아 좋겠다” 했더니…3명 중 1명은 50대, 경기도 증가폭 최대",
@@ -19,6 +19,15 @@
  },
  {
   "geo": "KR",
+  "term": "부산일보",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "부산 강서구서 지게차 하차 작업하던 40대 운전자, 지게차에 깔려 숨져",
+  "news_link": "https://www.busan.com/view/busan/view.php?code=2026120910535055704"
+ },
+ {
+  "geo": "KR",
   "term": "삼성sds",
   "traffic": 1000,
   "topics": "AI·반도체",
@@ -28,30 +37,12 @@
  },
  {
   "geo": "KR",
-  "term": "성빈",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "성동일 딸 성빈, 벌써 대학생…성균관대 합격",
-  "news_link": "https://www.newsis.com/view/NISX20261209_0003901490"
- },
- {
-  "geo": "KR",
-  "term": "자율주행 택시",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "[자율주행택시에 지각변동] 국토부 만난 택시노동자 “이익공유 참여 보장을”",
-  "news_link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238141"
- },
- {
-  "geo": "KR",
-  "term": "부산일보",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "교수들이 뽑은 올해의 사자성어 ‘무치지치(無恥之恥)’",
-  "news_link": "https://www.chosun.com/national/education/2026/12/07/3A7Z5NKQHRBA5EHPW6UKAJFRBA/"
+  "term": "부총리",
+  "traffic": 200,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "박찬대, 6G 협력·실증 거점 활용 제안…인천에 AI 커넥티드카 생태 구축 목표",
+  "news_link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338973"
  },
  {
   "geo": "KR",
@@ -66,10 +57,19 @@
   "geo": "KR",
   "term": "타원곡선 암호",
   "traffic": 200,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성",
-  "news_link": "https://www.aitimes.com/news/articleView.html?idxno=218237"
+  "topics": "",
+  "econ": false,
+  "news_title": "엔트로픽의 보안시장 공습…살아남을 보안주는? [박신영의 월가 아나토미]",
+  "news_link": "https://www.hankyung.com/article/202612098035i"
+ },
+ {
+  "geo": "KR",
+  "term": "미프지미소",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "'먹는 임신중지약' 국내 첫 허가‥낙태죄 헌법불합치 결정 7년 8개월만",
+  "news_link": "https://imnews.imbc.com/news/2026/society/article/6872053_36918.html"
  },
  {
   "geo": "KR",
@@ -86,8 +86,8 @@
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "“500만원 포상, 그거 나예요”…이삭 알바생 또 대박났다, 무슨 일",
-  "news_link": "https://www.joongang.co.kr/article/25485882"
+  "news_title": "“그거 나예요“…배달 기사도 몰라본 ’1700만 뷰’ 이삭 알바생",
+  "news_link": "https://www.yonhapnewstv.co.kr/news/AKR20261208102339d8N"
  },
  {
   "geo": "US",
@@ -100,39 +100,57 @@
  },
  {
   "geo": "US",
-  "term": "only murders cast",
+  "term": "brad stevens",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Only Murders in London review – back to its best. What a relief!",
-  "news_link": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
+  "news_title": "Celtics star Jayson Tatum is pumped for Brad Stevens’ return to Hinkle Fieldhouse for NBA Cup title game",
+  "news_link": "https://sports.yahoo.com/nba/articles/celtics-star-jayson-tatum-pumped-041449231.html"
  },
  {
   "geo": "US",
-  "term": "de'aaron fox",
-  "traffic": 500,
+  "term": "game awards",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "What does De’Aaron Fox mean to the Spurs? Victor Wembanyama will explain, if you insist - The Athletic",
-  "news_link": "https://www.nytimes.com/athletic/7838056/2026/12/05/deaaron-fox-victor-wembanyama-spurs-value/"
+  "news_title": "What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More",
+  "news_link": "https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026"
  },
  {
   "geo": "US",
-  "term": "2026 movies",
+  "term": "sports scores today",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "College Football Playoff 2026 - First round first look",
+  "news_link": "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look"
+ },
+ {
+  "geo": "US",
+  "term": "anthony joshua",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Social Media Questions Obama’s Film Taste: ‘That Was the Worst Movie I’ve Ever Seen’",
-  "news_link": "https://www.thewrap.com/creative-content/movies/obama-favorite-films-list-social-media-pushback/"
+  "news_title": "Tyson Fury vs. Anthony Joshua: Start time, ring-walks, prize money, more",
+  "news_link": "https://www.espn.com/boxing/story/_/id/50714847/tyson-fury-anthony-joshua-start-ring-walks-prize-money"
  },
  {
   "geo": "US",
-  "term": "avengers endgame",
+  "term": "dafne keen",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Spider-Man’s ‘Avengers: Doomsday’ encore makes $5 million, a fifth of ‘Endgame’s’ rerelease",
-  "news_link": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/spider-man-avengers-doomsday-encore-213114644.html"
+  "news_title": "Dafne Keen Presents Award at 2026 BIFA Ceremony",
+  "news_link": "https://www.limapagi.id/en/dafne-keen-bifa-awards"
+ },
+ {
+  "geo": "US",
+  "term": "emma stone",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants",
+  "news_link": "https://www.nytimes.com/2026/12/06/arts/julianne-moore-paul-giamatti-and-jesse-eisenberg-the-debut.html"
  },
  {
   "geo": "US",
@@ -145,38 +163,20 @@
  },
  {
   "geo": "US",
-  "term": "tiger",
+  "term": "lexie hull",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
-  "news_link": "https://www.bbc.com/news/videos/cvx2x1pj1p7go"
+  "news_title": "Lexie Hull Shares Future Off-Court Plans Amid WNBA Offseason",
+  "news_link": "https://sports.yahoo.com/wnba/articles/lexie-hull-shares-future-off-223608479.html"
  },
  {
   "geo": "US",
-  "term": "turki alalshikh",
+  "term": "macklin celebrini",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Derby back in takeover talks with Saudi boxing power broker Turki Alalshikh",
-  "news_link": "https://www.telegraph.co.uk/football/2026/12/04/derby-back-in-takeover-talks-with-saudi-boxing-power-broker/"
- },
- {
-  "geo": "US",
-  "term": "widows bay",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "The Odyssey Dune: Part Three , and Obsession Named Top Films of 2026 by AFI",
-  "news_link": "https://editorial.rottentomatoes.com/article/2026-afi-winners/"
- },
- {
-  "geo": "US",
-  "term": "wow forever hotfix",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "WoW Forever flings out a round of class tuning while retail WoW rolls back keybinds",
-  "news_link": "https://massivelyop.com/2026/12/08/wow-forever-flings-out-a-round-of-class-tuning-while-retail-wow-rolls-back-keybinds/"
+  "news_title": "Celebrini extends goal streak to five as Sharks author 'big bounce-back game'",
+  "news_link": "https://www.espn.com/nhl/story/_/id/50690149/celebrini-extends-goal-streak-five-games-sharks-win"
  }
 ]
