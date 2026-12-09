@@ -1,15 +1,6 @@
 [
  {
   "geo": "KR",
-  "term": "내일 날씨",
-  "traffic": 500000,
-  "topics": "",
-  "econ": false,
-  "news_title": "설국으로 변한 강원…모레까지 50cm 더 내려",
-  "news_link": "https://www.yonhapnewstv.co.kr/news/MYH20261209170625Ttu"
- },
- {
-  "geo": "KR",
   "term": "아파트",
   "traffic": 2000,
   "topics": "부동산",
@@ -20,11 +11,11 @@
  {
   "geo": "KR",
   "term": "김주형",
-  "traffic": 500,
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "152위→29위…부활한 김주형, 골프계 '올해의 뉴스메이커' 24위",
-  "news_link": "https://www.news1.kr/sports/golf/6381346"
+  "news_title": "김주형·유해란, PGA·LPGA 혼성 이벤트서 팀 이뤄 우승 도전",
+  "news_link": "https://www.yna.co.kr/view/AKR20261208111600007"
  },
  {
   "geo": "KR",
@@ -37,6 +28,24 @@
  },
  {
   "geo": "KR",
+  "term": "에릭센",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "[오피셜] 손흥민도 '좋아요' 눌렀다!…'2번이나 쓰러졌던' 에릭센 현역 은퇴 \"그 시간을 진심으로 사랑했다\"",
+  "news_link": "https://www.xportsnews.com/article/2227606"
+ },
+ {
+  "geo": "KR",
+  "term": "이규한",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "솔비·이규한, 일본서 웨딩화보 찍었다…애정 가득 입맞춤",
+  "news_link": "https://www.mk.co.kr/news/hot-issues/12228809"
+ },
+ {
+  "geo": "KR",
   "term": "공공기관",
   "traffic": 200,
   "topics": "",
@@ -46,21 +55,21 @@
  },
  {
   "geo": "KR",
-  "term": "에릭센",
+  "term": "기소",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "[오피셜] 손흥민도 '좋아요' 눌렀다!…'2번이나 쓰러졌던' 에릭센 현역 은퇴 \"그 시간을 진심으로 사랑했다\"",
-  "news_link": "https://www.xportsnews.com/article/2227606"
+  "news_title": "[속보] 이 대통령, 김근식 등 조작 기소 진상규명 특검보 7명 임명",
+  "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8733164"
  },
  {
   "geo": "KR",
-  "term": "이규한",
+  "term": "수원시",
   "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "솔비·이규한, 일본서 웨딩화보 찍었다…애정 가득 입맞춤",
-  "news_link": "https://www.mk.co.kr/news/hot-issues/12228809"
+  "topics": "초보·투자마인드",
+  "econ": true,
+  "news_title": "이재준 수원시장, '기부자 예우' 강조… 첫 기념행사서 감사 뜻 전해",
+  "news_link": "https://www.etnews.com/20261209000117"
  },
  {
   "geo": "KR",
@@ -73,30 +82,12 @@
  },
  {
   "geo": "KR",
-  "term": "홍준표",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "홍준표 “검사 했다는 게 부끄러운 세상···경찰 지게꾼으로 전락”",
-  "news_link": "https://weekly.khan.co.kr/article/202612091743001"
- },
- {
-  "geo": "KR",
-  "term": "明天的天氣",
+  "term": "조승우",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "揮別「熱如夏」北台高溫降！ 華南雲雨區東移、週四各地雨增",
-  "news_link": "https://www.mnews.tw/story/20261209sot1952001"
- },
- {
-  "geo": "US",
-  "term": "bank",
-  "traffic": 5000,
-  "topics": "정치·관세",
-  "econ": true,
-  "news_title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
-  "news_link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
+  "news_title": "조승우, 목감기로 뮤지컬 '스위니토드' 일부 회차 불참",
+  "news_link": "https://www.yna.co.kr/view/AKR20261208167200005"
  },
  {
   "geo": "US",
@@ -109,74 +100,83 @@
  },
  {
   "geo": "US",
-  "term": "hailey bieber",
+  "term": "colin farrell",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Hailey Bieber Gives Her Signature Slickback a Festive Upgrade",
-  "news_link": "https://www.vogue.com/article/hailey-bieber-gives-her-signature-slickback-a-festive-upgrade-2026-12-06"
+  "news_title": "Colin Farrell’s ‘Miami Vice’ Officially Emerges as the Perfect ‘GTA VI’ Replacement",
+  "news_link": "https://collider.com/colin-farrell-miami-vice-streaming-starz-december-2026/"
  },
  {
   "geo": "US",
-  "term": "noaa heavy snow forecast",
-  "traffic": 1000,
+  "term": "christmas music",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Winter weather outlook: How much snow could Virginia get?",
-  "news_link": "https://www.12onyourside.com/2026/12/07/winter-weather-outlook-how-much-snow-could-virginia-get/"
+  "news_title": "3 Christmas Songs From the 1960s That We Hear All the Time in Shopping Malls and Grocery Stores",
+  "news_link": "https://americansongwriter.com/3-christmas-songs-from-the-1960s-that-we-hear-all-the-time-in-shopping-malls-and-grocery-stores/"
  },
  {
   "geo": "US",
-  "term": "killing castro",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "NY Special Screening of \"Killing Castro\"",
-  "news_link": "https://www.timesargus.com/news/national/ny-special-screening-of-killing-castro/image_32651b8f-d2ce-5d71-a62e-3179912370ed.html"
- },
- {
-  "geo": "US",
-  "term": "mel brooks",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "'Laughter is the best medicine': 21 Laughs That Will Guide You On Your Inner Journey to a Happy Brain",
-  "news_link": "https://www.yahoo.com/lifestyle/family-relationships/articles/laughter-best-medicine-21-laughs-194500247.html"
- },
- {
-  "geo": "US",
-  "term": "moise kouame",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Alcaraz, Sinner et les autres : Comment le Masters NextGen a conquis sa crédibilité",
-  "news_link": "https://www.eurosport.fr/tennis/carlos-alcaraz-jannik-sinner-et-les-autres-comment-le-masters-nextgen-a-impose-sa-credibilite_sto23362483/story.shtml"
- },
- {
-  "geo": "US",
-  "term": "nvidia 10q",
-  "traffic": 200,
+  "term": "facts",
+  "traffic": 500,
   "topics": "AI·반도체",
   "econ": true,
-  "news_title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
-  "news_link": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6"
+  "news_title": "The short-seller who called out Nvidia months ago has a new target",
+  "news_link": "https://uk.finance.yahoo.com/news/short-seller-called-nvidia-scandal-213103255.html"
  },
  {
   "geo": "US",
-  "term": "sanofi",
-  "traffic": 200,
+  "term": "halftime show",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Sanofi cuts 16 assets in major R&D overhaul that pushes out oncology, neurology",
-  "news_link": "https://endpoints.news/sanofi-cuts-16-assets-in-major-rd-overhaul-that-pushes-out-oncology-neurology/"
+  "news_title": "Country music singer on Super Bowl halftime show: ‘It’s time’",
+  "news_link": "https://www.pennlive.com/entertainment/2026/12/country-music-singer-on-super-bowl-halftime-show-its-time.html"
  },
  {
   "geo": "US",
-  "term": "tennis court",
+  "term": "john cena",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Re-Booking John Cena Classic With Matches WWE Fans Actually Want to Watch",
+  "news_link": "https://bleacherreport.com/articles/25542527-re-booking-john-cena-classic-matches-wwe-fans-actually-want-watch"
+ },
+ {
+  "geo": "US",
+  "term": "nemesiis",
+  "traffic": 200,
+  "topics": "빅테크",
+  "econ": true,
+  "news_title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+  "news_link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+ },
+ {
+  "geo": "US",
+  "term": "obama presidential center",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "CCHS tennis courts price tag: $700,000-$1.5M",
-  "news_link": "https://www.crossville-chronicle.com/news/local_news/cchs-tennis-courts-price-tag-700-000--1-5m/article_1d81fd1f-c6ba-46a1-9ca5-1076f712ca12.html"
+  "news_title": "Obama Foundation and Presidential Center agree to recognize workers' labor union",
+  "news_link": "https://www.cbsnews.com/chicago/news/obama-foundation-and-presidential-center-recognizes-workers-union-afscme/"
+ },
+ {
+  "geo": "US",
+  "term": "police officer",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Akron officer choked out by suspect in 3rd recent attack on city police: Akron FOP",
+  "news_link": "https://fox8.com/news/akron-officer-choked-out-by-suspect-in-3rd-recent-attack-on-city-police-akron-fop/"
+ },
+ {
+  "geo": "US",
+  "term": "taraji p henson",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Body-Ody! Taraji P. Henson Burns Down The Internet With Sizzling Glamour Shots From Art Basel In Miami (PHOTOS)",
+  "news_link": "https://theshaderoom.com/ody-taraji-p-henson-burns-down-the-internet-with-sizzling-glamour-shots-from-art-basel-in-miami-photos/"
  }
 ]
