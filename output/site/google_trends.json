@@ -2,7 +2,7 @@
  {
   "geo": "KR",
   "term": "모덱 서스",
-  "traffic": 2000,
+  "traffic": 5000,
   "topics": "국내 대형주",
   "econ": true,
   "news_title": "삼성전자, 데이터센터 냉각업체 모덱서스 19조원 인수…\"성장 위해 필요\"",
@@ -19,6 +19,15 @@
  },
  {
   "geo": "KR",
+  "term": "교수",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "생명연 연구자 14명, '세계 상위 2% 과학자' 선정...기관 연구 경쟁력 입증",
+  "news_link": "https://www.etnews.com/20261207000385"
+ },
+ {
+  "geo": "KR",
   "term": "합병증",
   "traffic": 500,
   "topics": "",
@@ -28,30 +37,12 @@
  },
  {
   "geo": "KR",
-  "term": "교수",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "이재성 인천대 교수, 4년 연속 '세계 상위 2% 연구자'",
-  "news_link": "https://www.yna.co.kr/view/AKR20261209056600065"
- },
- {
-  "geo": "KR",
   "term": "싼타페",
   "traffic": 200,
   "topics": "국내 대형주",
   "econ": true,
-  "news_title": "현대차, 더 뉴 싼타페 디자인 최초 공개 | 뉴스 | 현대자동차그룹",
-  "news_link": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal"
- },
- {
-  "geo": "KR",
-  "term": "청송군",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "",
-  "news_link": ""
+  "news_title": "3년 만에 확 바뀐 현대차 싼타페… 혹평받던 ‘H자 램프’ 앞뒤 모두 손질",
+  "news_link": "https://www.chosun.com/economy/auto/2026/12/09/ITS2UXTI2RHXZC2LFYJNDF5VOE/"
  },
  {
   "geo": "KR",
@@ -77,8 +68,17 @@
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "'이제야 제대로 된 감독 만나나 했더니' 美언론 \"압박+활동량 부족한 손흥민, 새로 부임한 낭시 감독과 안맞을 수 있어\" 충격 분석→새로운 스타 영입 제기+재계약 협상도 지지 부진",
-  "news_link": "https://www.chosun.com/sports/world-football/2026/12/09/MZRTONZTMJRGKZBZHEYGIOJYGM/"
+  "news_title": "메시, 2027년도 MLS에 남는다… 계약 연장은 \"글쎄\"",
+  "news_link": "https://www.chosun.com/sports/world-football/2026/12/09/MK7IISXPFZEI5P53INQZG5YF7Q/"
+ },
+ {
+  "geo": "KR",
+  "term": "서울시교육청",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "정근식, 현장실습 기업 점검…직업계고 취업 활성화 논의",
+  "news_link": "https://www.newsis.com/view/NISX20261208_0003900983"
  },
  {
   "geo": "KR",
@@ -86,49 +86,13 @@
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "국민의례 하는 참석자들",
-  "news_link": "https://www.newsis.com/view/NISI20261209_0021561298"
+  "news_title": "K-자본시장특별위원회",
+  "news_link": "https://www.newsis.com/view/NISI20261208_0021559903"
  },
  {
   "geo": "US",
-  "term": "aus vs nz",
-  "traffic": 5000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Australia are vulnerable, but history is against New Zealand",
-  "news_link": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/match-preview"
- },
- {
-  "geo": "US",
-  "term": "lily collins",
+  "term": "purdue vs wisconsin",
   "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "‘Emily In Paris’ Season 6 NYC Premiere Red Carpet Photos",
-  "news_link": "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/"
- },
- {
-  "geo": "US",
-  "term": "kingdom tower",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says",
-  "news_link": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"
- },
- {
-  "geo": "US",
-  "term": "white shark attack",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Bodyboarder escapes injury after shark bites board at Carmel Beach",
-  "news_link": "https://www.ksbw.com/article/bodyboarder-shark-bites-board-carmel-beach/74635879"
- },
- {
-  "geo": "US",
-  "term": "wisconsin basketball",
-  "traffic": 1000,
   "topics": "",
   "econ": false,
   "news_title": "Wisconsin to return home for Big Ten play",
@@ -136,47 +100,83 @@
  },
  {
   "geo": "US",
-  "term": "mindy cohn",
+  "term": "chris rock",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Aaron Sorkin, Chris Rock, Rashida Jones and More Talk Writing for Genders Not Their Own, and Starting Out: “When You’re Young, Your Naivete Is a Weapon”",
+  "news_link": "https://www.hollywoodreporter.com/movies/movie-features/writer-roundtable-aaron-sorkin-rashida-jones-chris-rock-1236768619/"
+ },
+ {
+  "geo": "US",
+  "term": "kraken vs sharks",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Kraken at Sharks projected lineups",
+  "news_link": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-preview-december-8-2026"
+ },
+ {
+  "geo": "US",
+  "term": "oakland vs arkansas",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "MBB Preview: Arkansas vs Oakland",
+  "news_link": "https://arkansasrazorbacks.com/mbb-preview-arkansas-vs-oakland-2/"
+ },
+ {
+  "geo": "US",
+  "term": "paul george",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Celtics 105-99 Hornets (Dec 2, 2026) Game Recap",
+  "news_link": "https://www.espn.com/nba/recap/_/gameId/401910078"
+ },
+ {
+  "geo": "US",
+  "term": "georgia vs duke",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "‘NCIS’ Officially Recruits a Beloved ’80s Sitcom Star for Its Fall Finale",
-  "news_link": "https://collider.com/ncis-season-24-fall-finale-mindy-cohn-facts-of-life/"
+  "news_title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Duke vs. Georgia, 2026 Jimmy V Classic predictions",
+  "news_link": "https://www.cbssports.com/nfl/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-for-duke-vs-georgia-2026-jimmy-v-classic-predictions/"
  },
  {
   "geo": "US",
-  "term": "joe neguse",
-  "traffic": 200,
+  "term": "jason statham prime video release",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Neguse: Investigations in Congress will tie corruption to costs",
-  "news_link": "https://www.cpr.org/2026/12/07/neguse-corruption-colorado-matters-interview/"
+  "news_title": "Jason Statham’s ‘Home Alone’ Meets ‘Die Hard’ Thriller Officially Sets Prime Video Release Date",
+  "news_link": "https://collider.com/jason-statham-shelter-prime-video-release-date-december-2026/"
  },
  {
   "geo": "US",
-  "term": "liga dimayor",
-  "traffic": 200,
+  "term": "kourtney kardashian",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "¡Limpieza en Nacional! Los jugadores que la hinchada ya no quiere ver | El Colombiano",
-  "news_link": "https://www.elcolombiano.com/deportes/futbol/jugadores-de-nacional-senaldos-por-el-fracaso-de-2026-LB44549345"
+  "news_title": "Kourtney Kardashian Returns to Her Birthday Retreat for a Christmas Getaway",
+  "news_link": "https://www.yahoo.com/entertainment/celebrity/articles/kourtney-kardashian-returns-her-birthday-203053334.html"
  },
  {
   "geo": "US",
-  "term": "sam hauser",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "The Celtics were right to keep Sam Hauser, and he's proving it every game",
-  "news_link": "https://hardwoodhoudini.com/celtics-were-right-keep-sam-hauser-hes-proving-every-game"
+  "term": "scott caan",
+  "traffic": 500,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "Scott Caan Has Looked Forward to Making a Movie Like ‘Cliff Booth’ His Whole Life — but Clarifies Fincher’s AI Claim",
+  "news_link": "https://www.indiewire.com/features/interviews/scott-caan-making-cliff-booth-fincher-ai-claim-1235234103/"
  },
  {
   "geo": "US",
-  "term": "viljami marjala",
+  "term": "stonestown shooting",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "What do the Edmonton Oilers have in forward Viljami Marjala?",
-  "news_link": "https://www.nytimes.com/athletic/7845499/2026/12/08/edmonton-oilers-viljami-marjala-nhl-stats/"
+  "news_title": "Shooting reported at San Francisco's Stonestown Galleria Mall; 1 injured",
+  "news_link": "https://www.cbsnews.com/sanfrancisco/news/shooting-san-francisco-stonestown-galleria-mall/"
  }
 ]
