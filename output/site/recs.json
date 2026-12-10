@@ -50,10 +50,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.89,
-  "kr_n": 620,
+  "kr_avg": 1.9,
+  "kr_n": 614,
   "foreign_avg": 2.34,
-  "foreign_n": 483
+  "foreign_n": 481
  },
  {
   "rank": 5,
@@ -64,8 +64,8 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.02,
-  "kr_n": 63,
+  "kr_avg": 0.98,
+  "kr_n": 60,
   "foreign_avg": 2.1,
   "foreign_n": 158
  },
@@ -85,20 +85,6 @@
  },
  {
   "rank": 7,
-  "topic": "국내 대형주",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 국내 대형주",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.87,
-  "kr_n": 158,
-  "foreign_avg": 0.36,
-  "foreign_n": 4
- },
- {
-  "rank": 8,
   "topic": "물가·경기",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -106,9 +92,23 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.4,
-  "kr_n": 29,
+  "kr_avg": 1.44,
+  "kr_n": 28,
   "foreign_avg": 1.24,
   "foreign_n": 27
+ },
+ {
+  "rank": 8,
+  "topic": "연금·절세",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 연금·절세",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.95,
+  "kr_n": 36,
+  "foreign_avg": 1.45,
+  "foreign_n": 17
  }
 ]
