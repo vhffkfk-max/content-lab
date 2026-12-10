@@ -1,21 +1,12 @@
 [
  {
   "geo": "KR",
-  "term": "5호선",
-  "traffic": 2000,
+  "term": "서울지하철",
+  "traffic": 5000,
   "topics": "",
   "econ": false,
   "news_title": "[속보] 서울 지하철 광나루역 선로 연기 발생...일부 구간 운행 중지",
   "news_link": "https://www.ytn.co.kr/_cs/_ln_0103_202612100851271827_005.html"
- },
- {
-  "geo": "KR",
-  "term": "에릭 센",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "손흥민의 옛 동료 에릭센, 34세에 은퇴 선언…덴마크 축구 전설의 작별",
-  "news_link": "http://www.jemin.com/news/articleView.html?idxno=851035"
  },
  {
   "geo": "KR",
@@ -28,12 +19,21 @@
  },
  {
   "geo": "KR",
-  "term": "이혼",
-  "traffic": 500,
+  "term": "성희롱",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "“몰래 8억 빚 남편… 이혼 요구에 빚도 ‘반반’이라며” YTN 상담소",
-  "news_link": "https://www.munhwa.com/article/11637550"
+  "news_title": "SM \"하츠투하츠 향한 성희롱·악플 고소장 제출…무관용 원칙으로 대응\"",
+  "news_link": "https://www.news1.kr/entertain/celebrity-topic/6381956"
+ },
+ {
+  "geo": "KR",
+  "term": "도지코인",
+  "traffic": 500,
+  "topics": "환율·달러, 알트코인",
+  "econ": true,
+  "news_title": "[시세] 도지코인(DOGE) 반등장 탔다…0.0493달러 지킬까",
+  "news_link": "https://www.coinreaders.com/277568"
  },
  {
   "geo": "KR",
@@ -64,15 +64,6 @@
  },
  {
   "geo": "KR",
-  "term": "동복댐",
-  "traffic": 100,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "경남도, 섬진강 물 호남 반도체 산단 공급 추진에 대책 건의",
-  "news_link": "https://www.yna.co.kr/view/AKR20261209123300052"
- },
- {
-  "geo": "KR",
   "term": "마라톤",
   "traffic": 100,
   "topics": "",
@@ -90,93 +81,102 @@
   "news_link": "https://imnews.imbc.com/news/2026/world/article/6872039_36925.html"
  },
  {
-  "geo": "US",
-  "term": "jessica alba",
-  "traffic": 10000,
+  "geo": "KR",
+  "term": "장종훈",
+  "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Taylor Swift Wears Figure-Hugging Black Dress for Surprise Appearance at Academy Luncheon in L.A.",
-  "news_link": "https://people.com/taylor-swift-academy-luncheon-black-dress-photos-12352477"
+  "news_title": "프로야구 한화, 2027년 코치진 구성 완료...강인권 1군 수석코치",
+  "news_link": "https://www.ytn.co.kr/_ln/0107_202612091359389697"
  },
  {
   "geo": "US",
-  "term": "naz reid",
+  "term": "iowa state vs iowa",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Trade Idea Lands Magic Naz Reid to Upgrade Frontcourt, Sends Former Top-5 Pick to Hornets",
-  "news_link": "https://sports.yahoo.com/nba/articles/trade-idea-lands-magic-naz-193000166.html"
+  "news_title": "How to Watch Iowa State vs. Iowa Women's Basketball: TV Channel, Live Stream, Time",
+  "news_link": "https://www.foxsports.com/stories/womens-college-basketball/how-watch-iowa-state-vs-iowa-womens-basketball-tv-channel-live-stream-time-dec-9-2026"
  },
  {
   "geo": "US",
-  "term": "wheel of fortune secret santa",
+  "term": "kylie jenner",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "‘Wheel of Fortune’ Fans Give Verdict on ‘Returning Champion’ Twist",
-  "news_link": "https://www.yahoo.com/entertainment/tv/articles/wheel-fortune-fans-verdict-returning-181052242.html"
+  "news_title": "Timothée Chalamet Admits Kylie Jenner Isn’t Sold on His Drastic Makeover",
+  "news_link": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/timoth-e-chalamet-admits-kylie-210254618.html"
  },
  {
   "geo": "US",
-  "term": "detroit red wings",
+  "term": "only murders in the building season 6",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Only Murders in London review – back to its best. What a relief!",
+  "news_link": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
+ },
+ {
+  "geo": "US",
+  "term": "bishop gorman football",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Red Wings looking for normalcy following Larkin, Edvinsson drama",
-  "news_link": "https://www.nhl.com/news/detroit-red-wings-seek-normalcy-following-larkin-edvinsson-drama"
+  "news_title": "The St. James Academy (VA) vs Bishop Gorman (NV) football: Live updates from Super 25 clash",
+  "news_link": "https://www.usatoday.com/story/sports/high-school/football/2026/12/09/bishop-gorman-st-james-academy-football-live-score-updates--live/93161821007/"
  },
  {
   "geo": "US",
-  "term": "impuesto",
+  "term": "byu basketball",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "BYU vs Utah State Preview: Collin Chandler Status, Game Prediction",
+  "news_link": "https://www.vanquishthefoe.com/byu-basketball/28326/byu-basketball-vs-utah-state-preview-collin-chandler-wrist-injury-status-game-prediction"
+ },
+ {
+  "geo": "US",
+  "term": "new hampshire vs marquette",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "What channel is Marquette basketball on tonight? Time, TV, streaming",
+  "news_link": "https://www.jsonline.com/story/sports/college/marquette/2026/12/09/watch-marquette-vs-new-hampshire-basketball-tonight-time-streaming/93153627007/"
+ },
+ {
+  "geo": "US",
+  "term": "lawmaker stock purchase ban bill",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Alcalde de NYC, Zohran Mamdani, quiere \"gravar a los ricos\". Así es como pretende hacerlo",
-  "news_link": "https://www.latimes.com/espanol/eeuu/articulo/2026-12-09/alcalde-de-nyc-zohran-mamdani-quiere-gravar-los-ricos-asi-es-como-pretende-hacerlo"
+  "news_title": "House bans lawmakers and top federal officials from buying stocks while in office",
+  "news_link": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/"
  },
  {
   "geo": "US",
-  "term": "jack hughes",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Montour leads 3 Stars of the Week, scored five goals in four games",
-  "news_link": "https://www.nhl.com/news/topic/3-stars/montour-j-hughes-hutson-named-nhl-3-stars-of-week-december-7-2026"
- },
- {
-  "geo": "US",
-  "term": "paloma cuevas",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Ana Galán, psicóloga, sobre la canción que Luis Miguel le dedica a Paloma Cuevas: \"Enamorarse en la madurez tiene algo que no tiene enamorarse a los 20\"",
-  "news_link": "https://www.hola.com/actualidad/20261208939657/psicologa-cancion-luis-miguel-dedica-paloma-cuevas/"
- },
- {
-  "geo": "US",
-  "term": "georgetown basketball",
+  "term": "audi crooks",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Rider vs Georgetown Prediction, Picks & Odds | 09 Dec 2026",
-  "news_link": "https://www.sportsgambler.com/betting-tips/basketball/rider-broncs-vs-georgetown-hoyas-prediction-odds-2026-12-09/"
+  "news_title": "Women's college basketball transfer grades: Audi Crooks underwhelms early, Kate Koval shines",
+  "news_link": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-transfer-grades-audi-crooks-kate-koval-kaylene-smikle/"
  },
  {
   "geo": "US",
-  "term": "hillary clinton",
+  "term": "dusty may",
   "traffic": 200,
-  "topics": "AI·반도체",
+  "topics": "",
+  "econ": false,
+  "news_title": "‘We’ve Got To Take Advantage Of It’: Dusty May On Dallas Mavericks’ 42 Home Dates",
+  "news_link": "https://dallassportsjournal.com/dusty-may-mavericks-42-home-games-nba-cup/"
+ },
+ {
+  "geo": "US",
+  "term": "state unemployment cyberattacks",
+  "traffic": 200,
+  "topics": "물가·경기",
   "econ": true,
-  "news_title": "Hillary Clinton rips Blanche’s leadership, response to Nvidia: ‘Pathetic’",
-  "news_link": "https://thehill.com/policy/technology/6270033-clinton-slams-blanche-nvidia/"
- },
- {
-  "geo": "US",
-  "term": "nico hischier",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "DET@NJD: Hischier scores PPG against Daniil Tarasov",
-  "news_link": "https://www.nhl.com/video/topic/highlights/det-njd-hischier-scores-ppg-against-daniil-tarasov-6409490095112"
+  "news_title": "Unemployment sites in multiple states hit by major cyberattacks",
+  "news_link": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
  }
 ]
