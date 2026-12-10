@@ -1,12 +1,12 @@
 {
- "at": "2026-12-10T23:09+09:00",
- "took_sec": 483,
+ "at": "2026-12-11T00:09+09:00",
+ "took_sec": 495,
  "steps": [
   {
    "step": "free_import.py",
    "ok": true,
    "sec": 29,
-   "note": "무료 크롤러 → 인스타 글 1853개 · 쓰레드 글 3791개 · X 글 4621개 · 인스타 계정 팔로워 141곳 (PC가 0.2시간 전에 올림)"
+   "note": "무료 크롤러 → 인스타 글 1847개 · 쓰레드 글 3803개 · X 글 4629개 · 인스타 계정 팔로워 141곳 (PC가 0.2시간 전에 올림)"
   },
   {
    "step": "threads_viral.py --export",
@@ -29,14 +29,14 @@
   {
    "step": "account_rank.py",
    "ok": true,
-   "sec": 54,
-   "note": "✅ 계정 순위: 1424곳, 벤치마킹(채널 상위 10%) 139곳, 아이템 참고 글 36개"
+   "sec": 57,
+   "note": "✅ 계정 순위: 1425곳, 벤치마킹(채널 상위 10%) 139곳, 아이템 참고 글 34개"
   },
   {
    "step": "threads_analyze.py",
    "ok": true,
-   "sec": 61,
-   "note": "✅ 쓰레드 글 35개 분석 · 공식 5개 (입력 14,764 / 출력 8,014 토큰)"
+   "sec": 67,
+   "note": "✅ 쓰레드 글 35개 분석 · 공식 5개 (입력 14,763 / 출력 8,912 토큰)"
   },
   {
    "step": "threads_types.py",
@@ -47,14 +47,14 @@
   {
    "step": "x_analyze.py",
    "ok": true,
-   "sec": 41,
-   "note": "✅ X·트루스 글 23개 분석 (입력 6,260 / 출력 8,517 토큰)"
+   "sec": 43,
+   "note": "✅ X·트루스 글 23개 분석 (입력 6,260 / 출력 9,170 토큰)"
   },
   {
    "step": "threads_mine_analyze.py",
    "ok": true,
    "sec": 257,
-   "note": "✅ 황소개미 진단 (등급 D+, AI 티 56.0) · 입력 45,125 / 출력 35,424 토큰"
+   "note": "✅ 황소개미 진단 (등급 C-, AI 티 2.8) · 입력 45,826 / 출력 34,832 토큰"
   },
   {
    "step": "generate_drafts.py",
@@ -66,7 +66,7 @@
    "step": "import_ideas.py",
    "ok": true,
    "sec": 30,
-   "note": "✅ 한국 미출시 해외 아이디어 6개 (입력 15,310 / 출력 5,751 토큰)"
+   "note": "✅ 한국 미출시 해외 아이디어 4개 (입력 15,266 / 출력 5,631 토큰)"
   }
  ],
  "updated": [
@@ -150,14 +150,14 @@
   {
    "name": "텔레그램 수집(30분)",
    "file": "tg_meta.json",
-   "age_min": 1,
+   "age_min": 31,
    "limit": 90,
    "stale": false
   },
   {
    "name": "뜬 글 공식(릴스·카드뉴스, 매시간)",
    "file": "viral.json",
-   "age_min": 34,
+   "age_min": 32,
    "limit": 120,
    "stale": false
   },
@@ -171,7 +171,7 @@
   {
    "name": "X 크롤러 새 글",
    "file": "free_crawl.json#x",
-   "age_min": 17,
+   "age_min": 12,
    "limit": 360,
    "stale": false
   }
