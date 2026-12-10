@@ -1,17 +1,8 @@
 [
  {
   "geo": "KR",
-  "term": "띠별 운세",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "[오늘의 운세] 2026년 12월 11일 띠별 운세",
-  "news_link": "https://www.ytn.co.kr/_ln/0121_202612110000000001"
- },
- {
-  "geo": "KR",
   "term": "하이브",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "",
   "econ": false,
   "news_title": "민희진 '255억 풋옵션' vs 하이브 '콜옵션'…계약 해석에 달린 승패",
@@ -19,12 +10,21 @@
  },
  {
   "geo": "KR",
-  "term": "전원주",
+  "term": "vix",
+  "traffic": 500,
+  "topics": "급락·변동성",
+  "econ": true,
+  "news_title": "US Stocks Fall as Tech Selloff Spreads Across the Market",
+  "news_link": "https://www.morningstar.com/markets/us-stocks-fall-tech-selloff-spreads-across-market"
+ },
+ {
+  "geo": "KR",
+  "term": "연차",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "'휘청' 부축받던 전원주 근황...\"펑펑 누리고 사셔라\" 누리꾼 응원",
-  "news_link": "https://www.mt.co.kr/entertainment/2026/12/07/2026120714002011115"
+  "news_title": "",
+  "news_link": ""
  },
  {
   "geo": "KR",
@@ -37,21 +37,30 @@
  },
  {
   "geo": "KR",
-  "term": "네타냐후",
+  "term": "고려아연",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "이스라엘 신임 총리에 아이젠코트... 네타냐후 실각",
-  "news_link": "https://www.chosun.com/international/international_general/2026/12/11/VVDOGF2FOZB6NOUH6FYYQWIQDY/"
+  "news_title": "고려아연, 조달청과 전략물자 비축 위해 '맞손'",
+  "news_link": "https://www.mt.co.kr/industry/2026/12/10/2026121013530511076"
  },
  {
   "geo": "KR",
-  "term": "법안",
+  "term": "레스터 시티 대 셰필드 웬즈데이",
   "traffic": 200,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "'AI 커닝시 수능 10년 응시 제한' 법안 국회 본회의 통과",
-  "news_link": "https://www.yna.co.kr/view/AKR20261210132900001"
+  "topics": "",
+  "econ": false,
+  "news_title": "Leicester into play-off spots as Owls lose again",
+  "news_link": "https://www.bbc.com/sport/football/live/cq4gn20lpl3kt"
+ },
+ {
+  "geo": "KR",
+  "term": "서장훈의 이웃집 백만장자",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "나물 팔아 연 매출 230억원…서재호·김순실 모자 성공 비결 공개",
+  "news_link": "https://www.newsis.com/view/NISX20261210_0003903893"
  },
  {
   "geo": "KR",
@@ -59,124 +68,115 @@
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "기부로 바꾸는 행복한 수원!…수원시, 10억 목표 ‘2027 사랑의 온도탑’ 제막",
-  "news_link": "https://go.seoul.co.kr/news/newsView.php?id=20261210500176"
+  "news_title": "이재준 수원특례시장, “시민 누구나 일상에서 인권을 누리고 체험하는 도시 만들어 가겠다”",
+  "news_link": "http://www.surprisenews.kr/news/articleView.html?idxno=739573"
  },
  {
   "geo": "KR",
-  "term": "은퇴요원+관리팀",
+  "term": "어벤져스: 둠스데이",
   "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "차승원·김도훈, 국정원 전현직 요원의 공조…'은퇴요원+관리팀' 티저 공개",
-  "news_link": "https://www.newspim.com/news/view/20261210000256"
- },
- {
-  "geo": "KR",
-  "term": "국무회의",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "“지역 균형성장은 배려 아닌 성장과 생존 위한 필수 전략”",
-  "news_link": "https://gonggam.korea.kr/newsContentView.es?mid=a10201000000&section_id=NCCD_POLICY&news_id=8c98b70b-59a8-4505-90da-78e35f749bff"
- },
- {
-  "geo": "KR",
-  "term": "수입",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "[횡설수설/김재영]‘중국차 상륙 금지’ 못 박은 美",
-  "news_link": "https://www.donga.com/news/Opinion/article/all/20261210/135180898/2"
- },
- {
-  "geo": "US",
-  "term": "dolar a peso",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Así está el dólar en México hoy: tipo de cambio y cotizaciones en bancos",
-  "news_link": "https://www.dallasnews.com/espanol/al-dia/mexico/article/dolar-mexico-hoy-jueves-10-diciembre-22574090.php"
- },
- {
-  "geo": "US",
-  "term": "elgin shooting",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Elgin police ask public to avoid part of Weatherstone Lane due to shooting investigation, surround medical building | LIVE",
-  "news_link": "https://abc7chicago.com/post/elgin-police-ask-public-avoid-part-weatherstone-lane-due-large-emergency-response/20142833/"
- },
- {
-  "geo": "US",
-  "term": "forgotten 80s tv comedies",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "7 Forgotten '80s Sitcoms That Have Aged Like Milk (#1 Is Unwatchable Today)",
-  "news_link": "https://collider.com/forgotten-80s-sitcoms-aged-like-milk-unwatchable/"
- },
- {
-  "geo": "US",
-  "term": "louisville volleyball",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "VB Preview: #4 Seed Lady Vols Set for Regional Semifinal Matchup Against #1 Seed Louisville",
-  "news_link": "https://utsports.com/news/2026/12/9/volleyball-vb-preview-4-seed-lady-vols-set-for-regional-semifinal-matchup-against-1-seed-louisville"
- },
- {
-  "geo": "US",
-  "term": "real sociedad contra torreense",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "La Real remonta y evita el desastre",
-  "news_link": "https://www.marca.com/futbol/europa-league/cronica/2026/12/10/real-remonta-evita-desastre.html"
- },
- {
-  "geo": "US",
-  "term": "wi-w vs pakw",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Dottin and Claxton put West Indies 1-0 up after strolling past Pakistan",
-  "news_link": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-t20i-1564608/match-report"
- },
- {
-  "geo": "US",
-  "term": "cboe volatility index",
-  "traffic": 200,
-  "topics": "환율·달러, 급락·변동성",
+  "topics": "환율·달러",
   "econ": true,
-  "news_title": "Dollar, VIX Rise Amid Market Selloff",
-  "news_link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/dollar-vix-rise-amid-market-selloff-3Z4UhFf0BjjXr2Oa0tpA"
+  "news_title": "'어벤져스:둠스데이', 북미 오프닝 역대 최초 '4억 달러' 전망…신기록 세울까",
+  "news_link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887309"
+ },
+ {
+  "geo": "KR",
+  "term": "milan vs sunderland",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "AC Milan vs Sunderland: UEFA Europa League stats & head-to-head",
+  "news_link": "https://www.bbc.com/sport/football/live/c6074j2ng5npt"
  },
  {
   "geo": "US",
-  "term": "la habana",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Piloto que sobrevoló sobre Cuba graba interacción con autoridades: \"su avioneta ha sido incautada\"",
-  "news_link": "https://www.telemundo51.com/noticias/local/piloto-que-sobrevolo-sobre-cuba-graba-interaccion-con-autoridades-su-avioneta-ha-sido-incautada/2858926/"
+  "term": "dow jones industrial average",
+  "traffic": 20000,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low",
+  "news_link": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
  },
  {
   "geo": "US",
-  "term": "severance",
-  "traffic": 200,
+  "term": "knicks vs hornets",
+  "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "‘Severance’ Producer Fifth Season, ‘Slow Horses’ Maker See-Saw Partner on TV Slate, Including ‘Dangerous Liaisons’ Series From ‘Sweetpea’ Star",
-  "news_link": "https://www.hollywoodreporter.com/tv/tv-news/fifth-season-see-saw-films-tv-slate-deal-dangerous-liaisons-1236773803/"
+  "news_title": "Knicks vs. Hornets prediction, odds, time: 2026 NBA picks for Thursday, Dec. 10 from advanced model",
+  "news_link": "https://www.cbssports.com/betting/news/knicks-hornets-prediction-odds-time-spread-2026-nba-picks-thursday-december-10/"
  },
  {
   "geo": "US",
-  "term": "temporary protected status lebanon ended",
+  "term": "zaire wade",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Exclusive | Dwyane Wade’s son Zaire charged with attempted murder, animal cruelty",
+  "news_link": "https://nypost.com/2026/12/10/sports/dwyane-wade-son-zaire-charged-attempted-murder-animal-cruelty/"
+ },
+ {
+  "geo": "US",
+  "term": "aaron jones",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "A Servant's Heart: Aaron Jones Sr. Named Vikings 2026 Walter Payton NFL Man of the Year Club Winner",
+  "news_link": "https://www.vikings.com/news/longform/aaron-jones-sr-2026-walter-payton-nfl-man-of-the-year"
+ },
+ {
+  "geo": "US",
+  "term": "blue jays guerrero contract decision",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Blue Jays Learn Costly Vladimir Guerrero Jr. Reality Amid Lockout",
+  "news_link": "https://sports.yahoo.com/mlb/articles/blue-jays-learn-costly-vladimir-161448401.html"
+ },
+ {
+  "geo": "US",
+  "term": "pakistan vs west indies",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "WIW vs PAKW, 2nd T20I, Pakistan Women tour of West Indies, 2026 - Commentary",
+  "news_link": "https://www.cricbuzz.com/live-cricket-scores/179432/wiw-vs-pakw-2nd-t20i-pakistan-women-tour-of-west-indies-2026"
+ },
+ {
+  "geo": "US",
+  "term": "united states citizenship and immigration services",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "USCIS Clarifies Address Change Requirements and Penalties for Foreign Nationals",
+  "news_link": "https://eiglaw.com/uscis-clarifies-address-change-requirements-and-penalties-for-foreign-nationals/"
+ },
+ {
+  "geo": "US",
+  "term": "bulls vs magic",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-  "news_link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion"
+  "news_title": "Bulls vs. Magic (Dec 10, 2026) Pregame",
+  "news_link": "https://www.espn.com/nba/preview/_/gameId/401937108"
+ },
+ {
+  "geo": "US",
+  "term": "heisman ceremony",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Grading the Heisman Moments That Defined Each of the Last 10 Winners",
+  "news_link": "https://www.si.com/college-football/grading-the-heisman-moments-that-defined-each-of-the-last-10-winners"
+ },
+ {
+  "geo": "US",
+  "term": "jordan mason",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Week 14 TNF Fantasy Football Start 'Em, Sit 'Em: Jordan Mason vs. Aaron Jones Sr.",
+  "news_link": "https://www.si.com/onsi/fantasy/start-em-sit-em/week-14-tnf-fantasy-football-start-em-sit-em-jordan-mason-vs-aaron-jones-sr"
  }
 ]
