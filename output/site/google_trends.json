@@ -1,6 +1,24 @@
 [
  {
   "geo": "KR",
+  "term": "기아",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "한국맥도날드, '2026년 지역·기업 상생협업 유공' 대통령 표창 수상",
+  "news_link": "https://www.mt.co.kr/living/2026/12/10/2026121014085260211"
+ },
+ {
+  "geo": "KR",
+  "term": "수능 등급컷",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "올해 수능 만점자 4명, 작년보다 한 명 줄었다",
+  "news_link": "https://www.chosun.com/national/education/2026/12/10/3THWV3AKQFC25KFWSMQNYIQVNQ/"
+ },
+ {
+  "geo": "KR",
   "term": "컵라면",
   "traffic": 2000,
   "topics": "",
@@ -10,12 +28,12 @@
  },
  {
   "geo": "KR",
-  "term": "수능 등급컷",
+  "term": "국회",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "이제 최대의 눈치작전이 펼쳐진다···오늘 수능 성적 발표",
-  "news_link": "https://www.khan.co.kr/article/202612100756001"
+  "news_title": "조희대 '탄핵안 표결' 초읽기...'대행 체제' 임박",
+  "news_link": "https://www.ytn.co.kr/_cs/_ln_0103_202612101335588165_005.html"
  },
  {
   "geo": "KR",
@@ -28,30 +46,21 @@
  },
  {
   "geo": "KR",
+  "term": "kbs 연예대상",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "인순이→리센느, ‘2026 KBS 연예대상’ 출격…세대 아우르는 축하 무대",
+  "news_link": "https://www.mk.co.kr/news/broadcasting-service/12230770"
+ },
+ {
+  "geo": "KR",
   "term": "과징금",
   "traffic": 200,
   "topics": "",
   "econ": false,
   "news_title": "대리점 등급에 따라 불이익‥공정위, 아디다스코리아 제재",
   "news_link": "https://imnews.imbc.com/news/2026/econo/article/6872359_36932.html"
- },
- {
-  "geo": "KR",
-  "term": "과천시의회",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "과천시의회, 제4회 추경안 등 18개 안건 의결…내년도 예산안 심사 돌입",
-  "news_link": "https://www.kyeonggi.com/article/20261209580140"
- },
- {
-  "geo": "KR",
-  "term": "구제역",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "[속보] 경기 안성서 구제역 추가 발생…양돈장 2곳 동시 확진",
-  "news_link": "https://www.pigpeople.net/news/article.html?no=20472"
  },
  {
   "geo": "KR",
@@ -73,21 +82,12 @@
  },
  {
   "geo": "KR",
-  "term": "국회",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "민주당원 출신 尹지지자 국회 앞 분신…조희대 탄핵 반대 주장(종합2보)",
-  "news_link": "https://www.yna.co.kr/view/AKR20261210111652004"
- },
- {
-  "geo": "KR",
   "term": "장학금",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "유원골프재단, 성적우수 '유소년 골프인재' 선발",
-  "news_link": "https://www.newsis.com/view/NISX20261210_0003903379"
+  "news_title": "인천시 연수동행산악회 연수큰재장학재단에 장학금 1000만 원 기탁",
+  "news_link": "https://www.kgnews.co.kr/news/article.html?no=923238"
  },
  {
   "geo": "US",
@@ -100,48 +100,30 @@
  },
  {
   "geo": "US",
-  "term": "nvidia ceo jensen huang",
-  "traffic": 2000,
-  "topics": "AI·반도체, ETF·지수투자",
-  "econ": true,
-  "news_title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-  "news_link": "https://www.bbc.com/news/articles/cw62pd2vdv0go"
- },
- {
-  "geo": "US",
-  "term": "state unemployment systems ai attacks",
-  "traffic": 2000,
-  "topics": "AI·반도체, 물가·경기",
-  "econ": true,
-  "news_title": "Unemployment sites in more than a dozen states hit by major cyberattacks",
-  "news_link": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
- },
- {
-  "geo": "US",
-  "term": "concerts",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "What is Charcot-Marie-Tooth? Inside the nerve disorder that has sidelined Alan Jackson's touring.",
-  "news_link": "https://www.yahoo.com/lifestyle/article/what-is-charcot-marie-tooth-inside-the-nerve-disorder-that-has-sidelined-alan-jacksons-touring-194316802.html"
- },
- {
-  "geo": "US",
   "term": "sergei pavlovich",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Former UFC champ questions whether Alex Pereira belongs at heavyweight",
-  "news_link": "https://www.sherdog.com/news/news/Former-UFC-champ-questions-whether-Alex-Pereira-belongs-at-heavyweight-203923"
+  "news_title": "Alex Pereira Confident UFC 335 Victory Over Sergei Pavlovich Will Secure His Next Heavyweight Title Shot",
+  "news_link": "https://sports.yahoo.com/mma/articles/alex-pereira-confident-ufc-335-042814860.html"
  },
  {
   "geo": "US",
-  "term": "sharks",
-  "traffic": 500,
+  "term": "east asian",
+  "traffic": 200,
+  "topics": "2차전지",
+  "econ": true,
+  "news_title": "Indonesia's Prabowo launches battery cell plant backed by CATL consortium",
+  "news_link": "https://www.reuters.com/business/energy/indonesias-prabowo-launches-battery-cell-plant-backed-by-catl-consortium-2026-12-09/"
+ },
+ {
+  "geo": "US",
+  "term": "kaleena smith",
+  "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Will Smith's unwavering confidence, skill on display in, after Sharks' OT win",
-  "news_link": "https://www.nbcsportsbayarea.com/nhl/san-jose-sharks/will-smith-confidence-overtime-win-kraken/1986935/"
+  "news_title": "Girls Basketball Game of the Week: Ontario Christian Hosts Bullis in Top-3 Showdown",
+  "news_link": "https://sports.yahoo.com/high-school-sports/articles/girls-basketball-game-week-ontario-022755283.html"
  },
  {
   "geo": "US",
@@ -154,29 +136,47 @@
  },
  {
   "geo": "US",
-  "term": "los angeles dodgers",
+  "term": "powerball winner",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Los Angeles Dodgers Abruptly Lose 21-Year-Old Slugger to Blue Jays",
-  "news_link": "https://sports.yahoo.com/mlb/articles/los-angeles-dodgers-abruptly-lose-224922731.html"
+  "news_title": "Winning Powerball numbers for the $110 million jackpot on Dec. 7, 2026: See all the prizes hit in Ohio",
+  "news_link": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-110-million-jackpot-monday-december-7-ohio-lottery-winners/95-1cf2c74e-7800-482b-b97f-24c58015d33a"
  },
  {
   "geo": "US",
-  "term": "nfr round 7 results",
+  "term": "san jose sea lions",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Joel Harris and Peso Tie Fastest Run of the NFR and Maintains Average Lead",
-  "news_link": "https://sports.yahoo.com/general/articles/joel-harris-peso-tie-fastest-043625310.html"
+  "news_title": "What I’m seeing in the PWHL, from ‘Arf Nation’ and Laila Edwards’ debut to Rule 82 - The Athletic",
+  "news_link": "https://www.nytimes.com/athletic/7846104/2026/12/08/pwhl-opening-weekend-records-debuts/"
  },
  {
   "geo": "US",
-  "term": "western oregon wolves men's basketball vs oregon ducks men's basketball",
+  "term": "sharks",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Oregon snaps two-game skid with 92-59 rout of Western Oregon",
-  "news_link": "https://www.cbssports.com/college-basketball/news/oregon-snaps-two-game-skid-with-92-59-rout-of-western-oregon/"
+  "news_title": "Will Smith's unwavering confidence, skill on display in, after Sharks' OT win",
+  "news_link": "https://www.nbcsportsbayarea.com/nhl/san-jose-sharks/will-smith-confidence-overtime-win-kraken/1986935/"
+ },
+ {
+  "geo": "US",
+  "term": "sj sharks",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Preview/Lines #35: Graf Playing With Good Anger, “Conviction”",
+  "news_link": "https://sanjosehockeynow.com/san-jose-sharks-collin-graf-los-angeles-kings-preview-lines-35/"
+ },
+ {
+  "geo": "US",
+  "term": "swimming",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Thomas Ceccon Opens Up About Losing His Enjoyment Of Swimming After Disappointing Short Course Worlds",
+  "news_link": "https://swimswam.com/thomas-ceccon-opens-up-about-losing-his-enjoyment-of-swimming-after-disappointing-short-course-worlds/"
  }
 ]
