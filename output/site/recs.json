@@ -5,13 +5,13 @@
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
   "title_idea": "[오늘] 알트코인에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
+  "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 6.36,
   "kr_n": 2,
-  "foreign_avg": 2.64,
-  "foreign_n": 42
+  "foreign_avg": 2.47,
+  "foreign_n": 41
  },
  {
   "rank": 2,
@@ -24,8 +24,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.74,
   "kr_n": 14,
-  "foreign_avg": 2.06,
-  "foreign_n": 194
+  "foreign_avg": 2.03,
+  "foreign_n": 191
  },
  {
   "rank": 3,
@@ -52,8 +52,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.76,
   "kr_n": 36,
-  "foreign_avg": 1.49,
-  "foreign_n": 19
+  "foreign_avg": 1.54,
+  "foreign_n": 18
  },
  {
   "rank": 5,
@@ -66,7 +66,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 2.42,
   "kr_n": 25,
-  "foreign_avg": 2.45,
+  "foreign_avg": 2.43,
   "foreign_n": 39
  },
  {
@@ -81,10 +81,24 @@
   "kr_avg": 1.9,
   "kr_n": 547,
   "foreign_avg": 2.43,
-  "foreign_n": 420
+  "foreign_n": 416
  },
  {
   "rank": 7,
+  "topic": "정치·관세",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
+  "format": "릴스",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.03,
+  "kr_n": 56,
+  "foreign_avg": 2.26,
+  "foreign_n": 148
+ },
+ {
+  "rank": 8,
   "topic": "빅테크",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -92,23 +106,9 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.34,
+  "kr_avg": 1.35,
   "kr_n": 33,
-  "foreign_avg": 2.14,
-  "foreign_n": 53
- },
- {
-  "rank": 8,
-  "topic": "국내 대형주",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 국내 대형주",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.81,
-  "kr_n": 138,
-  "foreign_avg": 0.45,
-  "foreign_n": 2
+  "foreign_avg": 2.09,
+  "foreign_n": 54
  }
 ]
