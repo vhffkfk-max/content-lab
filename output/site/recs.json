@@ -22,10 +22,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.77,
+  "kr_avg": 0.75,
   "kr_n": 14,
   "foreign_avg": 2.08,
-  "foreign_n": 194
+  "foreign_n": 193
  },
  {
   "rank": 3,
@@ -38,8 +38,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.47,
   "kr_n": 28,
-  "foreign_avg": 1.52,
-  "foreign_n": 23
+  "foreign_avg": 1.64,
+  "foreign_n": 18
  },
  {
   "rank": 4,
@@ -50,9 +50,9 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 2.54,
-  "kr_n": 25,
-  "foreign_avg": 2.44,
+  "kr_avg": 2.45,
+  "kr_n": 26,
+  "foreign_avg": 2.45,
   "foreign_n": 39
  },
  {
@@ -78,10 +78,10 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.9,
-  "kr_n": 548,
-  "foreign_avg": 2.43,
-  "foreign_n": 429
+  "kr_avg": 1.89,
+  "kr_n": 547,
+  "foreign_avg": 2.44,
+  "foreign_n": 428
  },
  {
   "rank": 7,
@@ -89,11 +89,11 @@
   "kind": "국내 검증 주제",
   "confidence": "높음",
   "title_idea": "숫자 하나로 보는 국내 대형주",
-  "format": "캐러셀(카드뉴스)",
+  "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.82,
-  "kr_n": 140,
+  "kr_avg": 1.81,
+  "kr_n": 139,
   "foreign_avg": 0.46,
   "foreign_n": 2
  },
@@ -108,7 +108,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.03,
   "kr_n": 56,
-  "foreign_avg": 2.25,
-  "foreign_n": 149
+  "foreign_avg": 2.28,
+  "foreign_n": 148
  }
 ]
