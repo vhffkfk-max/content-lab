@@ -10,15 +10,6 @@
  },
  {
   "geo": "KR",
-  "term": "펀치 원숭이",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "오랑우탄 인형으로 화제 된 일본 원숭이 ‘펀치’ 사망…생후 16개월",
-  "news_link": "https://www.khan.co.kr/article/202612111918001"
- },
- {
-  "geo": "KR",
   "term": "펍지 이스포츠",
   "traffic": 500,
   "topics": "",
@@ -57,10 +48,10 @@
   "geo": "KR",
   "term": "임금",
   "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "대구 달서구, 구청 근로자 위한 '생활임금 조례안' 통과",
-  "news_link": "https://www.yna.co.kr/view/AKR20261211111800053"
+  "topics": "정치·관세",
+  "econ": true,
+  "news_title": "트럼프 행정부, H-1B 비자 임금기준 올려…\"미국인 근로자 보호\"",
+  "news_link": "https://www.yna.co.kr/view/AKR20261211130400009"
  },
  {
   "geo": "KR",
@@ -73,21 +64,30 @@
  },
  {
   "geo": "KR",
-  "term": "경유",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원",
-  "news_link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977826&pWise=sub&pWiseSub=R5"
- },
- {
-  "geo": "KR",
   "term": "김호중",
   "traffic": 100,
   "topics": "",
   "econ": false,
   "news_title": "'음주 뺑소니' 김호중 조기출소→발목 재수술?...실제 근황은",
   "news_link": "https://www.mt.co.kr/entertainment/2026/12/11/2026121118151934085"
+ },
+ {
+  "geo": "KR",
+  "term": "청계천",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "[C컷] 퇴근길, 청계천에 등불이 떴다",
+  "news_link": "https://www.chosun.com/video_photo/2026/12/11/I3ZIFZAHYFANNG4DGZIMDMWZFU/"
+ },
+ {
+  "geo": "KR",
+  "term": "한국경제신문",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "[인사] 한국경제신문",
+  "news_link": "https://www.chosun.com/national/obituary-personnel/2026/12/12/ZED6VTHAQJES7OZLTQGD47UJ54/"
  },
  {
   "geo": "US",
@@ -100,39 +100,39 @@
  },
  {
   "geo": "US",
-  "term": "find my app police raid",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Denver grandma wins $601K after SWAT team raids home based on iPhone information",
-  "news_link": "https://denverite.com/2026/12/08/denver-grandma-montbello-swat-raid-lawsuit/"
- },
- {
-  "geo": "US",
   "term": "passport leak",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
-  "news_link": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk"
+  "news_title": "Harry, Meghan and world leaders' passport details apparently leaked in hack - live",
+  "news_link": "https://www.bbc.com/news/live/c893r22d1yk4t"
  },
  {
   "geo": "US",
-  "term": "winston duke",
+  "term": "winter storm forecast",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Hugh Jackman Seemingly Confirmed For Avengers: Doomsday By Black Panther Star",
-  "news_link": "https://www.imdb.com/news/ni66145617/?ref_=int_nwr_7"
+  "news_title": "White Christmas forecast could hinge on a holiday week storm",
+  "news_link": "https://weather.com/2026/12/11/holiday/christmas/white-christmas-forecast-el-nino-2026"
  },
  {
   "geo": "US",
-  "term": "national championship chances ap poll",
+  "term": "james lankford",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Ranking the AP top 12 by their likelihood to win the national championship",
-  "news_link": "https://www.espn.com/mens-college-basketball/story/_/id/50746123/ap-top-12-teams-national-title-chances"
+  "news_title": "Republican US senator facing criticism after displaying 500lb bomb as Christmas ‘tree’ in congressional office",
+  "news_link": "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb"
+ },
+ {
+  "geo": "US",
+  "term": "smuggling",
+  "traffic": 500,
+  "topics": "부동산",
+  "econ": true,
+  "news_title": "Luigi Mangione placed in special housing unit after attempting to smuggle flash drive, sources say",
+  "news_link": "https://www.nbcnews.com/news/us-news/luigi-mangione-placed-special-housing-unit-attempting-smuggle-flash-dr-rcna613950"
  },
  {
   "geo": "US",
@@ -140,8 +140,8 @@
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Dean Cain claims ‘Lois & Clark’ co-star Teri Hatcher wanted to date him during hit show: ‘I wouldn’t do it’",
-  "news_link": "https://www.foxnews.com/entertainment/dean-cain-claims-lois-clark-co-star-teri-hatcher-wanted-date-him-hit-show-wouldnt-do-it"
+  "news_title": "Teri Hatcher says she ‘can’t support’ people with conservative ‘extremeness’ like former costar Dean Cain",
+  "news_link": "https://ew.com/teri-hatcher-says-former-costar-dean-cain-conservatism-is-disappointing-12357609"
  },
  {
   "geo": "US",
@@ -149,17 +149,26 @@
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "NHL in ASL available for fourth straight season at Winter Classic",
-  "news_link": "https://www.nhl.com/news/nhl-in-asl-available-for-winter-classic-colorado-avalanche-utah-mammoth"
+  "news_title": "Detroit Pistons Introduce OneCourt Haptic Technology at Little Caesars Arena",
+  "news_link": "https://pistons.com/news/detroit-pistons-and-ilitch-sports-entertainment-set-to-offer-onecourt-presented-by-ticketmaster-at-little-caesars-arena"
  },
  {
   "geo": "US",
-  "term": "winter storm forecast",
-  "traffic": 500,
+  "term": "brian kelly",
+  "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "First snowfall hits the 8-day: When it arrives",
-  "news_link": "https://fox8.com/weather/first-snowfall-hits-the-8-day-when-it-arrives/"
+  "news_title": "Sources: Brian Kelly emerges as a strong candidate for Western Michigan job",
+  "news_link": "https://www.footballscoop.com/2026/12/11/sources-brian-kelly-strong-candidate-western-michigan-head-coach"
+ },
+ {
+  "geo": "US",
+  "term": "keira knightley",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "2027 Sundance Film Festival Announces Feature Film and Episodic Program Ahead of Its First Edition in Boulder, Colorado",
+  "news_link": "https://www.sundance.org/blogs/2027-sundance-film-festival-announces-feature-film-and-episodic-program-ahead-of-its-first-edition-in-boulder-colorado/"
  },
  {
   "geo": "US",
@@ -169,14 +178,5 @@
   "econ": false,
   "news_title": "Ukraine blames Russia after general is among four killed in car explosion",
   "news_link": "https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explosion-kyiv-intl"
- },
- {
-  "geo": "US",
-  "term": "smuggling",
-  "traffic": 200,
-  "topics": "부동산",
-  "econ": true,
-  "news_title": "Luigi Mangione placed in special housing unit after attempting to smuggle flash drive, sources say",
-  "news_link": "https://www.nbcnews.com/news/us-news/luigi-mangione-placed-special-housing-unit-attempting-smuggle-flash-dr-rcna613950"
  }
 ]
