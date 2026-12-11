@@ -24,8 +24,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.62,
   "kr_n": 13,
-  "foreign_avg": 1.97,
-  "foreign_n": 186
+  "foreign_avg": 1.98,
+  "foreign_n": 183
  },
  {
   "rank": 3,
@@ -36,27 +36,13 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.48,
-  "kr_n": 28,
-  "foreign_avg": 1.63,
-  "foreign_n": 18
+  "kr_avg": 1.52,
+  "kr_n": 27,
+  "foreign_avg": 1.7,
+  "foreign_n": 17
  },
  {
   "rank": 4,
-  "topic": "연금·절세",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 연금·절세",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.77,
-  "kr_n": 36,
-  "foreign_avg": 1.48,
-  "foreign_n": 19
- },
- {
-  "rank": 5,
   "topic": "테슬라",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -70,6 +56,20 @@
   "foreign_n": 39
  },
  {
+  "rank": 5,
+  "topic": "연금·절세",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 연금·절세",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.77,
+  "kr_n": 36,
+  "foreign_avg": 1.49,
+  "foreign_n": 19
+ },
+ {
   "rank": 6,
   "topic": "빅테크",
   "kind": "국내·해외 모두 강세",
@@ -80,7 +80,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.35,
   "kr_n": 33,
-  "foreign_avg": 2.15,
+  "foreign_avg": 2.16,
   "foreign_n": 55
  },
  {
@@ -92,10 +92,10 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.89,
-  "kr_n": 547,
-  "foreign_avg": 2.41,
-  "foreign_n": 416
+  "kr_avg": 1.88,
+  "kr_n": 544,
+  "foreign_avg": 2.38,
+  "foreign_n": 407
  },
  {
   "rank": 8,
@@ -103,11 +103,11 @@
   "kind": "국내 검증 주제",
   "confidence": "높음",
   "title_idea": "숫자 하나로 보는 국내 대형주",
-  "format": "단일 이미지",
+  "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.79,
-  "kr_n": 139,
+  "kr_avg": 1.8,
+  "kr_n": 138,
   "foreign_avg": 0.45,
   "foreign_n": 2
  }
