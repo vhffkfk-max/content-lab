@@ -10,8 +10,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 6.36,
   "kr_n": 2,
-  "foreign_avg": 2.27,
-  "foreign_n": 38
+  "foreign_avg": 2.33,
+  "foreign_n": 37
  },
  {
   "rank": 2,
@@ -29,6 +29,20 @@
  },
  {
   "rank": 3,
+  "topic": "연금·절세",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 연금·절세",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.74,
+  "kr_n": 33,
+  "foreign_avg": 1.54,
+  "foreign_n": 19
+ },
+ {
+  "rank": 4,
   "topic": "빅테크",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -40,20 +54,6 @@
   "kr_n": 34,
   "foreign_avg": 2.34,
   "foreign_n": 54
- },
- {
-  "rank": 4,
-  "topic": "연금·절세",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 연금·절세",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.74,
-  "kr_n": 33,
-  "foreign_avg": 1.53,
-  "foreign_n": 19
  },
  {
   "rank": 5,
@@ -93,22 +93,22 @@
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 1.83,
-  "kr_n": 494,
-  "foreign_avg": 2.32,
-  "foreign_n": 380
+  "kr_n": 493,
+  "foreign_avg": 2.2,
+  "foreign_n": 368
  },
  {
   "rank": 8,
-  "topic": "테슬라",
-  "kind": "국내·해외 모두 강세",
+  "topic": "정치·관세",
+  "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 테슬라",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
+  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
+  "format": "릴스",
+  "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.61,
-  "kr_n": 22,
-  "foreign_avg": 2.07,
-  "foreign_n": 34
+  "kr_avg": 0.91,
+  "kr_n": 54,
+  "foreign_avg": 2.28,
+  "foreign_n": 136
  }
 ]
