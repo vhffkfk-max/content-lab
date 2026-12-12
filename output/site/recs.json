@@ -36,7 +36,7 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.45,
+  "kr_avg": 1.46,
   "kr_n": 25,
   "foreign_avg": 1.79,
   "foreign_n": 16
@@ -50,7 +50,7 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.72,
+  "kr_avg": 0.73,
   "kr_n": 34,
   "foreign_avg": 1.54,
   "foreign_n": 19
@@ -64,7 +64,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.84,
+  "kr_avg": 1.85,
   "kr_n": 34,
   "foreign_avg": 2.33,
   "foreign_n": 54
@@ -79,12 +79,26 @@
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
   "kr_avg": 1.78,
-  "kr_n": 137,
+  "kr_n": 136,
   "foreign_avg": 0.45,
   "foreign_n": 2
  },
  {
   "rank": 7,
+  "topic": "AI·반도체",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.84,
+  "kr_n": 502,
+  "foreign_avg": 2.34,
+  "foreign_n": 391
+ },
+ {
+  "rank": 8,
   "topic": "테슬라",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -94,21 +108,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.94,
   "kr_n": 23,
-  "foreign_avg": 2.29,
-  "foreign_n": 35
- },
- {
-  "rank": 8,
-  "topic": "AI·반도체",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.84,
-  "kr_n": 503,
-  "foreign_avg": 2.36,
-  "foreign_n": 392
+  "foreign_avg": 2.06,
+  "foreign_n": 34
  }
 ]
