@@ -10,8 +10,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 6.36,
   "kr_n": 2,
-  "foreign_avg": 2.28,
-  "foreign_n": 37
+  "foreign_avg": 2.27,
+  "foreign_n": 38
  },
  {
   "rank": 2,
@@ -24,25 +24,11 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.64,
   "kr_n": 12,
-  "foreign_avg": 1.91,
-  "foreign_n": 171
+  "foreign_avg": 1.87,
+  "foreign_n": 169
  },
  {
   "rank": 3,
-  "topic": "물가·경기",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 물가·경기에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.45,
-  "kr_n": 25,
-  "foreign_avg": 1.79,
-  "foreign_n": 16
- },
- {
-  "rank": 4,
   "topic": "빅테크",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -50,13 +36,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.9,
+  "kr_avg": 1.91,
   "kr_n": 34,
-  "foreign_avg": 2.33,
+  "foreign_avg": 2.34,
   "foreign_n": 54
  },
  {
-  "rank": 5,
+  "rank": 4,
   "topic": "연금·절세",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -68,6 +54,20 @@
   "kr_n": 33,
   "foreign_avg": 1.53,
   "foreign_n": 19
+ },
+ {
+  "rank": 5,
+  "topic": "물가·경기",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 물가·경기",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "숫자 강조형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.46,
+  "kr_n": 25,
+  "foreign_avg": 1.63,
+  "foreign_n": 15
  },
  {
   "rank": 6,
@@ -94,8 +94,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.83,
   "kr_n": 494,
-  "foreign_avg": 2.33,
-  "foreign_n": 384
+  "foreign_avg": 2.32,
+  "foreign_n": 380
  },
  {
   "rank": 8,
@@ -108,7 +108,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.61,
   "kr_n": 22,
-  "foreign_avg": 2.06,
+  "foreign_avg": 2.07,
   "foreign_n": 34
  }
 ]
