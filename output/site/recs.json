@@ -24,8 +24,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.64,
   "kr_n": 12,
-  "foreign_avg": 1.87,
-  "foreign_n": 169
+  "foreign_avg": 1.88,
+  "foreign_n": 168
  },
  {
   "rank": 3,
@@ -52,7 +52,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.91,
   "kr_n": 34,
-  "foreign_avg": 2.34,
+  "foreign_avg": 2.33,
   "foreign_n": 54
  },
  {
@@ -66,8 +66,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.46,
   "kr_n": 25,
-  "foreign_avg": 1.63,
-  "foreign_n": 15
+  "foreign_avg": 1.54,
+  "foreign_n": 16
  },
  {
   "rank": 6,
@@ -85,6 +85,20 @@
  },
  {
   "rank": 7,
+  "topic": "테슬라",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 테슬라",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.61,
+  "kr_n": 22,
+  "foreign_avg": 2.01,
+  "foreign_n": 35
+ },
+ {
+  "rank": 8,
   "topic": "AI·반도체",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -95,20 +109,6 @@
   "kr_avg": 1.83,
   "kr_n": 493,
   "foreign_avg": 2.2,
-  "foreign_n": 368
- },
- {
-  "rank": 8,
-  "topic": "정치·관세",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
-  "format": "릴스",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.91,
-  "kr_n": 54,
-  "foreign_avg": 2.28,
-  "foreign_n": 136
+  "foreign_n": 366
  }
 ]
