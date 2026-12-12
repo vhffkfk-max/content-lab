@@ -24,8 +24,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.64,
   "kr_n": 12,
-  "foreign_avg": 1.95,
-  "foreign_n": 174
+  "foreign_avg": 1.96,
+  "foreign_n": 173
  },
  {
   "rank": 3,
@@ -43,6 +43,20 @@
  },
  {
   "rank": 4,
+  "topic": "연금·절세",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 연금·절세",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.72,
+  "kr_n": 34,
+  "foreign_avg": 1.54,
+  "foreign_n": 19
+ },
+ {
+  "rank": 5,
   "topic": "빅테크",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -52,39 +66,11 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.81,
   "kr_n": 33,
-  "foreign_avg": 2.34,
+  "foreign_avg": 2.35,
   "foreign_n": 54
  },
  {
-  "rank": 5,
-  "topic": "연금·절세",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 연금·절세",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.73,
-  "kr_n": 33,
-  "foreign_avg": 1.54,
-  "foreign_n": 19
- },
- {
   "rank": 6,
-  "topic": "테슬라",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 테슬라",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 2.27,
-  "kr_n": 24,
-  "foreign_avg": 2.5,
-  "foreign_n": 37
- },
- {
-  "rank": 7,
   "topic": "국내 대형주",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -92,10 +78,24 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.83,
-  "kr_n": 139,
+  "kr_avg": 1.82,
+  "kr_n": 138,
   "foreign_avg": 0.45,
   "foreign_n": 2
+ },
+ {
+  "rank": 7,
+  "topic": "테슬라",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 테슬라",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.94,
+  "kr_n": 23,
+  "foreign_avg": 2.29,
+  "foreign_n": 36
  },
  {
   "rank": 8,
@@ -106,9 +106,9 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.84,
-  "kr_n": 511,
-  "foreign_avg": 2.4,
-  "foreign_n": 392
+  "kr_avg": 1.83,
+  "kr_n": 506,
+  "foreign_avg": 2.38,
+  "foreign_n": 391
  }
 ]
