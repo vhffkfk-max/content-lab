@@ -24,11 +24,25 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.64,
   "kr_n": 11,
-  "foreign_avg": 1.93,
+  "foreign_avg": 1.94,
   "foreign_n": 162
  },
  {
   "rank": 3,
+  "topic": "빅테크",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 2.04,
+  "kr_n": 31,
+  "foreign_avg": 2.27,
+  "foreign_n": 54
+ },
+ {
+  "rank": 4,
   "topic": "연금·절세",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -40,20 +54,6 @@
   "kr_n": 32,
   "foreign_avg": 1.61,
   "foreign_n": 18
- },
- {
-  "rank": 4,
-  "topic": "빅테크",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 2.0,
-  "kr_n": 31,
-  "foreign_avg": 2.28,
-  "foreign_n": 54
  },
  {
   "rank": 5,
@@ -106,9 +106,9 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.77,
-  "kr_n": 454,
+  "kr_avg": 1.78,
+  "kr_n": 452,
   "foreign_avg": 2.17,
-  "foreign_n": 327
+  "foreign_n": 326
  }
 ]
