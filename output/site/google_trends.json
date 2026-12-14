@@ -1,12 +1,30 @@
 [
  {
   "geo": "KR",
+  "term": "뉴스",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "저마다의 음표가 모여 파주 교하의 겨울밤을 물들이다",
+  "news_link": "https://www.greened.kr/news/articleView.html?idxno=357331"
+ },
+ {
+  "geo": "KR",
   "term": "현금",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "하숙집·놀이방도 10만 원 이상 현금 거래 때 현금영수증 의무 발급",
-  "news_link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977928"
+  "news_title": "“이게 한국이지” 가게 유리문안 현금 쌓인 사연",
+  "news_link": "https://www.munhwa.com/article/11638637"
+ },
+ {
+  "geo": "KR",
+  "term": "도심",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "김학홍 문경시장, '점촌 도심 철도 교량화·역사 첨단화' 국토부에 건의",
+  "news_link": "https://www.newspim.com/news/view/20261214001287"
  },
  {
   "geo": "KR",
@@ -19,26 +37,8 @@
  },
  {
   "geo": "KR",
-  "term": "김종현",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "뉴이스트 출신 김종현, 이현주와 교제 인정…“좋은 만남 이어가고 있다”",
-  "news_link": "https://www.khan.co.kr/article/202612142106001"
- },
- {
-  "geo": "KR",
-  "term": "도심",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "문경~김천 철도건설사업, 점촌 도심 4.0km 구간 교량화 건의",
-  "news_link": "https://www.gukjenews.com/news/articleView.html?idxno=3781768"
- },
- {
-  "geo": "KR",
   "term": "웨스팅하우스",
-  "traffic": 500,
+  "traffic": 1000,
   "topics": "",
   "econ": false,
   "news_title": "현대건설, 불가리아 대형원전 2기 ESC+ 계약 체결",
@@ -46,12 +46,21 @@
  },
  {
   "geo": "KR",
+  "term": "김종현",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "김종현·이현주, 열애 인정…동거설은 \"사실 아냐\" 일축",
+  "news_link": "https://www.mt.co.kr/entertainment/2026/12/14/2026121421381879093"
+ },
+ {
+  "geo": "KR",
   "term": "persib bandung vs pss",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Sempat Unggul Dua Gol, PERSIB Ditahan PSS 2-2 di Babak Pertama",
-  "news_link": "https://persib.co.id/article-details/sempat-unggul-dua-gol-persib-ditahan-pss-2-2-di-babak-pertama"
+  "news_title": "Persib Kehilangan Peralta Saat Menjamu PSS di GBLA",
+  "news_link": "https://twaslnews1.twaslnews.com/9521135/"
  },
  {
   "geo": "KR",
@@ -66,28 +75,19 @@
   "geo": "KR",
   "term": "축의금",
   "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "아빠 손님 축의금 몽땅 챙겼다간 낭패?…결혼식 축의금도 증여세 대상",
-  "news_link": "https://www.mk.co.kr/news/society/12233613"
+  "topics": "연금·절세",
+  "econ": true,
+  "news_title": "“혼주에 들어온 축의금, 자식에게 주면 증여” 절세미녀 회계사의 조언",
+  "news_link": "https://www.munhwa.com/article/11638634"
  },
  {
   "geo": "KR",
-  "term": "크래프톤",
-  "traffic": 200,
+  "term": "군대",
+  "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "",
-  "news_link": ""
- },
- {
-  "geo": "KR",
-  "term": "토스트",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "'산타 카리나'보다 더 봤다고?…토스트 알바생에 열광하더니 [권용훈의 트렌드워치]",
-  "news_link": "https://www.hankyung.com/article/202612136642i"
+  "news_title": "[횡성뉴스] (기자수첩)장병들의‘군대 이야기’가 횡성관광 500만 시대를 연다",
+  "news_link": "http://www.hsgnews.net/default/index_view_page.php?part_idx=4670&idx=35716"
  },
  {
   "geo": "US",
@@ -95,8 +95,17 @@
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Amanda Seyfried Officially Opens Up About Her Unexpected Experience on 'You Can See Everything'",
-  "news_link": "https://collider.com/amanda-seyfried-nathan-fielder-you-can-see-everything-comments/"
+  "news_title": "Awards, ethics and Billy biting back: what’s happened since the release of You Can See Everything?",
+  "news_link": "https://www.theguardian.com/film/2026/dec/10/after-you-can-see-everything-release"
+ },
+ {
+  "geo": "US",
+  "term": "mtg commander update",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "MTG Designer Reveals Upcoming 9000-Word Commander Update Is “A lot”",
+  "news_link": "https://mtgrocks.com/mtg-designer-reveals-9000-word-commander-update/"
  },
  {
   "geo": "US",
@@ -109,39 +118,30 @@
  },
  {
   "geo": "US",
-  "term": "mtg commander update",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Wizards Prepares 9000 Word Commander Update for December 14",
-  "news_link": "https://www.limapagi.id/en/wizards-commander-update-december-14"
- },
- {
-  "geo": "US",
-  "term": "youlin chen",
-  "traffic": 500,
-  "topics": "정치·관세",
-  "econ": true,
-  "news_title": "An American scientist went to China for his mom’s birthday and never came back. His wife is counting on Trump to free him",
-  "news_link": "https://www.cnn.com/2026/12/14/china/us-scientist-youlin-chen-detained-china-trump-xi-intl-hnk"
- },
- {
-  "geo": "US",
-  "term": "angel reese",
+  "term": "arabella stanton",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Atlanta Dream’s Angel Reese Announces Foundation Update",
-  "news_link": "https://sports.yahoo.com/wnba/articles/atlanta-dream-angel-reese-announces-235031927.html"
+  "news_title": "‘Harry Potter’s New Hermione Arabella Stanton Says Emma Watson Hasn’t Reached Out to Her Yet: ‘I Hope I’ll Meet Her’ (Exclusive)",
+  "news_link": "https://people.com/new-hermione-arabella-stanton-emma-watson-hasnt-reached-out-yet-exclusive-12361238"
  },
  {
   "geo": "US",
-  "term": "bmy stock",
+  "term": "carre otis",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Bristol Myers, J&J drug fails to prevent repeat strokes in late-stage trial",
-  "news_link": "https://www.cnbc.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial.html"
+  "news_title": "",
+  "news_link": ""
+ },
+ {
+  "geo": "US",
+  "term": "gma deals and steals today",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "'GMA' Deals & Steals on last-chance gifts",
+  "news_link": "https://www.goodmorningamerica.com/shop/story/gma-deals-steals-chance-gifts-138850936"
  },
  {
   "geo": "US",
@@ -149,34 +149,34 @@
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "'You are my answered prayer.' Kim Chiu announces pregnancy",
-  "news_link": "https://www.sunstar.com.ph/cebu/you-are-my-answered-prayer-kim-chiu-announces-pregnancy"
+  "news_title": "Kim Chiu announces pregnancy",
+  "news_link": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/14/kim-chiu-announces-pregnancy-2027"
  },
  {
   "geo": "US",
-  "term": "lisa cook",
+  "term": "stock",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-  "news_link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+  "news_title": "A rare Wall Street bear predicts negative stock returns in 2027. Here's his advice on how to invest.",
+  "news_link": "https://www.businessinsider.com/stock-market-negative-returns-inflation-rate-hikes-2026-12"
  },
  {
   "geo": "US",
-  "term": "severe thunderstorm warning",
+  "term": "the walking dead: daryl dixon",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "UPDATE: Thunderstorms with damaging winds in Lowcountry Monday, says the NWS",
-  "news_link": "https://www.thestate.com/news/weather-news/article318544390.html"
+  "news_title": "It’s Officially the End of an Era for ‘The Walking Dead: Daryl Dixon’",
+  "news_link": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/officially-end-era-walking-dead-230012660.html"
  },
  {
   "geo": "US",
-  "term": "detroit weather",
-  "traffic": 100,
+  "term": "ufc 336 fight card",
+  "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "4Warn Weather Alert: Accumulating snow expected across portions of Southeast Michigan",
-  "news_link": "https://www.clickondetroit.com/weather/2026/12/14/4warn-weather-alert-accumulating-snow-expected-across-portions-of-southeast-michigan/"
+  "news_title": "UFC 336 main card announced",
+  "news_link": "https://www.mmafighting.com/ufc/526318/ufc-336-main-card-announced"
  }
 ]
