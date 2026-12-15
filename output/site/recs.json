@@ -52,11 +52,25 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.33,
   "kr_n": 4,
-  "foreign_avg": 2.03,
-  "foreign_n": 123
+  "foreign_avg": 1.97,
+  "foreign_n": 121
  },
  {
   "rank": 5,
+  "topic": "정치·관세",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.21,
+  "kr_n": 47,
+  "foreign_avg": 2.47,
+  "foreign_n": 119
+ },
+ {
+  "rank": 6,
   "topic": "연금·절세",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -66,22 +80,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.95,
   "kr_n": 35,
-  "foreign_avg": 1.8,
-  "foreign_n": 15
- },
- {
-  "rank": 6,
-  "topic": "정치·관세",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
-  "format": "릴스",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.21,
-  "kr_n": 47,
-  "foreign_avg": 2.47,
-  "foreign_n": 118
+  "foreign_avg": 1.7,
+  "foreign_n": 16
  },
  {
   "rank": 7,
@@ -92,7 +92,7 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.46,
+  "kr_avg": 1.47,
   "kr_n": 95,
   "foreign_avg": 0.37,
   "foreign_n": 1
@@ -107,8 +107,8 @@
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 1.74,
-  "kr_n": 397,
-  "foreign_avg": 2.31,
-  "foreign_n": 266
+  "kr_n": 396,
+  "foreign_avg": 2.32,
+  "foreign_n": 265
  }
 ]
