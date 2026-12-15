@@ -10,8 +10,8 @@
   "slot": "오후(14~18시)",
   "kr_avg": 2.58,
   "kr_n": 29,
-  "foreign_avg": 2.16,
-  "foreign_n": 47
+  "foreign_avg": 2.18,
+  "foreign_n": 45
  },
  {
   "rank": 2,
@@ -24,7 +24,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.84,
   "kr_n": 33,
-  "foreign_avg": 2.59,
+  "foreign_avg": 2.6,
   "foreign_n": 23
  },
  {
@@ -71,20 +71,6 @@
  },
  {
   "rank": 6,
-  "topic": "연금·절세",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "높음",
-  "title_idea": "\"연금·절세, 이것만 알면 돼요\"",
-  "format": "단일 이미지",
-  "hook": "인용형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.98,
-  "kr_n": 35,
-  "foreign_avg": 1.71,
-  "foreign_n": 14
- },
- {
-  "rank": 7,
   "topic": "국내 대형주",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -98,6 +84,20 @@
   "foreign_n": 1
  },
  {
+  "rank": 7,
+  "topic": "연금·절세",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "\"연금·절세, 이것만 알면 돼요\"",
+  "format": "단일 이미지",
+  "hook": "인용형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.98,
+  "kr_n": 35,
+  "foreign_avg": 1.61,
+  "foreign_n": 13
+ },
+ {
   "rank": 8,
   "topic": "AI·반도체",
   "kind": "국내·해외 모두 강세",
@@ -108,7 +108,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.75,
   "kr_n": 395,
-  "foreign_avg": 2.25,
-  "foreign_n": 263
+  "foreign_avg": 2.26,
+  "foreign_n": 262
  }
 ]
