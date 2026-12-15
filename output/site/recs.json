@@ -22,9 +22,9 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "저녁(18~21시)",
-  "kr_avg": 0.88,
+  "kr_avg": 0.87,
   "kr_n": 35,
-  "foreign_avg": 2.59,
+  "foreign_avg": 2.58,
   "foreign_n": 23
  },
  {
@@ -38,22 +38,22 @@
   "slot": "저녁(18~21시)",
   "kr_avg": 0.27,
   "kr_n": 5,
-  "foreign_avg": 2.08,
-  "foreign_n": 129
+  "foreign_avg": 2.1,
+  "foreign_n": 127
  },
  {
   "rank": 4,
   "topic": "알트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 알트코인",
+  "title_idea": "[오늘] 알트코인에 무슨 일이? 1분 요약",
   "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
+  "hook": "속보·뉴스형",
   "slot": "저녁(18~21시)",
-  "kr_avg": 6.33,
+  "kr_avg": 6.36,
   "kr_n": 2,
-  "foreign_avg": 3.0,
-  "foreign_n": 24
+  "foreign_avg": 3.05,
+  "foreign_n": 23
  },
  {
   "rank": 5,
@@ -66,8 +66,8 @@
   "slot": "저녁(18~21시)",
   "kr_avg": 0.99,
   "kr_n": 48,
-  "foreign_avg": 2.46,
-  "foreign_n": 117
+  "foreign_avg": 2.47,
+  "foreign_n": 116
  },
  {
   "rank": 6,
@@ -78,27 +78,13 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "저녁(18~21시)",
-  "kr_avg": 1.79,
-  "kr_n": 415,
-  "foreign_avg": 2.27,
-  "foreign_n": 276
+  "kr_avg": 1.78,
+  "kr_n": 417,
+  "foreign_avg": 2.28,
+  "foreign_n": 274
  },
  {
   "rank": 7,
-  "topic": "국내 대형주",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 국내 대형주",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "저녁(18~21시)",
-  "kr_avg": 1.53,
-  "kr_n": 98,
-  "foreign_avg": 0.37,
-  "foreign_n": 1
- },
- {
-  "rank": 8,
   "topic": "부동산",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -107,8 +93,22 @@
   "hook": "질문형",
   "slot": "저녁(18~21시)",
   "kr_avg": 1.32,
-  "kr_n": 72,
+  "kr_n": 71,
   "foreign_avg": 0.78,
   "foreign_n": 11
+ },
+ {
+  "rank": 8,
+  "topic": "국내 대형주",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 국내 대형주",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "저녁(18~21시)",
+  "kr_avg": 1.54,
+  "kr_n": 97,
+  "foreign_avg": 0.37,
+  "foreign_n": 1
  }
 ]
