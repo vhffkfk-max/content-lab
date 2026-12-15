@@ -7,10 +7,10 @@
   "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
   "format": "릴스",
   "hook": "속보·뉴스형",
-  "slot": "저녁(18~21시)",
-  "kr_avg": 2.46,
+  "slot": "오후(14~18시)",
+  "kr_avg": 2.48,
   "kr_n": 30,
-  "foreign_avg": 2.28,
+  "foreign_avg": 2.29,
   "foreign_n": 49
  },
  {
@@ -21,10 +21,10 @@
   "title_idea": "[오늘] 알트코인에 무슨 일이? 1분 요약",
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
-  "slot": "저녁(18~21시)",
+  "slot": "오후(14~18시)",
   "kr_avg": 6.36,
   "kr_n": 2,
-  "foreign_avg": 2.99,
+  "foreign_avg": 3.0,
   "foreign_n": 24
  },
  {
@@ -35,10 +35,10 @@
   "title_idea": "[오늘] 금리·연준에 무슨 일이? 1분 요약",
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
-  "slot": "저녁(18~21시)",
-  "kr_avg": 0.82,
-  "kr_n": 34,
-  "foreign_avg": 2.6,
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.84,
+  "kr_n": 33,
+  "foreign_avg": 2.61,
   "foreign_n": 23
  },
  {
@@ -49,38 +49,38 @@
   "title_idea": "[오늘] 비트코인에 무슨 일이? 1분 요약",
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
-  "slot": "저녁(18~21시)",
+  "slot": "오후(14~18시)",
   "kr_avg": 0.33,
   "kr_n": 4,
-  "foreign_avg": 2.03,
-  "foreign_n": 123
+  "foreign_avg": 2.01,
+  "foreign_n": 124
  },
  {
   "rank": 5,
   "topic": "연금·절세",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 연금·절세",
+  "title_idea": "\"연금·절세, 이것만 알면 돼요\"",
   "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "저녁(18~21시)",
-  "kr_avg": 0.95,
-  "kr_n": 33,
-  "foreign_avg": 1.78,
-  "foreign_n": 16
+  "hook": "인용형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.94,
+  "kr_n": 35,
+  "foreign_avg": 1.8,
+  "foreign_n": 15
  },
  {
   "rank": 6,
   "topic": "정치·관세",
-  "kind": "해외 선행 주제 (선점 기회)",
+  "kind": "국내·해외 모두 강세",
   "confidence": "높음",
   "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
   "format": "릴스",
   "hook": "속보·뉴스형",
-  "slot": "저녁(18~21시)",
-  "kr_avg": 1.19,
-  "kr_n": 48,
-  "foreign_avg": 2.46,
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.21,
+  "kr_n": 47,
+  "foreign_avg": 2.47,
   "foreign_n": 118
  },
  {
@@ -91,9 +91,9 @@
   "title_idea": "숫자 하나로 보는 국내 대형주",
   "format": "단일 이미지",
   "hook": "숫자 강조형",
-  "slot": "저녁(18~21시)",
-  "kr_avg": 1.54,
-  "kr_n": 97,
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.45,
+  "kr_n": 96,
   "foreign_avg": 0.37,
   "foreign_n": 1
  },
@@ -105,10 +105,10 @@
   "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
-  "slot": "저녁(18~21시)",
-  "kr_avg": 1.79,
-  "kr_n": 404,
-  "foreign_avg": 2.3,
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.75,
+  "kr_n": 400,
+  "foreign_avg": 2.31,
   "foreign_n": 267
  }
 ]
