@@ -10,7 +10,7 @@
   "slot": "저녁(18~21시)",
   "kr_avg": 2.55,
   "kr_n": 29,
-  "foreign_avg": 2.35,
+  "foreign_avg": 2.34,
   "foreign_n": 50
  },
  {
@@ -24,7 +24,7 @@
   "slot": "저녁(18~21시)",
   "kr_avg": 0.81,
   "kr_n": 34,
-  "foreign_avg": 2.59,
+  "foreign_avg": 2.58,
   "foreign_n": 23
  },
  {
@@ -64,10 +64,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "저녁(18~21시)",
-  "kr_avg": 1.09,
+  "kr_avg": 1.1,
   "kr_n": 48,
-  "foreign_avg": 2.49,
-  "foreign_n": 115
+  "foreign_avg": 2.47,
+  "foreign_n": 116
  },
  {
   "rank": 6,
@@ -78,13 +78,27 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "저녁(18~21시)",
-  "kr_avg": 1.8,
-  "kr_n": 417,
+  "kr_avg": 1.82,
+  "kr_n": 412,
   "foreign_avg": 2.3,
-  "foreign_n": 271
+  "foreign_n": 270
  },
  {
   "rank": 7,
+  "topic": "국내 대형주",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 국내 대형주",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "저녁(18~21시)",
+  "kr_avg": 1.57,
+  "kr_n": 96,
+  "foreign_avg": 0.37,
+  "foreign_n": 1
+ },
+ {
+  "rank": 8,
   "topic": "부동산",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -96,19 +110,5 @@
   "kr_n": 73,
   "foreign_avg": 0.78,
   "foreign_n": 11
- },
- {
-  "rank": 8,
-  "topic": "국내 대형주",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 국내 대형주",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "저녁(18~21시)",
-  "kr_avg": 1.55,
-  "kr_n": 98,
-  "foreign_avg": 0.37,
-  "foreign_n": 1
  }
 ]
