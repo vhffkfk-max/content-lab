@@ -11,7 +11,7 @@
  {
   "geo": "KR",
   "term": "이마트",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "",
   "econ": false,
   "news_title": "이마트, 23일까지 창립 33주년 할인…\"방어회 반값 판매\"",
@@ -20,7 +20,7 @@
  {
   "geo": "KR",
   "term": "김영희",
-  "traffic": 500,
+  "traffic": 1000,
   "topics": "",
   "econ": false,
   "news_title": "다른 사람인 줄..‘말자할매’ 김영희, 파리지앵 그 자체 “저때 참 날씬했네”",
@@ -28,8 +28,26 @@
  },
  {
   "geo": "KR",
-  "term": "김혜경",
-  "traffic": 200,
+  "term": "마크 카니",
+  "traffic": 500,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대",
+  "news_link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978043"
+ },
+ {
+  "geo": "KR",
+  "term": "무인 자동차",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "운전자 없는 첫 자율주행택시…차선 변경도, 돌발상황도 '척척'",
+  "news_link": "https://www.yna.co.kr/view/AKR20261215159200004"
+ },
+ {
+  "geo": "KR",
+  "term": "시장",
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "李, ‘金여사 1억원 팔찌’ 논란에 “남대문시장에서 산 것”",
@@ -37,30 +55,21 @@
  },
  {
   "geo": "KR",
-  "term": "마크 카니",
-  "traffic": 200,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "이 대통령, 버넘 영국 총리와 첫 정상회담…FTA·AI·양자 협력 확대",
-  "news_link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978064"
- },
- {
-  "geo": "KR",
-  "term": "수도권 광역급행철도",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "'철도지도 바뀐다' 원주시, GTX-D 원주 연결 최종계획 반영 총력",
-  "news_link": "https://www.yna.co.kr/view/AKR20261215042800062"
- },
- {
-  "geo": "KR",
   "term": "이상민 이혜영",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "이혜영 '40억 대납' 반전?…\"이상민, 13억 빚 떠안고 지분 양도\"",
   "news_link": "https://www.mt.co.kr/society/2026/12/16/2026121609050926281"
+ },
+ {
+  "geo": "KR",
+  "term": "핫픽스",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "World of Warcraft: Forever – All Class and Dungeon Changes in December 14 Hotfix",
+  "news_link": "https://www.vice.com/en/article/world-of-warcraft-forever-all-class-and-dungeon-changes-in-december-14-hotfix/"
  },
  {
   "geo": "KR",
@@ -73,110 +82,101 @@
  },
  {
   "geo": "KR",
-  "term": "액화천연가스",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "한화오션, 22년 만에 중형 가스운반선 수주… “선종 다변화해 성장 기반 확보”",
-  "news_link": "https://biz.chosun.com/industry/company/2026/12/16/P6LDCGPFZJCKHFZWE47NIXC5UI/"
- },
- {
-  "geo": "KR",
   "term": "이스타항공",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "이스타항공, 20년 만에 승무원 유니폼 교체‥붉은색 대신 하늘색으로",
-  "news_link": "https://imnews.imbc.com/news/2026/econo/article/10000687_36932.html"
+  "news_title": "이스타항공, 20년만에 CI·유니폼 개편…\"내년 승부처는 중국\"",
+  "news_link": "https://www.yna.co.kr/view/IPT20261215000020365"
  },
  {
   "geo": "US",
-  "term": "protect college sports act",
+  "term": "jonbenet ramsey parents",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "The Murder of JonBenét Ramsey Ending Explained: What Happened to the Ramseys?",
+  "news_link": "https://www.netflix.com/tudum/articles/murder-of-jonbenet-ramsey-ending-explained"
+ },
+ {
+  "geo": "US",
+  "term": "sabres",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Sabres vs. Flames | How to watch, lineup notes, and storylines",
+  "news_link": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-calgary-flames-lineup-lines-goalie"
+ },
+ {
+  "geo": "US",
+  "term": "américa - once caldas",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
-  "news_link": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability"
+  "news_title": "América vs Once Caldas EN VIVO: primeros 90 minutos de la final de Copa BetPlay",
+  "news_link": "https://www.futbolred.com/futbol-colombiano/copa-betplay/america-vs-once-caldas-en-vivo-transmision-minuto-a-minuto-de-final-de-copa-colombia-2026-276494"
  },
  {
   "geo": "US",
-  "term": "buffalo bulls football",
+  "term": "sylvester stallone",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Al Pacino & Carol Burnett Set For Golden Globes Special",
+  "news_link": "https://deadline.com/2026/12/golden-globes-presenters-melissa-mccarthy-sylvester-stallone-1237250606/"
+ },
+ {
+  "geo": "US",
+  "term": "bobby flay",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Prairie View A&M 51-34 South Carolina State (Dec 12, 2026) Final Score",
-  "news_link": "https://www.espn.com/college-football/game/_/gameId/401874421/prairie-view-sc-state"
+  "news_title": "Bobby Flay's Simple Tip For Elevating Almost Any Pasta Dish Instantly",
+  "news_link": "https://www.aol.com/articles/bobby-flays-simple-tip-elevating-194500000.html"
  },
  {
   "geo": "US",
-  "term": "carter bryant",
+  "term": "frisco bowl",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Spurs' Carter Bryant: Starting Tuesday",
-  "news_link": "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-starting-tuesday/"
+  "news_title": "Need a ride to the Frisco Bowl? Here’s how Lobo fans can register for a bus trip, hotel stay",
+  "news_link": "https://www.abqjournal.com/sports/lobo-fans-can-book-frisco-bowl-trip/3177982"
  },
  {
   "geo": "US",
-  "term": "lindsay lohan",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "The Nicky Hilton and Lobster Salad Controversy, Explained",
-  "news_link": "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html"
- },
- {
-  "geo": "US",
-  "term": "morgan state basketball",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Maryland men’s basketball vs. Morgan State game thread: updates, highlights & more",
-  "news_link": "https://www.testudotimes.com/maryland-terps-basketball/96978/maryland-mens-basketball-vs-morgan-state-game-thread-updates-highlights-more"
- },
- {
-  "geo": "US",
-  "term": "russo brothers",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Ian McKellen: Russo Brothers Say He's Joking About 'Avengers: Doomsday'",
-  "news_link": "https://variety.com/2026/film/news/ian-mckellen-russo-brothers-avengers-doomsday-1236975178/"
- },
- {
-  "geo": "US",
-  "term": "dune cast",
+  "term": "401(k)",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Zendaya Brings McQueen’s Legendary Armadillo Boots Out of the Archive",
-  "news_link": "https://www.vogue.com/article/zendaya-alexander-mcqueen-armadillo-boots-dune-part-3-2026-12-09"
+  "news_title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+  "news_link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html"
  },
  {
   "geo": "US",
-  "term": "jarrett allen",
+  "term": "jermaine mathews ohio state departure",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Donovan Mitchell — Should the Cavs blow it up?",
-  "news_link": "https://theringer.com/nba-ranked/offer-sheet/donovan-mitchell"
+  "news_title": "Ohio State safety Jaylen McClain to enter NFL Draft",
+  "news_link": "https://247sports.com/college/ohio-state/article/ohio-state-football-safety-jaylen-mcclain-to-enter-nfl-draft-294422988/"
  },
  {
   "geo": "US",
-  "term": "mercer vs new mexico",
+  "term": "kaitlan collins",
   "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Lobos urged to stay sharp for Route 66 night",
-  "news_link": "https://www.abqjournal.com/sports/route-66-game-in-the-pit-isnt-time-for-lobos-to-hit-cruise-control-olen-says/3180954"
+  "topics": "정치·관세",
+  "econ": true,
+  "news_title": "Trump fires back at CNN’s Collins: ‘You’re a corrupt person’",
+  "news_link": "https://thehill.com/homenews/administration/6283714-trump-kaitlan-collins-corrupt-g20/"
  },
  {
   "geo": "US",
-  "term": "tayven jackson",
+  "term": "tamara",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Tayven Jackson cherishes time at UNT as uncertain finale in bowl game looms",
-  "news_link": "https://dentonrc.com/sports/colleges/mean_green/tayven-jackson-cherishes-time-at-unt-as-uncertain-finale-in-bowl-game-looms/article_d4596a0f-e607-49e2-87dc-ef896d460b7e.html"
+  "news_title": "Tamara Karandashava Has Died",
+  "news_link": "https://nashaniva.com/en/411669"
  }
 ]
