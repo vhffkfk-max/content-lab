@@ -36,10 +36,10 @@
   "format": "릴스",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.2,
+  "kr_avg": 1.21,
   "kr_n": 48,
-  "foreign_avg": 2.33,
-  "foreign_n": 116
+  "foreign_avg": 2.31,
+  "foreign_n": 117
  },
  {
   "rank": 4,
@@ -57,20 +57,6 @@
  },
  {
   "rank": 5,
-  "topic": "AI·반도체",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.68,
-  "kr_n": 342,
-  "foreign_avg": 2.15,
-  "foreign_n": 245
- },
- {
-  "rank": 6,
   "topic": "ETF·지수투자",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -84,18 +70,32 @@
   "foreign_n": 46
  },
  {
+  "rank": 6,
+  "topic": "AI·반도체",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.68,
+  "kr_n": 342,
+  "foreign_avg": 2.13,
+  "foreign_n": 240
+ },
+ {
   "rank": 7,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
   "title_idea": "[오늘] 비트코인에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
+  "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
   "kr_avg": 0.55,
   "kr_n": 2,
-  "foreign_avg": 1.84,
-  "foreign_n": 93
+  "foreign_avg": 1.86,
+  "foreign_n": 91
  },
  {
   "rank": 8,
