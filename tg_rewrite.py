@@ -126,10 +126,17 @@ def main():
             print(f"⚠️ 변환 결과를 받지 못했어요({r.stop_reason})")
             continue
         text = renumber(r.parsed_output.text.strip())
-        if IMG.exists():   # 1통: 시황 이미지 (게시물에 첨부)
-            notify.send_photos([IMG])
-        ok = notify.send(to_html(text), html=True) or notify.send(text)   # 2통: 그대로 붙여넣을 본문 (✅ 묶음은 인용 서식)
-        notify.send(f"☝️ 말희아빠 {s['kind']}시황 (원문 {s['time']}) — 위 이미지를 첨부하고 글을 길게 눌러 복사해 붙여넣으세요.\n\n올리기 전 확인\n"
+        # 12/16 대표 요청: 이미지+본문을 한 말풍선으로 (사진 설명 한도 1024자 — 텔레그램은 UTF-16 단위로 셈)
+        one = IMG.exists() and len(text.encode("utf-16-le")) // 2 <= 1024 and (
+            notify.send_photo(IMG, to_html(text), html=True) or notify.send_photo(IMG, text))
+        if one:
+            ok, how = True, "위 메시지를 '보낸 사람 숨기고 전달'로 소통방에 보내면 이미지+글이 한 번에 올라가요."
+        else:   # 길거나 실패하면 예전처럼 2통
+            if IMG.exists():
+                notify.send_photos([IMG])
+            ok = notify.send(to_html(text), html=True) or notify.send(text)
+            how = "위 이미지를 첨부하고 글을 길게 눌러 복사해 붙여넣으세요."
+        notify.send(f"☝️ 말희아빠 {s['kind']}시황 (원문 {s['time']}) — {how}\n\n올리기 전 확인\n"
                     + "\n".join(f"• {c}" for c in r.parsed_output.check) + f"\n\n원문: {s['link']}", silent=True)
         print("📨 핫코노미 봇 전송", "완료" if ok else "실패")
         done = [d for d in done if d["source_id"] != s["id"]]

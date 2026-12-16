@@ -103,3 +103,24 @@ def send_photos(paths, caption=""):
     finally:
         for f in files.values():
             f.close()
+
+
+def send_photo(path, caption="", html=False):
+    """사진 1장 + 설명을 한 말풍선으로 (설명 한도 1024자). 실패하면 False — 부르는 쪽에서 따로 보내기로 돌린다."""
+    import requests
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat:
+        print("[알림 미설정] 사진:", caption[:50])
+        return False
+    try:
+        with open(path, "rb") as f:
+            r = requests.post(f"https://api.telegram.org/bot{token}/sendPhoto",
+                              data={"chat_id": chat, "caption": caption, **({"parse_mode": "HTML"} if html else {})},
+                              files={"photo": f}, timeout=60)
+        j = r.json()
+        if not j.get("ok"):
+            print("⚠️ 사진+설명 전송 실패:", j.get("description"))
+        return j.get("ok", False)
+    except requests.RequestException as e:
+        print("⚠️ 텔레그램 사진 보내기 실패:", e)
+        return False
