@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>frames</title>
+<style>
+@font-face{font-family:NK;src:url(../pdf/fonts/NotoSansKR.ttf);font-weight:100 900}
+@font-face{font-family:NS;src:url(../pdf/fonts/NotoSerifKR.ttf);font-weight:200 900}
+@font-face{font-family:PF;src:url(../pdf/fonts/Playfair.ttf);font-weight:400 900}
+@font-face{font-family:BH;src:url(../pdf/fonts/BlackHanSans-Regular.ttf)}
+body{margin:0;background:#000}
+.f{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:NK}
+.bw{filter:grayscale(1) contrast(1.25)}
+.abs{position:absolute}
+.ser{font-family:NS,serif;font-weight:800;color:#fff;text-align:center;left:0;right:0;letter-spacing:2px;text-shadow:0 4px 30px rgba(0,0,0,.8)}
+.en{font-family:PF,serif;font-weight:500;letter-spacing:10px}
+.sub{font-family:NK;font-weight:800;color:#fff;text-align:center;left:60px;right:60px;font-size:58px;line-height:1.35;text-shadow:0 0 6px #000,0 0 6px #000,0 3px 12px #000}
+.big{font-family:BH;color:#fff;text-align:center;left:0;right:0;line-height:1.02;text-shadow:0 8px 40px rgba(0,0,0,.6)}
+.tag{position:absolute;top:150px;left:50px;font:600 26px NK;color:rgba(255,255,255,.85);background:rgba(0,0,0,.45);padding:8px 18px;border-radius:30px;z-index:9}
+.vig::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 75% 60% at 50% 50%,transparent 45%,rgba(0,0,0,.95) 100%);z-index:3}
+.fish::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,transparent 50%,rgba(0,0,0,.9) 72%);z-index:3}
+.z{z-index:5}
+</style></head><body><div id="root"></div>
+<script>
+{
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const el=(st,inner='')=>`<div class="abs" style="${st}">${inner}</div>`;
+// scenes
+const champ=()=>{let h='<div class="abs" style="inset:0;background:radial-gradient(circle at 50% 62%,#2a2a2a 0,#000 55%)"></div>';
+ h+=el('left:470px;top:1240px;width:140px;height:700px;background:linear-gradient(90deg,#111,#3a3a3a 45%,#111);clip-path:polygon(38% 0,62% 0,62% 18%,100% 40%,100% 100%,0 100%,0 40%,38% 18%)');
+ for(let i=0;i<260;i++){const a=-Math.PI/2+(rnd()-.5)*1.4,d=Math.pow(rnd(),.7)*1050,x=540+Math.cos(a)*d*.9,y=1250+Math.sin(a)*d,r=3+rnd()*(d<300?34:16);h+=el(`left:${x}px;top:${y}px;width:${r}px;height:${r}px;border-radius:50%;background:rgba(255,255,255,${.35+rnd()*.65});filter:blur(${rnd()<.3?3:0}px)`)}
+ for(let i=0;i<10;i++){h+=el(`left:${470+rnd()*140}px;top:${1100+rnd()*160}px;width:${60+rnd()*90}px;height:${60+rnd()*90}px;border-radius:50%;background:rgba(255,255,255,.85);filter:blur(6px)`)}
+ h+=el('left:40px;right:40px;top:430px;height:560px;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.85) 0,rgba(0,0,0,.6) 45%,transparent 72%)');
+ return h};
+const room=(o={})=>{let h=el(`inset:0;background:linear-gradient(#4b4038 0,#2b231d 22%,#1a130f 55%,#120c09 100%)`);
+ h+=el('left:0;right:0;top:0;height:380px;background:repeating-linear-gradient(90deg,#57504a 0 180px,#4c4540 180px 186px)');
+ [120,400,680,960].forEach((x,i)=>{h+=el(`left:${x-170}px;top:${430+(i%2)*30}px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(255,190,110,.9) 0 18%,rgba(255,160,80,.35) 32%,transparent 68%)`)});
+ const n=o.crowd??14;for(let i=0;i<n;i++){const x=rnd()*1080,y=820+rnd()*260,s=.7+rnd()*.6;h+=el(`left:${x-60*s}px;top:${y}px;width:${120*s}px;height:${120*s}px;border-radius:50%;background:#2e221b`)+el(`left:${x-110*s}px;top:${y+105*s}px;width:${220*s}px;height:${300*s}px;border-radius:${110*s}px ${110*s}px 0 0;background:#241a14`)}
+ h+=el('left:-40px;right:-40px;top:1240px;height:120px;background:linear-gradient(#8a5a33,#5a3a20);transform:perspective(600px) rotateX(35deg)');
+ if(o.cheers){[[330,980,-14],[470,940,-4],[610,940,6],[750,980,16]].forEach(([x,y,r])=>{h+=el(`left:${x}px;top:${y}px;width:90px;height:170px;transform:rotate(${r}deg);border:6px solid rgba(255,255,255,.85);border-top:0;border-radius:0 0 40px 40px;background:linear-gradient(transparent 35%,rgba(255,220,150,.55) 35%)`)+el(`left:${x+5}px;top:${y+160}px;width:80px;height:340px;transform:rotate(${r}deg);border-radius:40px;background:#d9a888`)})
+  h+=el('left:520px;top:900px;width:70px;height:70px;border-radius:50%;background:radial-gradient(circle,#fff 0,transparent 70%)')}
+ if(o.party){for(let i=0;i<7;i++){const x=80+i*150,y=760+(i%2)*60;h+=el(`left:${x}px;top:${y}px;width:26px;height:200px;border-radius:13px;background:#c99a7e;transform:rotate(${(i%2?1:-1)*12}deg)`)+el(`left:${x-18}px;top:${y-50}px;width:60px;height:70px;border:5px solid rgba(255,255,255,.8);border-top:0;border-radius:0 0 26px 26px`)}}
+ return h};
+const person=(o)=>el(`left:${o.x-o.r}px;top:${o.y-o.r}px;width:${o.r*2}px;height:${o.r*2}px;border-radius:50%;background:${o.skin||'#e2b49a'}`)+el(`left:${o.x-o.r*2.1}px;top:${o.y+o.r*.85}px;width:${o.r*4.2}px;height:${o.r*5}px;border-radius:${o.r*2}px ${o.r*2}px 0 0;background:${o.cloth}`)+(o.hair?el(`left:${o.x-o.r*1.08}px;top:${o.y-o.r*1.12}px;width:${o.r*2.16}px;height:${o.r*1.1}px;border-radius:${o.r}px ${o.r}px 20px 20px;background:${o.hair}`):'')+(o.phone?el(`left:${o.x+o.r*.75}px;top:${o.y-o.r*.4}px;width:${o.r*.38}px;height:${o.r*.8}px;border-radius:12px;background:#111`):'');
+const homeM=()=>el('inset:0;background:linear-gradient(#2f4a48,#1b2a2b)')+el('left:80px;top:300px;width:300px;height:340px;background:#f1e7d6;border-radius:8px')+el('left:80px;top:300px;width:300px;height:80px;background:#d43c4c;border-radius:8px 8px 0 0')+`<div class="abs" style="left:80px;top:400px;width:300px;text-align:center;font:900 150px NK;color:#222">31</div>`+person({x:560,y:980,r:230,cloth:'#c9c2b4',hair:'#1a1a1a',phone:1});
+const homeF=()=>el('inset:0;background:linear-gradient(#3b2e4a,#1f1a2a)')+el('left:0;right:0;top:1180px;height:800px;background:#7a6a8a;border-radius:60px 60px 0 0')+person({x:520,y:960,r:230,cloth:'#e9d9c4',hair:'#5a3a26',phone:1});
+const host=()=>room({crowd:6})+person({x:540,y:1000,r:250,cloth:'#151515',hair:'#111'});
+const bokeh=(o={})=>{let h=el(`inset:0;background:radial-gradient(ellipse at 50% 40%,${o.c1||'#3a2416'} 0,${o.c2||'#0e0805'} 75%)`);
+ for(let i=0;i<(o.n||46);i++){const x=rnd()*1180-50,y=rnd()*1900,r=60+rnd()*260,a=.15+rnd()*.55,b=rnd()<.5?14:0;h+=el(`left:${x-r/2}px;top:${y-r/2}px;width:${r}px;height:${r}px;border-radius:50%;background:radial-gradient(circle,rgba(255,${150+rnd()*70|0},${70+rnd()*60|0},${a}) 0,rgba(255,150,70,${a*.4}) 45%,transparent 70%);filter:blur(${b}px)`)}
+ return h};
+const glasses=()=>{let h='';[[300,700,-16],[460,660,-5],[620,660,5],[780,700,16]].forEach(([x,y,r])=>{h+=el(`left:${x-45}px;top:${y}px;width:90px;height:170px;transform:rotate(${r}deg);border:6px solid rgba(255,255,255,.9);border-top:0;border-radius:0 0 44px 44px;background:linear-gradient(transparent 30%,rgba(255,225,160,.5) 30%)`)+el(`left:${x-4}px;top:${y+165}px;width:8px;height:150px;transform:rotate(${r}deg);background:rgba(255,255,255,.9)`)});
+ h+=el('left:470px;top:590px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,#fff 0,rgba(255,255,255,.4) 25%,transparent 65%)');return h};
+const chat=(msgs)=>{let h=el('inset:0;background:linear-gradient(#21363a,#101b1d)')+el('left:0;right:0;top:0;height:250px;background:rgba(255,255,255,.06)')+`<div class="abs" style="left:0;right:0;top:150px;text-align:center;font:700 44px NK;color:#fff">♡ 그 사람</div>`;
+ let y=520;msgs.forEach(([me,t])=>{h+=`<div class="abs" style="${me?'right:70px':'left:70px'};top:${y}px;max-width:760px;padding:34px 44px;border-radius:${me?'48px 48px 12px 48px':'48px 48px 48px 12px'};background:${me?'#ffe14d':'#fff'};color:#111;font:700 58px NK;line-height:1.35">${t}</div>`;y+=230});return h};
+const seats=(fill)=>{let h=bokeh({n:30,c1:'#2a1a12'})+el('inset:0;background:rgba(0,0,0,.35)');for(let g=0;g<2;g++)for(let i=0;i<24;i++){const x=150+(i%6)*135,y=(g?1180:760)+Math.floor(i/6)*95;h+=el(`left:${x}px;top:${y}px;width:96px;height:70px;border-radius:14px;background:${i<fill[g]?(g?'#ff4d6a':'#6aa8ff'):'rgba(255,255,255,.14)'}`)}
+ h+=`<div class="abs" style="left:150px;top:700px;font:800 40px NK;color:#9cc4ff">남자 24</div><div class="abs" style="left:150px;top:1120px;font:800 40px NK;color:#ff8da0">여자 24</div>`;return h};
+const scenes={
+ champ:{bg:champ,cls:'bw'},
+ cheers:{bg:()=>bokeh()+glasses(),cls:'bw vig'},
+ black:{bg:()=>el('inset:0;background:#000'),cls:''},
+ logo:{bg:()=>bokeh({n:60})+el('inset:0;background:rgba(0,0,0,.4)'),cls:'bw vig'},
+ chat1:{bg:()=>chat([[1,'혹시 연말에 뭐해?']]),cls:''},
+ chat2:{bg:()=>chat([[1,'혹시 연말에 뭐해?'],[0,'…나 31일에<br>시간 되는데!!']]),cls:''},
+ seats:{bg:()=>seats([24,24]),cls:''},
+ party:{bg:()=>bokeh({n:70,c1:'#5a2a14'})+glasses(),cls:'vig'},
+ party2:{bg:()=>bokeh({n:70,c1:'#4a1e10'}),cls:'vig'},
+ countbw:{bg:()=>bokeh({n:50})+el('inset:0;background:rgba(0,0,0,.5)'),cls:'bw vig'},
+ partydim:{bg:()=>bokeh({n:60,c1:'#4a2412'})+el('inset:0;background:rgba(0,0,0,.35)'),cls:''}
+};
+const S=[
+ ['c01','champ',`<div class="abs ser z" style="top:560px;font-size:112px;line-height:1.3">솔로지옥만<br>보고 있냐?</div>`],
+ ['c02','cheers',`<div class="abs ser z" style="top:1500px;font-size:84px">이번엔 네가 주인공인데??</div>`],
+ ['c03','black',`<div class="abs ser z" style="top:840px;font-size:80px;line-height:1.45">이번 무대는<br>무인도가 아니다.</div>`],
+ ['c04','logo',`<div class="abs z" style="left:0;right:0;top:600px;text-align:center;font:italic 700 230px PF;color:#fff">Hertz</div><div class="abs ser en z" style="top:900px;font-size:76px">NYE · 31 DEC</div><div class="abs ser z" style="top:1460px;font-size:70px">인천 계양구</div>`],
+ ['c05a','chat1',``],
+ ['c05b','chat2',``],
+ ['c06','seats',`<div class="abs big z" style="top:300px;font-size:130px">그래서 준비했다</div><div class="abs sub z" style="top:1620px">남녀 48명, 2026 마지막 밤</div>`],
+ ['c07a','party',`<div class="abs sub z" style="top:1480px">처음 보는 사람들이랑 복작복작</div>`],
+ ['c07b','party2',`<div class="abs sub z" style="top:1480px">웃고 게임하고 도파민 터지는 밤</div>`],
+ ['c08a','countbw',`<div class="abs ser z" style="top:620px;font-size:520px;font-family:PF">3</div>`],
+ ['c08b','countbw',`<div class="abs ser z" style="top:620px;font-size:520px;font-family:PF">2</div>`],
+ ['c08c','countbw',`<div class="abs ser z" style="top:620px;font-size:520px;font-family:PF">1</div>`],
+ ['c09a','champ',`<div class="abs ser en z" style="top:520px;font-size:72px">POP IT LIKE IT'S</div><div class="abs ser z" style="top:620px;font-size:260px;font-family:PF;letter-spacing:20px">2027</div>`],
+ ['c09b','champ',`<div class="abs ser z" style="top:600px;font-size:84px;line-height:1.5">누군가에겐…<br>사귄 지 1일</div>`],
+ ['c10','partydim',`<div class="abs big z" style="top:420px;font-size:200px">12월 31일<br>(목) 밤 8시</div><div class="abs sub z" style="top:1460px">헤르츠 혼술바 계산점<br><span style="font-size:42px">만 19세 이상</span></div>`],
+ ['c11','partydim',`<div class="abs big z" style="top:380px;font-size:240px">선착순<br>모집</div><div class="abs sub z" style="top:1240px;font-size:56px">댓글 <span style="color:#ff4d6a">"파티"</span> 남기고<br>DM 바로 줘!</div><div class="abs sub z" style="top:1500px;font-size:46px">이벤트도 준비했으니까<br>지금 당장 해!</div>`]
+];
+const OV=location.hash==='#ov';if(OV)document.body.style.background='transparent';
+const OVT={c05a:`<div class="abs sub z" style="top:1480px">혹시 연말에 뭐해?</div>`,c05b:`<div class="abs sub z" style="top:1480px">…나 31일에 시간 되는데!!</div>`,c06:`<div class="abs big z" style="top:300px;font-size:130px">그래서 준비했다</div><div class="abs sub z" style="top:1540px;font-size:70px">남자 24 · 여자 24</div>`};
+document.getElementById('root').innerHTML=S.map(([id,sc,txt])=>{const s=scenes[sc];if(OV)return `<div class="f" id="${id}" style="background:transparent"><div class="abs" style="inset:0;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 65%,rgba(0,0,0,.45))"></div>${OVT[id]||txt}</div>`;return `<div class="f" id="${id}"><div class="abs ${s.cls}" style="inset:0">${s.bg()}</div>${txt}</div>`}).join('');
+}
+</script></body></html>

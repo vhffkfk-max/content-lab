@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>헤르츠 릴스 소리 고르기</title>
+<meta name="claude:search" content="연말 싱글파티 릴스 영상에 들어갈 소리를 듣고 고르는 페이지. 내레이션 목소리, 통화 장면 여자 목소리, 배경음악, 효과음 후보를 각각 재생해 보고 하나씩 선택한 뒤 결과를 복사해 보낸다. 어두운 바 사진 위에 호박색 강조색을 쓴 오디오 선택 카드 목록.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f1ea,#121010);--card:light-dark(#fff,#1d1917);--ink:light-dark(#1b1613,#f3ece4);--mute:light-dark(#6d625a,#a99d93);--amb:light-dark(#b86a10,#f0a43a);--line:light-dark(#e4dbd0,#2f2824)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+header{position:relative;color:#f6efe6;background:#0d0b0a url(a/hero.jpg) center 35%/cover;min-height:46vh;display:flex;align-items:flex-end}
+header::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,7,.15),rgba(10,8,7,.88))}
+.hin{position:relative;max-width:1000px;margin:0 auto;padding:28px 18px 26px;width:100%}
+h1{font:400 clamp(32px,6vw,50px)/1.08 "Black Han Sans",sans-serif;margin:0 0 10px}
+.hin p{margin:0;max-width:620px;color:#e7dccf}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.steps a{color:#f6efe6;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:8px 14px;font-size:14px}
+.steps a.done{background:var(--amb);border-color:var(--amb);color:#1b1208}
+main{max-width:1000px;margin:0 auto;padding:8px 18px 120px}
+section{padding:30px 0 6px;border-bottom:1px solid var(--line)}
+h2{font:700 24px/1.2 "Noto Sans KR",sans-serif;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
+label.opt{display:block;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 14px 12px;cursor:pointer;transition:border-color .15s}
+label.opt:has(input:checked){border-color:var(--amb);box-shadow:0 0 0 3px color-mix(in srgb,var(--amb) 25%,transparent)}
+.top{display:flex;gap:10px;align-items:flex-start}
+.top input{width:22px;height:22px;accent-color:var(--amb);margin:2px 0 0;flex:none}
+.nm{font-weight:700}.ds{color:var(--mute);font-size:14px;margin-top:2px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--amb);border:1px solid var(--amb);border-radius:99px;padding:0 8px;margin-left:6px;vertical-align:2px}
+audio{width:100%;height:40px;margin-top:10px}
+.pending{background:var(--card);border:2px dashed var(--line);border-radius:14px;padding:18px;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);margin:10px 0 0}
+.bar{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+.bin{max-width:1000px;margin:0 auto;padding:10px 18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#sum{flex:1 1 240px;font-size:14px;color:var(--mute)}
+button{font:700 16px "Noto Sans KR",sans-serif;background:var(--amb);color:#1b1208;border:0;border-radius:12px;min-height:46px;padding:0 20px;cursor:pointer}
+button:focus-visible,label.opt:focus-within{outline:3px solid var(--amb);outline-offset:2px}
+pre{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font:14px/1.6 "Noto Sans KR",sans-serif;margin:14px 0 0}
+</style>
+</head>
+<body>
+<header><div class="hin">
+<h1>릴스 소리, 직접 듣고 골라주세요</h1>
+<p>헤르츠 연말 싱글파티 릴스에 들어갈 목소리·배경음악·효과음 후보예요. 하나씩 들어보고 마음에 드는 걸 체크한 뒤, 맨 아래 <b>선택 결과 복사</b>를 눌러 카톡으로 보내주시면 그대로 반영할게요.</p>
+<nav class="steps" id="steps"></nav>
+</div></header>
+<main id="main"></main>
+<div class="bar"><div class="bin"><div id="sum">아직 고른 항목이 없어요.</div><button id="copy" type="button">선택 결과 복사</button></div></div>
+<script>
+{
+const S=[
+ {id:'nar',t:'① 내레이션 목소리',s:'영상 전체를 이끄는 여자 목소리예요. 같은 세 문장을 목소리만 바꿔 녹음했어요.',items:[]},
+ {id:'phone',t:'② 통화 장면 여자 목소리',s:'8~12초, 전화로 "어? 나 31일에 시간 되는데!!" 하는 여자 목소리예요.',items:[],note:'지금 목소리가 아닌 걸 고르시면 입 모양을 다시 맞추느라 하루 정도 더 걸릴 수 있어요.'},
+ {id:'bgm',t:'③ 배경음악',s:'영상 길이(34초)에 맞춰 만든 곡이에요. 장면이 바뀌는 순간마다 음악도 같이 터져요.',items:[
+  {k:'현재 버전',d:'통통 튀는 파티 하우스. 지금 영상에 들어간 곡',f:'bgm_music2.mp3',now:1},
+  {k:'에픽',d:'지금 곡에 금관·합창·북소리를 얹어 훨씬 크고 웅장하게',f:'bgm_music_epic.mp3'},
+  {k:'영화 예고편',d:'북소리와 합창으로 묵직하게 시작해서 카운트다운 뒤 크게 폭발',f:'bgm_music_trailer.mp3'},
+  {k:'페스티벌 EDM',d:'더 세고 두꺼운 비트, 클럽 메인 무대 느낌',f:'bgm_music_bigroom.mp3'}]},
+ {id:'open',t:'④ 첫 장면 병 따는 소리 (1초)',s:'샴페인 병을 따는 순간 소리예요.',items:[
+  {k:'병따개 딸깍 + 치익',d:'뚜껑 따는 금속 소리 뒤 가스 빠지는 소리',f:'sfx_open_A.mp3'},
+  {k:'코르크 뻥',d:'샴페인 코르크가 뻥 하고 빠지는 소리',f:'sfx_open_B.mp3'},
+  {k:'시원한 칙!',d:'짧고 시원하게 칙',f:'sfx_open_C.mp3'}]},
+ {id:'burst',t:'⑤ 병 딴 뒤 팍 터지는 소리',s:'맥주 광고처럼 시원하게 터지는 순간이에요.',items:[
+  {k:'휙 → 팍!',d:'빨려 들어가는 소리 뒤 크게 팍',f:'sfx_burst_A.mp3'},
+  {k:'탄산 파샥',d:'밝고 시원한 탄산 폭발',f:'sfx_burst_B.mp3'},
+  {k:'시네마틱 쾅 + 반짝',d:'묵직하게 쾅, 끝에 반짝이는 소리',f:'sfx_burst_C.mp3'}]},
+ {id:'pour',t:'⑥ 22초 잔에 따르는 소리',s:'"POP IT LIKE IT\'S 2027" 장면에서 샴페인을 잔에 따르는 소리예요.',items:[
+  {k:'쪼르륵',d:'잔이 차오르며 소리가 올라가는 느낌',f:'sfx_pour_A.mp3'},
+  {k:'콸콸',d:'병째 꿀렁꿀렁 따르는 소리',f:'sfx_pour_B.mp3'},
+  {k:'따르고 거품 치이익',d:'따른 뒤 탄산 거품 소리를 강조',f:'sfx_pour_C.mp3'}]}
+];
+S[0].items=[
+ {k:'내레이션 1 · Gacrux',d:'가장 낮은 톤. 차분하고 살짝 허스키',f:'nar_Gacrux.mp3'},
+ {k:'내레이션 2 · Vindemiatrix',d:'낮은 편, 부드러운 언니 느낌',f:'nar_Vindemiatrix.mp3'},
+ {k:'내레이션 3 · Erinome',d:'낮은 편, 담백한 톤',f:'nar_Erinome.mp3'},
+ {k:'내레이션 4 · Kore',d:'중간 톤, 또렷한 목소리',f:'nar_Kore.mp3'},
+ {k:'내레이션 5 · Laomedeia',d:'중간 톤. 지금 영상 목소리',f:'nar_Laomedeia.mp3',now:1},
+ {k:'내레이션 6 · Sulafat',d:'조금 높은 편, 밝은 톤',f:'nar_Sulafat.mp3'}];
+S[1].items=[
+ {k:'통화 1 · Kore',d:'가장 낮은 톤',f:'phone_Kore.mp3'},
+ {k:'통화 2 · Gacrux',d:'낮고 차분한 톤',f:'phone_Gacrux.mp3'},
+ {k:'통화 3 · Sulafat',d:'낮은 편',f:'phone_Sulafat.mp3'},
+ {k:'통화 4 · Erinome',d:'중간 톤',f:'phone_Erinome.mp3'},
+ {k:'통화 5 · Vindemiatrix',d:'조금 높은 편',f:'phone_Vindemiatrix.mp3'},
+ {k:'통화 6 · Autonoe',d:'가장 높은 톤. 지금 영상 목소리',f:'phone_Autonoe.mp3',now:1}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let saved={};try{saved=JSON.parse(localStorage.getItem('hz-pick')||'{}')}catch(e){}
+document.getElementById('main').innerHTML=S.map(g=>`<section id="${g.id}"><h2>${g.t}</h2><p class="sub">${g.s}</p>${g.items.length?`<div class="grid">${g.items.map((o,i)=>`<label class="opt"><div class="top"><input type="radio" name="${g.id}" value="${esc(o.k)}" ${saved[g.id]===o.k?'checked':''}><div><div class="nm">${esc(o.k)}${o.now?'<span class="tag">지금 영상</span>':''}</div><div class="ds">${esc(o.d)}</div></div></div><audio controls preload="none" src="a/${esc(o.f)}"></audio></label>`).join('')}</div>`:`<div class="pending">목소리 샘플을 녹음하고 있어요. 곧 여기에 올라와요.</div>`}${g.note?`<p class="note">${g.note}</p>`:''}</section>`).join('')+`<section><h2>선택 결과</h2><p class="sub">아래 내용이 복사돼요. 카톡에 붙여넣어 보내주세요.</p><pre id="out"></pre></section>`;
+const steps=document.getElementById('steps');
+function upd(){
+ const pick={};S.forEach(g=>{const c=document.querySelector(`input[name="${g.id}"]:checked`);if(c)pick[g.id]=c.value});
+ try{localStorage.setItem('hz-pick',JSON.stringify(pick))}catch(e){}
+ steps.innerHTML=S.map(g=>`<a href="#${g.id}" class="${pick[g.id]?'done':''}">${g.t.slice(2)}</a>`).join('');
+ const n=Object.keys(pick).length;
+ document.getElementById('sum').textContent=n?`${n}/${S.length}개 골랐어요`:'아직 고른 항목이 없어요.';
+ document.getElementById('out').textContent='[헤르츠 릴스 소리 선택]\n'+S.map(g=>`${g.t.slice(2)}: ${pick[g.id]||'(미선택)'}`).join('\n');
+}
+document.addEventListener('change',upd);
+document.addEventListener('play',e=>{document.querySelectorAll('audio').forEach(a=>{if(a!==e.target)a.pause()})},true);
+const btn=document.getElementById('copy');
+btn.addEventListener('click',async()=>{const t=document.getElementById('out').textContent;try{await navigator.clipboard.writeText(t);btn.textContent='복사했어요!'}catch(e){btn.textContent='아래 결과를 길게 눌러 복사해 주세요';document.getElementById('out').scrollIntoView({behavior:'smooth'})}setTimeout(()=>btn.textContent='선택 결과 복사',2500)});
+upd();
+}
+</script>
+</body>
+</html>
