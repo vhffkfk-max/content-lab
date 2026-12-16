@@ -5,8 +5,9 @@
 
 - 블로그: 네이버 공개 RSS(5분마다) → 본문 + 차트 사진. 사진은 용량으로 가림 (150KB 미만이 차트, 그 위는 사진·기사 캡처라 뺌)
 - 인스타: 로그인 없는 공개 프로필 화면(15분마다) → 새 글의 캡션. 경제와 상관없는 글·블로그와 겹치는 글은 Claude 가 건너뜀
-- 채널에 직접 올리지 않는다. 봇으로 대표에게 보내고 사이트(텔레그램 › 말희아빠)에 띄우면 대표가 확인 후 복사해 올림
-- 새 글을 찾으면 PC 팝업(malhee_popup.py)을 바로 띄움. '확인했어요'를 누를 때까지 안 꺼지고, 30분마다 봇으로도 다시 알림 (글당 4번까지)
+- 12/16 대표: 블로그 글 바레이션은 팝업 없이 채널 '차트보는 말희아빠'에 바로 올림 (대표 텔레그램 계정 = 채널 주인).
+  채널에 못 올리면 봇으로 대표에게 보내 손으로 올리게 함 (같은 글 두 번 안 올라가게 다시 시도는 안 함)
+- 12/16 대표: 인스타 글은 팝업도 채널도 안 함 → 인스타는 읽지 않음 (INSTA=False). PC 팝업(malhee_popup.py)도 안 띄움
 - 처음 실행 때는 지금까지 올라온 글을 '본 글'로만 표시 (밀린 글을 한꺼번에 쓰지 않음)
 → output/site/malhee_var.json (최근 40개) / 본 글 기록: ~/.content-lab-ai/malhee_state.json
 """
@@ -48,6 +49,31 @@ BODY_CHARS = 8000
 REMIND_MIN, REMIND_MAX, QUIET_UNTIL = 30, 4, 7   # 확인 안 한 글 봇 재알림: 30분마다, 글당 4번, 밤 12시~아침 7시는 쉼
 LINK_LEAD = ""   # 11/17부터 링크는 글 끝 '원문 →' 한 줄로 합침 (메시지 1개)
 DISCLAIMER = "※ 정보 제공용, 투자 권유 아님"   # 지켜야 하는 규칙: 모든 요약 맨 끝 한 줄
+CHANNEL = -1003746144429   # 텔레그램 채널 '차트보는 말희아빠'
+TG_SESSION = Path(os.environ.get("MALHEE_TG_SESSION") or Path.home() / "Desktop" / "솔개" / "insta-research" / "data" / "tg_malhee_channel")
+INSTA, POPUP = False, False   # 12/16 대표: 인스타는 안 함, 팝업 안 띄움
+
+
+def post_channel(text):
+    """채널에 대표 계정으로 바로 올림 (제목 줄만 굵게). 올린 글 번호, 못 올리면 0."""
+    import asyncio
+    from telethon import TelegramClient
+
+    async def go():
+        c = TelegramClient(str(TG_SESSION), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"])
+        await c.connect()
+        try:
+            if not await c.is_user_authorized():
+                raise RuntimeError("텔레그램 로그인이 풀려 있어요")
+            m = await c.send_message(CHANNEL, as_html(text), parse_mode="html", link_preview=False)
+            return m.id
+        finally:
+            await c.disconnect()
+    try:
+        return asyncio.run(go())
+    except Exception as e:
+        print(f"⚠️ 채널에 못 올림: {e}"[:300])
+        return 0
 
 
 def with_link(text, item):
@@ -219,8 +245,8 @@ def remind(rows, state):
         save_pending(rows)
 
 
-def process(item, do_send):
-    """글 하나를 씀. 건너뛴 글은 None."""
+def process(item, do_send, to_channel=False):
+    """글 하나를 씀. 건너뛴 글은 None. to_channel 이면 채널에 바로 올리고, 못 올리면 봇으로."""
     urls, folder = [], tempfile.TemporaryDirectory()
     with folder:
         if item["source"] == "블로그":
@@ -243,11 +269,17 @@ def process(item, do_send):
         print(f"--- {item['source']} {item['url']} · 글자 {len(v.text)} · 차트 {len(charts)}장\n{v.title}\n\n{v.text}\n\n확인: {v.check}")
         link_lead = ""
         mark(item["key"], status="완료", title=v.title, text=v.text, check=v.check, link_lead=link_lead)   # 봇이 실패해도 팝업엔 글이 뜨게 먼저
-        if do_send and not deliver(item, v, charts):
+        posted = 0
+        if to_channel and item["source"] == "블로그":
+            posted = post_channel(v.text)
+            print(f"📢 채널에 올림 (글 {posted})" if posted else "⚠️ 채널 실패 → 봇으로 보냄")
+            if not posted:
+                deliver(item, v, charts)   # 다시 시도하면 두 번 올라갈 수 있어 봇으로 넘기고 끝
+        elif do_send and not deliver(item, v, charts):
             raise ValueError("봇으로 못 보냈어요")
         return {"key": item["key"], "source": item["source"], "url": item["url"], "title": v.title, "time": f"{item['at']:%m/%d %H:%M}",
                 "made": datetime.now(KST).isoformat(timespec="seconds"), "text": v.text, "check": v.check,
-                "link_lead": link_lead}
+                "link_lead": link_lead, "posted": posted}
 
 
 def test_item(url):
@@ -280,7 +312,7 @@ def main():
         items += blog_items()
     except (requests.RequestException, ValueError) as e:
         print(f"⚠️ 블로그 RSS 실패: {e}"[:200])
-    if time.time() - state["ig_at"] >= (IG_EVERY_MIN - 1) * 60:
+    if INSTA and time.time() - state["ig_at"] >= (IG_EVERY_MIN - 1) * 60:
         state["ig_at"] = time.time()
         try:
             items += insta_items()
@@ -306,13 +338,13 @@ def main():
     have = {r["key"] for r in known}
     added = [{"key": i["key"], "source": i["source"], "url": i["url"], "title": i["title"], "time": f"{i['at']:%m/%d %H:%M}", "status": "쓰는 중", "found": time.time()}
              for i in fresh if i["key"] not in have]
-    if added:
+    if added and POPUP:
         save_pending(known + added)
         show_popup()   # 글을 쓰기 전에 먼저 띄움
     made = 0
     for item in sorted((i for i in new if i["at"] >= cutoff), key=lambda i: i["at"])[:PER_RUN]:
         try:
-            row = process(item, True)
+            row = process(item, True, to_channel=True)
         except Exception as e:   # 하나가 실패해도 나머지는 계속, 다음 회차에 다시
             n = state["fails"].get(item["key"], 0) + 1
             state["fails"][item["key"]] = n
@@ -330,7 +362,7 @@ def main():
     left = [r for r in load(PENDING, []) if r["key"] not in done]
     if left or PENDING.exists():
         save_pending(left)
-    if left:   # PC를 다시 켰거나 창이 꺼졌어도 확인할 때까지 다시 뜸
+    if left and POPUP:   # PC를 다시 켰거나 창이 꺼졌어도 확인할 때까지 다시 뜸
         show_popup()
         remind(left, state)
     state["seen"] = list(seen)[-500:]
