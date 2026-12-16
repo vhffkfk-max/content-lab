@@ -18,13 +18,13 @@
   "topic": "빅테크",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
-  "title_idea": "[오늘] 빅테크에 무슨 일이? 1분 요약",
+  "title_idea": "숫자 하나로 보는 빅테크",
   "format": "릴스",
-  "hook": "속보·뉴스형",
+  "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
   "kr_avg": 3.17,
   "kr_n": 22,
-  "foreign_avg": 2.25,
+  "foreign_avg": 1.99,
   "foreign_n": 38
  },
  {
@@ -38,25 +38,11 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.2,
   "kr_n": 48,
-  "foreign_avg": 2.32,
-  "foreign_n": 114
+  "foreign_avg": 2.27,
+  "foreign_n": 112
  },
  {
   "rank": 4,
-  "topic": "AI·반도체",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
-  "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.68,
-  "kr_n": 342,
-  "foreign_avg": 2.11,
-  "foreign_n": 235
- },
- {
-  "rank": 5,
   "topic": "ETF·지수투자",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -66,25 +52,25 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.68,
   "kr_n": 28,
-  "foreign_avg": 1.77,
-  "foreign_n": 44
+  "foreign_avg": 1.81,
+  "foreign_n": 43
+ },
+ {
+  "rank": 5,
+  "topic": "AI·반도체",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.69,
+  "kr_n": 341,
+  "foreign_avg": 2.11,
+  "foreign_n": 235
  },
  {
   "rank": 6,
-  "topic": "금리·연준",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "높음",
-  "title_idea": "\"금리·연준, 이것만 알면 돼요\"",
-  "format": "단일 이미지",
-  "hook": "인용형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.74,
-  "kr_n": 30,
-  "foreign_avg": 2.09,
-  "foreign_n": 20
- },
- {
-  "rank": 7,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -94,8 +80,22 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.55,
   "kr_n": 2,
-  "foreign_avg": 1.81,
-  "foreign_n": 89
+  "foreign_avg": 1.83,
+  "foreign_n": 88
+ },
+ {
+  "rank": 7,
+  "topic": "금리·연준",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "\"금리·연준, 이것만 알면 돼요\"",
+  "format": "단일 이미지",
+  "hook": "인용형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.74,
+  "kr_n": 30,
+  "foreign_avg": 1.79,
+  "foreign_n": 18
  },
  {
   "rank": 8,
