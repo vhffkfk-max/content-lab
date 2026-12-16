@@ -79,6 +79,39 @@ def to_html(text):
 
 
 
+CHANNEL = -1003746144429   # 텔레그램 채널 '차트보는 말희아빠' (malhee_watch.py 와 같은 곳·같은 로그인)
+TG_SESSION = Path(os.environ.get("MALHEE_TG_SESSION") or Path.home() / "Desktop" / "솔개" / "insta-research" / "data" / "tg_malhee_channel")
+
+
+def post_channel(text):
+    """채널에 대표 계정으로 이미지+본문 한 말풍선. 올린 글 번호, 못 올리면 0 (같은 글 두 번 안 올라가게 다시 시도 안 함)."""
+    import asyncio
+    if not IMG.exists() or len(text.encode("utf-16-le")) // 2 > 1024:
+        print("⚠️ 이미지가 없거나 글이 1024자를 넘어 채널엔 안 올림")
+        return 0
+    try:
+        from telethon import TelegramClient
+    except ImportError:
+        print("⚠️ telethon 이 없는 곳이라 채널엔 안 올림")
+        return 0
+
+    async def go():
+        c = TelegramClient(str(TG_SESSION), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"])
+        await c.connect()
+        try:
+            if not await c.is_user_authorized():
+                raise RuntimeError("텔레그램 로그인이 풀려 있어요")
+            m = await c.send_file(CHANNEL, str(IMG), caption=to_html(text), parse_mode="html")
+            return m.id
+        finally:
+            await c.disconnect()
+    try:
+        return asyncio.run(go())
+    except Exception as e:
+        print(f"⚠️ 채널에 못 올림: {e}"[:300])
+        return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -126,23 +159,32 @@ def main():
             print(f"⚠️ 변환 결과를 받지 못했어요({r.stop_reason})")
             continue
         text = renumber(r.parsed_output.text.strip())
+        # 12/16 대표 요청: 채널 '차트보는 말희아빠'에 매일 바로 올림 (대표 계정, 이미지+본문 한 말풍선). 못 올리면 아래 봇 길로
+        posted = post_channel(text)
+        if posted:
+            notify.send(f"✅ 말희아빠 {s['kind']}시황을 채널에 올렸어요 (원문 {s['time']})\nhttps://t.me/c/{str(CHANNEL)[4:]}/{posted}\n\n확인할 것\n"
+                        + "\n".join(f"• {c}" for c in r.parsed_output.check) + f"\n\n원문: {s['link']}", silent=True)
+            print("📢 채널 게시 완료", posted)
         # 12/16 대표 요청: 이미지+본문을 한 말풍선으로 (사진 설명 한도 1024자 — 텔레그램은 UTF-16 단위로 셈)
-        one = IMG.exists() and len(text.encode("utf-16-le")) // 2 <= 1024 and (
+        one = not posted and IMG.exists() and len(text.encode("utf-16-le")) // 2 <= 1024 and (
             notify.send_photo(IMG, to_html(text), html=True) or notify.send_photo(IMG, text))
         if one:
             ok, how = True, "위 메시지를 '보낸 사람 숨기고 전달'로 소통방에 보내면 이미지+글이 한 번에 올라가요."
-        else:   # 길거나 실패하면 예전처럼 2통
+        elif not posted:   # 길거나 실패하면 예전처럼 2통
             if IMG.exists():
                 notify.send_photos([IMG])
             ok = notify.send(to_html(text), html=True) or notify.send(text)
             how = "위 이미지를 첨부하고 글을 길게 눌러 복사해 붙여넣으세요."
-        notify.send(f"☝️ 말희아빠 {s['kind']}시황 (원문 {s['time']}) — {how}\n\n올리기 전 확인\n"
-                    + "\n".join(f"• {c}" for c in r.parsed_output.check) + f"\n\n원문: {s['link']}", silent=True)
+        if posted:
+            ok = True
+        else:
+            notify.send(f"☝️ 말희아빠 {s['kind']}시황 (원문 {s['time']}) — {how}\n\n올리기 전 확인\n"
+                        + "\n".join(f"• {c}" for c in r.parsed_output.check) + f"\n\n원문: {s['link']}", silent=True)
         print("📨 핫코노미 봇 전송", "완료" if ok else "실패")
         done = [d for d in done if d["source_id"] != s["id"]]
         done.append({"source_id": s["id"], "kind": s["kind"], "source_time": s["time"], "source_link": s["link"],
                      "made_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                     "text": text, "check": r.parsed_output.check})
+                     "text": text, "check": r.parsed_output.check, "channel_msg": posted})
         print(f"✅ {s['kind']}시황 변환 ({s['time']}, 입력 {r.usage.input_tokens:,} / 출력 {r.usage.output_tokens:,} 토큰)")
     OUT.write_text(json.dumps(done[-KEEP:], ensure_ascii=False, indent=1), encoding="utf-8")
 
