@@ -22,9 +22,9 @@
   "format": "릴스",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 3.23,
-  "kr_n": 18,
-  "foreign_avg": 1.96,
+  "kr_avg": 3.12,
+  "kr_n": 19,
+  "foreign_avg": 1.97,
   "foreign_n": 39
  },
  {
@@ -36,9 +36,9 @@
   "format": "릴스",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.21,
-  "kr_n": 47,
-  "foreign_avg": 2.24,
+  "kr_avg": 1.24,
+  "kr_n": 46,
+  "foreign_avg": 2.25,
   "foreign_n": 110
  },
  {
@@ -50,9 +50,9 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.66,
-  "kr_n": 299,
-  "foreign_avg": 2.09,
+  "kr_avg": 1.65,
+  "kr_n": 293,
+  "foreign_avg": 2.1,
   "foreign_n": 227
  },
  {
@@ -64,27 +64,13 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.63,
-  "kr_n": 26,
+  "kr_avg": 0.65,
+  "kr_n": 25,
   "foreign_avg": 1.82,
   "foreign_n": 43
  },
  {
   "rank": 6,
-  "topic": "금리·연준",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "높음",
-  "title_idea": "\"금리·연준, 이것만 알면 돼요\"",
-  "format": "단일 이미지",
-  "hook": "인용형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.58,
-  "kr_n": 23,
-  "foreign_avg": 2.49,
-  "foreign_n": 12
- },
- {
-  "rank": 7,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -98,17 +84,31 @@
   "foreign_n": 91
  },
  {
-  "rank": 8,
-  "topic": "국내 대형주",
-  "kind": "국내 검증 주제",
+  "rank": 7,
+  "topic": "금리·연준",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 국내 대형주",
+  "title_idea": "\"금리·연준, 이것만 알면 돼요\"",
   "format": "단일 이미지",
-  "hook": "숫자 강조형",
+  "hook": "인용형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.61,
-  "kr_n": 77,
-  "foreign_avg": 0.38,
-  "foreign_n": 1
+  "kr_avg": 0.53,
+  "kr_n": 21,
+  "foreign_avg": 2.49,
+  "foreign_n": 12
+ },
+ {
+  "rank": 8,
+  "topic": "초보·투자마인드",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "초보·투자마인드, 한 줄 정리",
+  "format": "릴스",
+  "hook": "짧은 한 줄",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.78,
+  "kr_n": 39,
+  "foreign_avg": 1.26,
+  "foreign_n": 10
  }
 ]
