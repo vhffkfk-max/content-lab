@@ -7,10 +7,10 @@
   "title_idea": "\"알트코인, 이것만 알면 돼요\"",
   "format": "캐러셀(카드뉴스)",
   "hook": "인용형",
-  "slot": "오후(14~18시)",
+  "slot": "저녁(18~21시)",
   "kr_avg": 4.64,
   "kr_n": 1,
-  "foreign_avg": 2.69,
+  "foreign_avg": 2.67,
   "foreign_n": 22
  },
  {
@@ -21,7 +21,7 @@
   "title_idea": "숫자 하나로 보는 빅테크",
   "format": "릴스",
   "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
+  "slot": "저녁(18~21시)",
   "kr_avg": 3.12,
   "kr_n": 19,
   "foreign_avg": 1.97,
@@ -35,11 +35,11 @@
   "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
   "format": "릴스",
   "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.24,
-  "kr_n": 46,
-  "foreign_avg": 2.25,
-  "foreign_n": 110
+  "slot": "저녁(18~21시)",
+  "kr_avg": 1.26,
+  "kr_n": 45,
+  "foreign_avg": 2.27,
+  "foreign_n": 107
  },
  {
   "rank": 4,
@@ -49,11 +49,11 @@
   "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.65,
-  "kr_n": 293,
+  "slot": "저녁(18~21시)",
+  "kr_avg": 1.57,
+  "kr_n": 287,
   "foreign_avg": 2.1,
-  "foreign_n": 227
+  "foreign_n": 225
  },
  {
   "rank": 5,
@@ -63,11 +63,11 @@
   "title_idea": "[오늘] ETF·지수투자에 무슨 일이? 1분 요약",
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.65,
-  "kr_n": 25,
-  "foreign_avg": 1.82,
-  "foreign_n": 43
+  "slot": "저녁(18~21시)",
+  "kr_avg": 0.63,
+  "kr_n": 24,
+  "foreign_avg": 1.78,
+  "foreign_n": 44
  },
  {
   "rank": 6,
@@ -77,11 +77,11 @@
   "title_idea": "[오늘] 비트코인에 무슨 일이? 1분 요약",
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
-  "slot": "오후(14~18시)",
+  "slot": "저녁(18~21시)",
   "kr_avg": 0.19,
   "kr_n": 1,
-  "foreign_avg": 1.79,
-  "foreign_n": 91
+  "foreign_avg": 1.75,
+  "foreign_n": 92
  },
  {
   "rank": 7,
@@ -91,24 +91,24 @@
   "title_idea": "\"금리·연준, 이것만 알면 돼요\"",
   "format": "단일 이미지",
   "hook": "인용형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.53,
-  "kr_n": 21,
-  "foreign_avg": 2.49,
+  "slot": "저녁(18~21시)",
+  "kr_avg": 0.47,
+  "kr_n": 20,
+  "foreign_avg": 2.47,
   "foreign_n": 12
  },
  {
   "rank": 8,
-  "topic": "초보·투자마인드",
-  "kind": "국내·해외 모두 강세",
+  "topic": "국내 대형주",
+  "kind": "국내 검증 주제",
   "confidence": "높음",
-  "title_idea": "초보·투자마인드, 한 줄 정리",
-  "format": "릴스",
-  "hook": "짧은 한 줄",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.78,
-  "kr_n": 39,
-  "foreign_avg": 1.26,
-  "foreign_n": 10
+  "title_idea": "숫자 하나로 보는 국내 대형주",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "저녁(18~21시)",
+  "kr_avg": 1.61,
+  "kr_n": 75,
+  "foreign_avg": 0.37,
+  "foreign_n": 1
  }
 ]
