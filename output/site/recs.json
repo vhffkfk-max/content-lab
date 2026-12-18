@@ -22,10 +22,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.64,
-  "kr_n": 33,
-  "foreign_avg": 2.19,
-  "foreign_n": 102
+  "kr_avg": 1.6,
+  "kr_n": 34,
+  "foreign_avg": 2.14,
+  "foreign_n": 100
  },
  {
   "rank": 3,
@@ -38,8 +38,8 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 1.31,
   "kr_n": 237,
-  "foreign_avg": 1.89,
-  "foreign_n": 167
+  "foreign_avg": 1.88,
+  "foreign_n": 169
  },
  {
   "rank": 4,
@@ -66,7 +66,7 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 0.2,
   "kr_n": 1,
-  "foreign_avg": 1.73,
+  "foreign_avg": 1.74,
   "foreign_n": 89
  },
  {
@@ -74,14 +74,14 @@
   "topic": "ETF·지수투자",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
-  "title_idea": "[오늘] ETF·지수투자에 무슨 일이? 1분 요약",
+  "title_idea": "숫자 하나로 보는 ETF·지수투자",
   "format": "단일 이미지",
-  "hook": "속보·뉴스형",
+  "hook": "숫자 강조형",
   "slot": "새벽(0~6시)",
   "kr_avg": 0.63,
   "kr_n": 23,
-  "foreign_avg": 1.86,
-  "foreign_n": 40
+  "foreign_avg": 1.87,
+  "foreign_n": 39
  },
  {
   "rank": 7,
@@ -89,13 +89,13 @@
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
   "title_idea": "[오늘] 금리·연준에 무슨 일이? 1분 요약",
-  "format": "릴스",
+  "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 0.84,
+  "kr_avg": 0.85,
   "kr_n": 19,
-  "foreign_avg": 2.43,
-  "foreign_n": 13
+  "foreign_avg": 2.61,
+  "foreign_n": 12
  },
  {
   "rank": 8,
