@@ -8,27 +8,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.73,
+  "kr_avg": 1.74,
   "kr_n": 33,
-  "foreign_avg": 2.08,
-  "foreign_n": 86
+  "foreign_avg": 2.09,
+  "foreign_n": 84
  },
  {
   "rank": 2,
-  "topic": "AI·반도체",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": 1.36,
-  "kr_n": 206,
-  "foreign_avg": 1.86,
-  "foreign_n": 147
- },
- {
-  "rank": 3,
   "topic": "급락·변동성",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -38,8 +24,22 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 1.73,
   "kr_n": 21,
-  "foreign_avg": 3.0,
+  "foreign_avg": 3.01,
   "foreign_n": 16
+ },
+ {
+  "rank": 3,
+  "topic": "AI·반도체",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": 1.37,
+  "kr_n": 206,
+  "foreign_avg": 1.87,
+  "foreign_n": 141
  },
  {
   "rank": 4,
@@ -66,7 +66,7 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 2.1,
   "kr_n": 11,
-  "foreign_avg": 1.25,
+  "foreign_avg": 1.26,
   "foreign_n": 34
  },
  {
