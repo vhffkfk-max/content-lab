@@ -8,7 +8,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.72,
+  "kr_avg": 1.73,
   "kr_n": 33,
   "foreign_avg": 2.08,
   "foreign_n": 86
@@ -25,7 +25,7 @@
   "kr_avg": 1.36,
   "kr_n": 206,
   "foreign_avg": 1.86,
-  "foreign_n": 149
+  "foreign_n": 147
  },
  {
   "rank": 3,
@@ -57,20 +57,6 @@
  },
  {
   "rank": 5,
-  "topic": "ETF·지수투자",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "[오늘] ETF·지수투자에 무슨 일이? 1분 요약",
-  "format": "단일 이미지",
-  "hook": "속보·뉴스형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": 0.67,
-  "kr_n": 22,
-  "foreign_avg": 1.97,
-  "foreign_n": 38
- },
- {
-  "rank": 6,
   "topic": "빅테크",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -80,11 +66,11 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 2.1,
   "kr_n": 11,
-  "foreign_avg": 1.24,
+  "foreign_avg": 1.25,
   "foreign_n": 34
  },
  {
-  "rank": 7,
+  "rank": 6,
   "topic": "알트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -98,6 +84,20 @@
   "foreign_n": 24
  },
  {
+  "rank": 7,
+  "topic": "ETF·지수투자",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "[오늘] ETF·지수투자에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": 0.67,
+  "kr_n": 22,
+  "foreign_avg": 1.8,
+  "foreign_n": 37
+ },
+ {
   "rank": 8,
   "topic": "초보·투자마인드",
   "kind": "국내 검증 주제",
@@ -108,7 +108,7 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 1.96,
   "kr_n": 25,
-  "foreign_avg": 1.04,
-  "foreign_n": 10
+  "foreign_avg": 1.06,
+  "foreign_n": 9
  }
 ]
