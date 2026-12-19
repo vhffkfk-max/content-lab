@@ -1,12 +1,21 @@
 [
  {
   "geo": "KR",
+  "term": "정년",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "정년, 그때는 맞고 지금은 틀리다 [논설위원의 뉴스 요리]",
+  "news_link": "https://www.busan.com/view/busan/view.php?code=2026121610341002607"
+ },
+ {
+  "geo": "KR",
   "term": "부산 kcc 대 울산 현대모비스",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "[사진] 김승우, 허훈 머리 감싸게 한 3점슛",
-  "news_link": "https://biz.chosun.com/sports/sports_photo/2026/12/19/GUZGKMZQGY2TIMRXMU3DCOJUMI/"
+  "news_title": "[프로농구 부산전적] 현대모비스 96-80 KCC",
+  "news_link": "https://www.yna.co.kr/view/AKR20261219048200007"
  },
  {
   "geo": "KR",
@@ -28,26 +37,8 @@
  },
  {
   "geo": "KR",
-  "term": "칼 루이스",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "금메달 9개 딴 칼 루이스 “올림픽 상금 안 주는 건 한심하고 시대착오적”",
-  "news_link": "https://www.edaily.co.kr/News/Read?newsId=01918806645680160&mediaCodeNo=257"
- },
- {
-  "geo": "KR",
-  "term": "테라 노스",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "\"테라노스 사기 아녔다\" 엘리자베스 홈스, 유죄판결 취소 신청",
-  "news_link": "https://www.yna.co.kr/view/AKR20261219013100075"
- },
- {
-  "geo": "KR",
   "term": "두산 베어스",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "프로야구 두산, 프랜차이즈 정수빈과 재계약…4년 최대 44억원",
@@ -55,12 +46,12 @@
  },
  {
   "geo": "KR",
-  "term": "포로",
+  "term": "헌법재판소",
   "traffic": 200,
-  "topics": "정치·관세",
-  "econ": true,
-  "news_title": "젤렌스키, 트럼프 '우크라 종전 안 원해' 주장에 \"터무니없다\"",
-  "news_link": "https://www.yna.co.kr/view/AKR20261218033600009"
+  "topics": "",
+  "econ": false,
+  "news_title": "김상환 헌재소장, ‘무분별한 탄핵소추 방지책’ 묻는 고교생에 “답변할 수 없는 상황”",
+  "news_link": "https://www.khan.co.kr/article/202612191410001"
  },
  {
   "geo": "KR",
@@ -73,6 +64,15 @@
  },
  {
   "geo": "KR",
+  "term": "kbl",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "",
+  "news_link": ""
+ },
+ {
+  "geo": "KR",
   "term": "다크 웹",
   "traffic": 100,
   "topics": "",
@@ -82,21 +82,39 @@
  },
  {
   "geo": "KR",
-  "term": "이언주",
+  "term": "양산 도시철도",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "김민석 \"대표는 모든 일에 책임‥문제점 바로잡으란 요구 높아져\"",
-  "news_link": "https://imnews.imbc.com/news/2026/politics/article/10001617_36911.html"
+  "news_title": "양산시, 도시철도 개통 맞춰 사송신도시 시내버스 노선 개편",
+  "news_link": "https://www.yna.co.kr/view/AKR20261218100700052"
  },
  {
   "geo": "US",
-  "term": "chris hemsworth",
-  "traffic": 2000,
+  "term": "avengers secret wars release date",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Is Chris Hemsworth Returning as Thor in ‘Avengers: Secret Wars’?",
-  "news_link": "https://parade.com/movies/chris-hemsworth-thor-avengers-secret-wars-return"
+  "news_title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
+  "news_link": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start"
+ },
+ {
+  "geo": "US",
+  "term": "patrick stewart",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Before the superhero movie boom, Patrick Stewart made Professor X one of a kind",
+  "news_link": "https://www.cnn.com/2026/12/17/entertainment/patrick-stewart-professor-x-avengers-doomsday"
+ },
+ {
+  "geo": "US",
+  "term": "stark solutions doomsday",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "How SPOILER! Returns in AVENGERS: DOOMSDAY",
+  "news_link": "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/"
  },
  {
   "geo": "US",
@@ -109,24 +127,6 @@
  },
  {
   "geo": "US",
-  "term": "alia atreides",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
-  "news_link": "https://www.polygon.com/dune-3-alia-anya-taylor-joy-explainer/"
- },
- {
-  "geo": "US",
-  "term": "battleworld marvel",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Avengers: Secret Wars will be Marvel's biggest swing yet, and it's exactly what the MCU needs after Doomsday",
-  "news_link": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-marvels-biggest-190000045.html"
- },
- {
-  "geo": "US",
   "term": "christian bale",
   "traffic": 200,
   "topics": "",
@@ -136,47 +136,47 @@
  },
  {
   "geo": "US",
-  "term": "tesla model 3",
-  "traffic": 200,
-  "topics": "테슬라",
-  "econ": true,
-  "news_title": "Tesla redesigns Model Y and Model 3 product pages with new trim layouts",
-  "news_link": "https://www.teslarati.com/tesla-model-3-y-product-pages/"
- },
- {
-  "geo": "US",
-  "term": "tom hiddleston",
+  "term": "cillian murphy",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Tom Hiddleston on His 6-Week Bulk to Play Thor Before Losing Out to Chris Hemsworth: ‘I Relished It’",
-  "news_link": "https://www.menshealth.com/uk/building-muscle/a74741115/tom-hiddleston-thor-screen-test/"
+  "news_title": "'Avengers: Doomsday’ Reinforces a Major Doom Fan Theory With This Important Reveal",
+  "news_link": "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/"
  },
  {
   "geo": "US",
-  "term": "latveria",
-  "traffic": 100,
+  "term": "jake gyllenhaal",
+  "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Who Played Avengers: Doomsday's 3 Latverian Witches Finally Revealed",
-  "news_link": "https://screenrant.com/avengers-doomsday-three-latverian-witches-actors-confirmed/"
+  "news_title": "Prime Video's New '80s Action Movie Sequel Is Already the Streaming Event of 2027",
+  "news_link": "https://www.cbr.com/road-house-2-prime-video-streaming-event-2027/"
  },
  {
   "geo": "US",
-  "term": "trevor bauer",
-  "traffic": 100,
+  "term": "kit connor",
+  "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "“My Glove Has Grime on It”: Trevor Bauer Blames Umpires After Ejection Over Suspected Foreign Substance",
-  "news_link": "https://sports.yahoo.com/mlb/articles/glove-grime-trevor-bauer-blames-034805141.html"
+  "news_title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
+  "news_link": "https://www.imdb.com/news/ni66159788/?ref_=int_nwr_5"
  },
  {
   "geo": "US",
-  "term": "will there be a dune part 4",
+  "term": "jump festa 2027",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Dune 3's Leto and Ghanima stars on the \"incredible\" prospect of making Children of Dune and God Emperor of Dune",
-  "news_link": "https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3s-leto-and-ghanima-stars-on-the-incredible-prospect-of-making-children-of-dune-and-god-emperor-of-dune/"
+  "news_title": "🔴LIVE Jump Festa 2027: All Announcements and Highlights",
+  "news_link": "https://animecorner.me/jump-festa-2027-all-announcements-and-highlights/"
+ },
+ {
+  "geo": "US",
+  "term": "ynw melly",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "Young Thug Shows Love To YNW Melly By Attending Pre-Trial Hearing",
+  "news_link": "https://www.hotnewhiphop.com/1018496-young-thug-ynw-melly-pre-trial-hearing"
  }
 ]
