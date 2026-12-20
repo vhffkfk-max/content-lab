@@ -8,13 +8,27 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.85,
+  "kr_avg": 1.91,
   "kr_n": 32,
   "foreign_avg": 2.13,
   "foreign_n": 76
  },
  {
   "rank": 2,
+  "topic": "AI·반도체",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": 1.28,
+  "kr_n": 162,
+  "foreign_avg": 1.81,
+  "foreign_n": 117
+ },
+ {
+  "rank": 3,
   "topic": "급락·변동성",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -28,20 +42,6 @@
   "foreign_n": 14
  },
  {
-  "rank": 3,
-  "topic": "AI·반도체",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": 1.27,
-  "kr_n": 162,
-  "foreign_avg": 1.79,
-  "foreign_n": 118
- },
- {
   "rank": 4,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
@@ -52,25 +52,11 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 0.2,
   "kr_n": 1,
-  "foreign_avg": 1.75,
+  "foreign_avg": 1.64,
   "foreign_n": 77
  },
  {
   "rank": 5,
-  "topic": "알트코인",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 알트코인",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": null,
-  "kr_n": 0,
-  "foreign_avg": 2.0,
-  "foreign_n": 24
- },
- {
-  "rank": 6,
   "topic": "ETF·지수투자",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -84,21 +70,21 @@
   "foreign_n": 34
  },
  {
-  "rank": 7,
-  "topic": "빅테크",
+  "rank": 6,
+  "topic": "알트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
-  "title_idea": "빅테크 투자할 때 절대 하면 안 되는 실수",
+  "title_idea": "숫자 하나로 보는 알트코인",
   "format": "캐러셀(카드뉴스)",
-  "hook": "경고·실수형",
+  "hook": "숫자 강조형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 0.86,
-  "kr_n": 8,
-  "foreign_avg": 1.27,
-  "foreign_n": 28
+  "kr_avg": null,
+  "kr_n": 0,
+  "foreign_avg": 1.67,
+  "foreign_n": 23
  },
  {
-  "rank": 8,
+  "rank": 7,
   "topic": "테슬라",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -108,7 +94,21 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 1.24,
   "kr_n": 10,
-  "foreign_avg": 1.96,
+  "foreign_avg": 1.97,
   "foreign_n": 5
+ },
+ {
+  "rank": 8,
+  "topic": "빅테크",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "빅테크 투자할 때 절대 하면 안 되는 실수",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "경고·실수형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": 0.86,
+  "kr_n": 8,
+  "foreign_avg": 1.25,
+  "foreign_n": 27
  }
 ]
