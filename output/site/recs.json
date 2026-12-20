@@ -10,8 +10,8 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 1.69,
   "kr_n": 33,
-  "foreign_avg": 2.11,
-  "foreign_n": 80
+  "foreign_avg": 2.04,
+  "foreign_n": 79
  },
  {
   "rank": 2,
@@ -37,40 +37,12 @@
   "hook": "속보·뉴스형",
   "slot": "새벽(0~6시)",
   "kr_avg": 1.38,
-  "kr_n": 189,
-  "foreign_avg": 1.83,
-  "foreign_n": 127
+  "kr_n": 190,
+  "foreign_avg": 1.82,
+  "foreign_n": 126
  },
  {
   "rank": 4,
-  "topic": "알트코인",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 알트코인",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": null,
-  "kr_n": 0,
-  "foreign_avg": 2.48,
-  "foreign_n": 24
- },
- {
-  "rank": 5,
-  "topic": "빅테크",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 빅테크",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": 2.1,
-  "kr_n": 11,
-  "foreign_avg": 1.32,
-  "foreign_n": 32
- },
- {
-  "rank": 6,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -84,6 +56,34 @@
   "foreign_n": 88
  },
  {
+  "rank": 5,
+  "topic": "알트코인",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 알트코인",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "숫자 강조형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": null,
+  "kr_n": 0,
+  "foreign_avg": 2.41,
+  "foreign_n": 25
+ },
+ {
+  "rank": 6,
+  "topic": "빅테크",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 빅테크",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "숫자 강조형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": 1.95,
+  "kr_n": 10,
+  "foreign_avg": 1.32,
+  "foreign_n": 32
+ },
+ {
   "rank": 7,
   "topic": "ETF·지수투자",
   "kind": "해외 선행 주제 (선점 기회)",
@@ -92,23 +92,23 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 0.69,
-  "kr_n": 21,
-  "foreign_avg": 1.6,
+  "kr_avg": 0.7,
+  "kr_n": 20,
+  "foreign_avg": 1.61,
   "foreign_n": 36
  },
  {
   "rank": 8,
-  "topic": "테슬라",
-  "kind": "국내·해외 모두 강세",
+  "topic": "초보·투자마인드",
+  "kind": "국내 검증 주제",
   "confidence": "높음",
-  "title_idea": "테슬라 투자할 때 절대 하면 안 되는 실수",
-  "format": "단일 이미지",
-  "hook": "경고·실수형",
+  "title_idea": "초보·투자마인드, 한 줄 정리",
+  "format": "릴스",
+  "hook": "짧은 한 줄",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.39,
-  "kr_n": 9,
-  "foreign_avg": 2.19,
-  "foreign_n": 7
+  "kr_avg": 1.71,
+  "kr_n": 23,
+  "foreign_avg": 0.85,
+  "foreign_n": 9
  }
 ]
