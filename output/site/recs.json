@@ -10,7 +10,7 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 1.69,
   "kr_n": 33,
-  "foreign_avg": 2.12,
+  "foreign_avg": 2.11,
   "foreign_n": 80
  },
  {
@@ -22,9 +22,9 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "질문형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.73,
+  "kr_avg": 1.74,
   "kr_n": 21,
-  "foreign_avg": 3.19,
+  "foreign_avg": 3.18,
   "foreign_n": 15
  },
  {
@@ -36,27 +36,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.35,
-  "kr_n": 199,
-  "foreign_avg": 1.82,
-  "foreign_n": 129
+  "kr_avg": 1.38,
+  "kr_n": 189,
+  "foreign_avg": 1.83,
+  "foreign_n": 127
  },
  {
   "rank": 4,
-  "topic": "빅테크",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 빅테크",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": 2.1,
-  "kr_n": 11,
-  "foreign_avg": 1.28,
-  "foreign_n": 34
- },
- {
-  "rank": 5,
   "topic": "알트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -68,6 +54,20 @@
   "kr_n": 0,
   "foreign_avg": 2.48,
   "foreign_n": 24
+ },
+ {
+  "rank": 5,
+  "topic": "빅테크",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 빅테크",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "숫자 강조형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": 2.1,
+  "kr_n": 11,
+  "foreign_avg": 1.32,
+  "foreign_n": 32
  },
  {
   "rank": 6,
@@ -106,8 +106,8 @@
   "format": "단일 이미지",
   "hook": "경고·실수형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.32,
-  "kr_n": 10,
+  "kr_avg": 1.39,
+  "kr_n": 9,
   "foreign_avg": 2.19,
   "foreign_n": 7
  }
