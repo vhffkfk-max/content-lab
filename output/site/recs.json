@@ -10,7 +10,7 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 2.1,
   "kr_n": 34,
-  "foreign_avg": 1.84,
+  "foreign_avg": 1.85,
   "foreign_n": 63
  },
  {
@@ -29,20 +29,6 @@
  },
  {
   "rank": 3,
-  "topic": "AI·반도체",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": 1.27,
-  "kr_n": 161,
-  "foreign_avg": 1.43,
-  "foreign_n": 105
- },
- {
-  "rank": 4,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -56,7 +42,7 @@
   "foreign_n": 71
  },
  {
-  "rank": 5,
+  "rank": 4,
   "topic": "알트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -70,7 +56,7 @@
   "foreign_n": 21
  },
  {
-  "rank": 6,
+  "rank": 5,
   "topic": "ETF·지수투자",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -78,13 +64,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 0.71,
-  "kr_n": 17,
+  "kr_avg": 0.73,
+  "kr_n": 15,
   "foreign_avg": 1.26,
   "foreign_n": 32
  },
  {
-  "rank": 7,
+  "rank": 6,
   "topic": "테슬라",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "보통",
@@ -98,7 +84,7 @@
   "foreign_n": 5
  },
  {
-  "rank": 8,
+  "rank": 7,
   "topic": "실적발표",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -108,7 +94,21 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 1.33,
   "kr_n": 16,
-  "foreign_avg": 0.63,
-  "foreign_n": 6
+  "foreign_avg": 0.58,
+  "foreign_n": 7
+ },
+ {
+  "rank": 8,
+  "topic": "배당",
+  "kind": "국내 검증 주제",
+  "confidence": "보통",
+  "title_idea": "배당, 지금 꼭 알아야 할 것은?",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "질문형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": 1.29,
+  "kr_n": 12,
+  "foreign_avg": 0.38,
+  "foreign_n": 2
  }
 ]
