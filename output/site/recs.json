@@ -1,20 +1,6 @@
 [
  {
   "rank": 1,
-  "topic": "정치·관세",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": 2.1,
-  "kr_n": 34,
-  "foreign_avg": 1.82,
-  "foreign_n": 64
- },
- {
-  "rank": 2,
   "topic": "급락·변동성",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -28,6 +14,20 @@
   "foreign_n": 4
  },
  {
+  "rank": 2,
+  "topic": "정치·관세",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": 2.05,
+  "kr_n": 35,
+  "foreign_avg": 1.79,
+  "foreign_n": 63
+ },
+ {
   "rank": 3,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
@@ -38,7 +38,7 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 0.22,
   "kr_n": 1,
-  "foreign_avg": 1.55,
+  "foreign_avg": 1.57,
   "foreign_n": 71
  },
  {
@@ -64,9 +64,9 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 0.73,
-  "kr_n": 14,
-  "foreign_avg": 1.26,
+  "kr_avg": 0.67,
+  "kr_n": 16,
+  "foreign_avg": 1.27,
   "foreign_n": 32
  },
  {
@@ -80,7 +80,7 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 0.7,
   "kr_n": 10,
-  "foreign_avg": 1.77,
+  "foreign_avg": 1.76,
   "foreign_n": 5
  },
  {
@@ -92,23 +92,23 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.33,
-  "kr_n": 16,
+  "kr_avg": 1.22,
+  "kr_n": 17,
   "foreign_avg": 0.58,
   "foreign_n": 7
  },
  {
   "rank": 8,
-  "topic": "물가·경기",
+  "topic": "배당",
   "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 물가·경기",
+  "confidence": "보통",
+  "title_idea": "배당, 지금 꼭 알아야 할 것은?",
   "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
+  "hook": "질문형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.22,
+  "kr_avg": 1.29,
   "kr_n": 12,
-  "foreign_avg": 0.64,
-  "foreign_n": 15
+  "foreign_avg": 0.38,
+  "foreign_n": 2
  }
 ]
