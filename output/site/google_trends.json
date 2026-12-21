@@ -20,7 +20,7 @@
  {
   "geo": "KR",
   "term": "핵연료",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "",
   "econ": false,
   "news_title": "‘통상에 안보 엮기’ 더 노골화…전작권·핵잠 등 협상 ‘불투명’",
@@ -28,12 +28,21 @@
  },
  {
   "geo": "KR",
+  "term": "권력 남용",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "與 \"계엄 때 회의록 내라\"... 법원행정처장 \"직권남용\"",
+  "news_link": "https://www.chosun.com/politics/assembly/2026/12/21/IYKCMLCA5NE2FDCAZ2FGBMSFXU/"
+ },
+ {
+  "geo": "KR",
   "term": "이더 리움",
   "traffic": 500,
   "topics": "알트코인",
   "econ": true,
-  "news_title": "이더리움(ETH), 하루 소각량 15개로 92% 급감…신규 발행 0.5%만 상쇄",
-  "news_link": "https://www.jemin.com/news/articleView.html?idxno=853914"
+  "news_title": "[코인뉴스] 이더리움, 지갑 이사 없이 양자 위협 막을까",
+  "news_link": "https://www.dailian.co.kr/news/view/1729669/%EC%BD%94%EC%9D%B8%EB%89%B4%EC%8A%A4-%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80-%EC%A7%80%EA%B0%91-%EC%9D%B4%EC%82%AC-%EC%97%86%EC%9D%B4-%EC%96%91-2026"
  },
  {
   "geo": "KR",
@@ -41,8 +50,8 @@
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "남동발전, 국내 최대 해남 태양광에 5819억원 PF 조달",
-  "news_link": "https://www.electimes.com/news/articleView.html?idxno=376327"
+  "news_title": "주목받는 ’충남공유지 태양광발전’… 李대통령, 충남지사에 응원문자",
+  "news_link": "https://www.yonhapnewstv.co.kr/news/AKR20261221163635rXv"
  },
  {
   "geo": "KR",
@@ -81,15 +90,6 @@
   "news_link": "https://www.hankyung.com/article/202612212737i"
  },
  {
-  "geo": "KR",
-  "term": "냉장고를 부탁해",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연",
-  "news_link": "https://www.yna.co.kr/view/AKR20261221069300005"
- },
- {
   "geo": "US",
   "term": "openai agents",
   "traffic": 2000,
@@ -97,15 +97,6 @@
   "econ": true,
   "news_title": "OpenAI says it cut off an experimental AI model after agents held virtual wedding",
   "news_link": "https://www.cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk"
- },
- {
-  "geo": "US",
-  "term": "doomsday explained",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Theater Re-Creates Avengers Doomsday Post-Credits Amid Disney Backlash",
-  "news_link": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/"
  },
  {
   "geo": "US",
@@ -119,7 +110,7 @@
  {
   "geo": "US",
   "term": "fresno weather",
-  "traffic": 500,
+  "traffic": 200,
   "topics": "",
   "econ": false,
   "news_title": "Tule fog returns for another week. Here’s where to expect it in the Central Valley",
@@ -127,12 +118,12 @@
  },
  {
   "geo": "US",
-  "term": "is thor really dead in doomsday",
+  "term": "nvidia stock unusual market trend",
   "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Who dies in 'Avengers: Doomsday'? All the major character deaths explained.",
-  "news_link": "https://www.yahoo.com/entertainment/movies/article/who-dies-in-avengers-doomsday-all-the-major-character-deaths-explained-083559403.html"
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
+  "news_link": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-on-track-to-do-something-it-has-never-done-in-its-27-year-history/"
  },
  {
   "geo": "US",
@@ -154,12 +145,21 @@
  },
  {
   "geo": "US",
-  "term": "daredevil",
+  "term": "galactus",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Daredevil #10 Preview: Matt Murdock Has a Lot to Deny",
-  "news_link": "https://bleedingcool.com/comics/daredevil-10-preview-matt-murdock-has-a-lot-to-deny/"
+  "news_title": "Marvel Just Gave Galactus' Boss His Own Silver Surfer",
+  "news_link": "https://screenrant.com/living-tribunal-adjudicator-herald-marvel-lore/"
+ },
+ {
+  "geo": "US",
+  "term": "is thor really dead in doomsday",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "Who dies in 'Avengers: Doomsday'? All the major character deaths explained.",
+  "news_link": "https://www.yahoo.com/entertainment/movies/article/who-dies-in-avengers-doomsday-all-the-major-character-deaths-explained-083559403.html"
  },
  {
   "geo": "US",
@@ -172,11 +172,11 @@
  },
  {
   "geo": "US",
-  "term": "sf weather",
+  "term": "ms marvel",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "San Francisco Zoolights canceled Sunday due to weather",
-  "news_link": "https://www.kron4.com/weather/san-francisco-zoolights-canceled-sunday-due-to-weather/"
+  "news_title": "'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup",
+  "news_link": "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani"
  }
 ]
