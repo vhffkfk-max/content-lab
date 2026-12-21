@@ -1,24 +1,6 @@
 [
  {
   "geo": "KR",
-  "term": "뉴스",
-  "traffic": 10000,
-  "topics": "",
-  "econ": false,
-  "news_title": "오프닝",
-  "news_link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743575"
- },
- {
-  "geo": "KR",
-  "term": "롯데 자이언츠",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "롯데 도대체 왜 조용한가 → 발상을 뒤집은 새 수뇌부, 딱 1년만 더 기다려볼까",
-  "news_link": "https://www.chosun.com/sports/baseball/2026/12/21/HE2DMMJWGNSGKMLBG5RWKNLDMU/"
- },
- {
-  "geo": "KR",
   "term": "옌스 카스트로프",
   "traffic": 2000,
   "topics": "",
@@ -28,12 +10,12 @@
  },
  {
   "geo": "KR",
-  "term": "권소현",
+  "term": "적금",
   "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "포미닛 권소현 \"번 돈은 다 부모님이, 버겁다\" 고백…母는 눈물",
-  "news_link": "https://www.mt.co.kr/entertainment/2026/12/20/2026122019231362777"
+  "topics": "금리·연준",
+  "econ": true,
+  "news_title": "정기적금 이자가 ‘최고 연 7%’?…‘최고금리’에 혹하지 마세요",
+  "news_link": "https://www.khan.co.kr/article/202612210600081"
  },
  {
   "geo": "KR",
@@ -46,21 +28,12 @@
  },
  {
   "geo": "KR",
-  "term": "자영업",
-  "traffic": 500,
+  "term": "광주시",
+  "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "\"퇴직금 들고 뛰어들었다 빚만 남아\"…5060 자영업 줄줄이 폐업하는 이유",
-  "news_link": "https://www.newsis.com/view/NISX20261214_0003907200"
- },
- {
-  "geo": "KR",
-  "term": "적금",
-  "traffic": 500,
-  "topics": "금리·연준",
-  "econ": true,
-  "news_title": "정기적금 이자가 ‘최고 연 7%’?…‘최고금리’에 혹하지 마세요",
-  "news_link": "https://www.khan.co.kr/article/202612210600081"
+  "news_title": "전남광주, 민선 9기 첫 해 3조7천936억원 투자협약",
+  "news_link": "https://www.yna.co.kr/view/AKR20261221027300054"
  },
  {
   "geo": "KR",
@@ -73,12 +46,30 @@
  },
  {
   "geo": "KR",
+  "term": "청원경찰",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "세아이 엄마, 정부대전청사 첫 여성 청원경찰 대장 됐다",
+  "news_link": "https://www.donga.com/news/People/article/all/20261220/135235038/2"
+ },
+ {
+  "geo": "KR",
   "term": "한국마사회",
   "traffic": 200,
   "topics": "",
   "econ": false,
   "news_title": "한국마사회, 대학생과 함께 겨울방학 아동돌봄 지원 나서",
   "news_link": "https://www.kyeonggi.com/article/20261220580230"
+ },
+ {
+  "geo": "KR",
+  "term": "klasemen deportivo vs real madrid",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "",
+  "news_link": ""
  },
  {
   "geo": "KR",
@@ -90,93 +81,102 @@
   "news_link": "https://www.koreadaily.com/article/20261218152148824"
  },
  {
-  "geo": "US",
-  "term": "raiders",
-  "traffic": 100000,
+  "geo": "KR",
+  "term": "영주시장",
+  "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "How to watch, listen to and livestream Raiders vs. Broncos",
-  "news_link": "https://www.raiders.com/news/how-to-watch-listen-to-and-livestream-raiders-vs-broncos-nfl-week-15-2026"
+  "news_title": "",
+  "news_link": ""
  },
  {
   "geo": "US",
-  "term": "harry potter movies",
+  "term": "cardinals standings nfl",
+  "traffic": 200000,
+  "topics": "",
+  "econ": false,
+  "news_title": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+  "news_link": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
+ },
+ {
+  "geo": "US",
+  "term": "warriors vs bucks",
   "traffic": 5000,
   "topics": "",
   "econ": false,
-  "news_title": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
-  "news_link": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377"
+  "news_title": "Bucks try to snap six-game losing streak vs. Warriors",
+  "news_link": "https://sports.yahoo.com/nba/articles/bucks-try-snap-six-game-235436436.html"
  },
  {
   "geo": "US",
-  "term": "breece hall",
+  "term": "jerry jones",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Fernando Mendoza or Breece Hall",
-  "news_link": "https://www.fantasysp.com/start/nfl/882856/fernando-mendoza-or-breece-hall"
+  "news_title": "Why Stephen Jones believes Cowboys have the front office to fix their issues",
+  "news_link": "https://www.nfl.com/news/why-stephen-jones-believes-cowboys-have-the-front-office-to-fix-their-issues"
  },
  {
   "geo": "US",
-  "term": "municipal - xelajú mc",
+  "term": "jets standings nfl",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Mario Acevedo advierte a Xelajú MC: \"No conocemos la derrota en El Trébol\"",
-  "news_link": "https://espndeportes.espn.com/futbol/guatemala/nota/_/id/17660344/mario-acevedo-municipal-xelaju-final-apertura-2026"
+  "news_title": "Will Aaron Glenn's record overshadow Jets' recent progress, cost him his job?",
+  "news_link": "https://www.espn.com/nfl/story/_/id/50821272/new-york-jets-aaron-glenn-future"
  },
  {
   "geo": "US",
-  "term": "tori anderson",
+  "term": "illini basketball",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Who is Tori Anderson’s Husband? Meet the Hallmark Actress’ Longtime Love!",
-  "news_link": "https://www.justjared.com/2026/12/19/who-is-tori-andersons-husband-meet-the-hallmark-actress-longtime-love/"
+  "news_title": "Three Keys & a Pick: No. 1 Illinois vs. Missouri",
+  "news_link": "https://247sports.com/college/illinois/article/illinois-fighting-illini-basketball-three-keys-pick-missouri-braggin-rights-294629492/"
  },
  {
   "geo": "US",
-  "term": "courtland sutton",
+  "term": "kraken vs avalanche",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Kraken at Avalanche projected lineups",
+  "news_link": "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-preview-december-20-2026"
+ },
+ {
+  "geo": "US",
+  "term": "denver broncos game today",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Broncos WR Courtland Sutton has been listed as a potential surprise cut/trade candidate this offseason",
-  "news_link": "https://www.milehighreport.com/denver-broncos-news/196164/broncos-courtland-sutton-cut-trade-rumor-news"
+  "news_title": "Broncos announce inactive players for Week 15 game vs. Raiders",
+  "news_link": "https://www.denverbroncos.com/news/broncos-announce-inactive-players-for-week-15-game-vs-raiders"
  },
  {
   "geo": "US",
-  "term": "max klare",
+  "term": "detroit lions schedule",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Is rookie Max Klare ready for a breakout game?",
-  "news_link": "https://www.turfshowtimes.com/los-angeles-rams-discussion/157799/max-klare-rams-cowboys-prop-bets"
+  "news_title": "INACTIVES: Lions at Vikings",
+  "news_link": "https://www.detroitlions.com/news/inactives-lions-at-vikings-vaki-pacheco-miller"
  },
  {
   "geo": "US",
-  "term": "cj daniels",
-  "traffic": 200,
+  "term": "kirk cousins stats",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Carlos Washington Jr. or CJ Daniels: Who Should I Start in Week 15? Fantasy Football",
-  "news_link": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-carlos-washingtonjr-cj-daniels"
+  "news_title": "Lions at Vikings: How to watch, listen and follow",
+  "news_link": "https://www.detroitlions.com/news/lions-at-vikings-how-to-watch-listen-and-follow-2026"
  },
  {
   "geo": "US",
-  "term": "jim caviezel thriller dropped theaters",
-  "traffic": 200,
+  "term": "troy franklin",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Ghost Soldier Blu-ray",
-  "news_link": "https://www.blu-ray.com/news/?id=39480"
- },
- {
-  "geo": "US",
-  "term": "nebraska vs california",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "How to Watch Nebraska Women’s Basketball vs. California with Preview, Breakdown, TV Channel",
-  "news_link": "https://www.si.com/college/nebraska/basketball/how-to-watch-nebraska-women-s-basketball-vs-california-with-preview-breakdown-tv-channel-2026"
+  "news_title": "'He made the most important play of the game': WR Troy Franklin stays ready for opportunity, hauls in key catch to help earn win vs. Jets",
+  "news_link": "https://www.denverbroncos.com/news/he-made-the-most-important-play-of-the-game-wr-troy-franklin-stays-ready-for-opportunity-hauls-in-key-catch-to-help-earn-win-vs-jets"
  }
 ]
