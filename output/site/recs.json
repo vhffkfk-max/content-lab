@@ -29,20 +29,6 @@
  },
  {
   "rank": 3,
-  "topic": "AI·반도체",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": 1.29,
-  "kr_n": 164,
-  "foreign_avg": 1.44,
-  "foreign_n": 104
- },
- {
-  "rank": 4,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -54,6 +40,20 @@
   "kr_n": 1,
   "foreign_avg": 1.57,
   "foreign_n": 70
+ },
+ {
+  "rank": 4,
+  "topic": "AI·반도체",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": 1.26,
+  "kr_n": 162,
+  "foreign_avg": 1.44,
+  "foreign_n": 104
  },
  {
   "rank": 5,
@@ -78,7 +78,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 0.68,
+  "kr_avg": 0.71,
   "kr_n": 17,
   "foreign_avg": 1.23,
   "foreign_n": 33
@@ -94,21 +94,21 @@
   "slot": "새벽(0~6시)",
   "kr_avg": 0.76,
   "kr_n": 9,
-  "foreign_avg": 1.76,
+  "foreign_avg": 1.77,
   "foreign_n": 5
  },
  {
   "rank": 8,
-  "topic": "배당",
+  "topic": "실적발표",
   "kind": "국내 검증 주제",
-  "confidence": "보통",
-  "title_idea": "배당 투자할 때 절대 하면 안 되는 실수",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "경고·실수형",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 실적발표",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.61,
-  "kr_n": 12,
-  "foreign_avg": 0.38,
-  "foreign_n": 2
+  "kr_avg": 1.26,
+  "kr_n": 17,
+  "foreign_avg": 0.63,
+  "foreign_n": 6
  }
 ]
