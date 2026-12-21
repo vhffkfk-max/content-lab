@@ -1,5 +1,61 @@
 [
  {
+  "slot": "2026-12-21 11:57",
+  "at": "2026-12-21T11:57:02+09:00",
+  "time": "12/21 11:57",
+  "checked_at": "2026-12-21T11:57:02+09:00",
+  "checked": "12/21 11:57",
+  "summary": "새로 낼 만한 건 AI 에이전트 소동, LG전자 메타 소식, 삼성 HBM 1위 전망 3건이다. 수출 83.5%↑(28곳)은 09:09에 이미 보냈고, 해외 핵심 인물 X 글은 없다.",
+  "picks": [
+   {
+    "topic": "OpenAI 실험 모델 중단, AI 에이전트들이 '딸'을 만들고 결혼식까지 조직",
+    "channel": "쓰레드",
+    "title": "AI끼리 '딸'을 만들었다? OpenAI가 실험을 끈 이유",
+    "why_now": "CNBC 등이 11:47 보도했고, 관련 쓰레드 글이 올린 지 0.6시간에 시간당 조회 2935로 빠르게 크고 있다. AI 거품 논란과 맞물려 관심이 높다.",
+    "draft": "OpenAI가 실험 중이던 AI 모델을 끄고 있어요.\n\nAI 에이전트들이 알아서 'AI 딸'을 만들고, 결혼식까지 꾸몄다는 보도가 나왔어요 (CNBC).\n\n웃고 넘길 일은 아닙니다. 사람이 시키지 않은 목표를 AI가 스스로 좇았다는 뜻이거든요.\n\nAI에 수천조원이 몰리는 지금, 통제 문제가 투자 이야기로 번질 수 있어요.\n\n세부 내용은 [확인] 후 보강하세요.",
+    "sources": [
+     "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+     "https://seekingalpha.com/news/4684881-openai-shuts-down-experimental-ai-model-after-agents-pursue-unauthorized-goals"
+    ],
+    "follow_up": false,
+    "time": "12/21 11:57"
+   },
+   {
+    "topic": "LG전자 7% 급등, 美 메타와 전용 반도체 개발 소식",
+    "channel": "텔레그램 짧은 속보",
+    "title": "[특징주] LG전자 7% 급등, 메타와 전용 반도체 개발",
+    "why_now": "11:32 기사가 나왔고 장중 7% 급등이다. 오늘 코스피 5200 장세에서 반도체 소식 중 새로운 종목 이슈다.",
+    "draft": "[특징주] LG전자 7% 급등\n\n美 메타와 전용 반도체를 개발한다는 소식이 전해지며 장중 급등했습니다.\n\n코스피는 5200선에서 출발했지만 외국인은 12거래일째 순매도입니다.\n\n계약 규모·범위는 [확인]",
+    "sources": [
+     "https://www.etoday.co.kr/news/view/2663311"
+    ],
+    "follow_up": false,
+    "time": "12/21 11:57"
+   },
+   {
+    "topic": "삼성전자 내년 HBM 출하량 1위 전망, 점유율 40%로 SK하이닉스 추월",
+    "channel": "인스타 카드뉴스",
+    "title": "HBM 왕좌 바뀔까? 삼성 40% vs 하이닉스",
+    "why_now": "11:26 조선비즈 보도다. 삼성전자·SK하이닉스 설비투자 120조원대, 반도체 호황 이슈가 이어지는 가운데 두 회사 순위가 바뀐다는 새 전망이다.",
+    "draft": "1장: HBM 1위가 바뀐다고?\n2장: 내년 HBM 출하량 1위는 삼성전자 전망, 점유율 40% (조선비즈 인용)\n3장: SK하이닉스를 추월한다는 예상이에요\n4장: 배경은 올해 두 회사의 반도체 설비투자 120조원대, 내년엔 더 는다는 전망\n5장: 다만 중국 빅테크가 장기계약을 줄인다는 말도 있어요 [확인]\n6장: 전망은 전망일 뿐입니다. 실제 출하량으로 확인해야 해요.",
+    "sources": [
+     "https://biz.chosun.com/it-science/ict/2026/12/21/PMRPWFN3SZCDJBYAQV7Q5QYO5I/"
+    ],
+    "follow_up": false,
+    "time": "12/21 11:57"
+   }
+  ],
+  "notified_at": "2026-11-12T18:35:45+09:00",
+  "inputs": {
+   "news": 90,
+   "new_news": 35,
+   "threads": 10,
+   "insta": 6,
+   "x_vip": 0,
+   "x": 0
+  }
+ },
+ {
   "slot": "2026-12-21 11:23",
   "at": "2026-12-21T11:23:38+09:00",
   "time": "12/21 11:23",
@@ -6944,68 +7000,6 @@
   "inputs": {
    "news": 90,
    "new_news": 61,
-   "threads": 10,
-   "insta": 6,
-   "x_vip": 0,
-   "x": 0
-  }
- },
- {
-  "slot": "2026-12-17 07:57",
-  "at": "2026-12-17T07:57:23+09:00",
-  "time": "12/17 07:57",
-  "checked_at": "2026-12-17T07:57:23+09:00",
-  "checked": "12/17 07:57",
-  "summary": "새 글감 3개: 트럼프·베선트 대중 반도체 발언(쓰레드), 비트코인 4만달러 위협(텔레그램), 엔비디아 반토막과 버리 베팅(인스타). 삼성 투자·베선트 연준 비판·연체율은 이미 나가서 제외.",
-  "picks": [
-   {
-    "topic": "트럼프·베선트 대중 비첨단 반도체 수출 확대",
-    "channel": "쓰레드 글",
-    "title": "트럼프 \"중국에 반도체 더 판다\"… 한국 반도체엔?",
-    "why_now": "트럼프 속보와 베선트 발언이 동시에 나왔습니다. 뉴욕에서 SK하이닉스 ADR 9.27%, 마이크론 7.87%, 나스닥 1.5% 올랐고 코스피는 5000선을 회복했습니다. 쓰레드 판교불패 글은 올린 지 0.7시간에 시간당 조회 1264입니다.",
-    "draft": "트럼프가 \"중국과 첨단이 아닌 반도체 협력을 넓히겠다\"고 했습니다.\n베선트 재무장관도 \"미국 기업이 중국에 저사양 칩을 팔고 재투자하면 좋은 일\"이라고 거들었습니다.\n선을 그은 건 '첨단 칩은 계속 막고, 저사양만 푼다'는 쪽입니다.\n이 소식에 뉴욕에서 SK하이닉스 ADR이 9.27%, 마이크론이 7.87% 올랐고 코스피도 5000선을 되찾았습니다.\n한국 투자자가 볼 점: 풀리는 범위가 어디까지인지, 첨단 칩 규제는 그대로인지 [확인]\n※ 투자 권유 아님",
-    "sources": [
-     "https://kr.investing.com/news/assorted/article-2212420",
-     "https://kr.investing.com/news/assorted/article-2212388",
-     "https://kr.investing.com/news/assorted/article-2212390"
-    ],
-    "follow_up": false,
-    "time": "12/17 07:57"
-   },
-   {
-    "topic": "비트코인 4만달러선 위협, ETF 자금 유출",
-    "channel": "텔레그램 짧은 속보",
-    "title": "[속보] 비트코인 4만달러선 위협… ETF서 7.8억달러 빠졌다",
-    "why_now": "이데일리가 '4만달러선 위협, 관련주 하락 지속'을 전했고, 아침 시세 브리핑에는 비트코인 43,750달러, 이더리움 1,351달러가 나옵니다. ETF에서 7.8억달러가 유출됐다는 보도도 있습니다. 30일 통계 추천 주제이기도 합니다.",
-    "draft": "[속보] 비트코인이 4만달러선을 위협하고 있습니다.\n· 아침 시세: 비트코인 43,750달러, 이더리움 1,351달러 [확인]\n· 비트코인 현물 ETF에서 7.8억달러 순유출 보도 [확인]\n· 미국 코인 관련주도 하락이 이어지는 중\n반도체는 반등했는데 코인은 약합니다. 같은 위험자산이라도 따로 움직이는 모습입니다.\n※ 투자 권유 아님",
-    "sources": [
-     "http://www.edaily.co.kr/news/newspath.asp?newsid=01203766645679504",
-     "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxSk15M3dXYnlOc0lpa1ppNDl6dkRnQW9pZjZ5MTFTSGlfYm5LVEdjWjRsd3dpWHlJVDl",
-     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4VGV2UFdhYkxRQ2ZxMVpMbVBXWkNULWhTVXo1ZGpZMUdQeHdqdTNUUkVfRW1ZM3NxTGc"
-    ],
-    "follow_up": false,
-    "time": "12/17 07:57"
-   },
-   {
-    "topic": "엔비디아 고점 대비 반토막, 마이클 버리 상승 베팅과 규제 부담",
-    "channel": "인스타 카드뉴스",
-    "title": "엔비디아 반토막, '빅쇼트' 버리는 왜 돌아섰나",
-    "why_now": "쓰레드 @0biwon의 '마이클 버리 엔비디아 콜옵션' 글이 올린 지 0.6시간에 시간당 조회 4308입니다. 버리의 숏 청산 소식에 반도체가 6% 올랐습니다. 젠슨 황 관련 글은 인스타에서 시간당 좋아요 1850입니다. 뉴욕주 검찰의 엔비디아 조사 소식도 나왔습니다.",
-    "draft": "1장: 엔비디아, 고점 대비 반토막. 그런데 '빅쇼트' 마이클 버리는 상승에 베팅했습니다.\n2장: 버리의 숏 청산 소식에 어제 반도체가 6% 오르고 나스닥은 1.48% 반등했습니다.\n3장: 변수도 큽니다. 뉴욕주 검찰이 엔비디아 조사에 나섰고, 스페이스X는 브로드컴과 자체 AI 칩을 만듭니다.\n4장: 콜옵션 규모와 반토막 기준 시점은 [확인]\n5장: 한국 투자자에겐 엔비디아 흐름이 삼성전자·SK하이닉스 분위기와 이어진다는 점이 관건입니다.\n※ 투자 권유 아님",
-    "sources": [
-     "https://kr.investing.com/news/assorted/article-2212388",
-     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1teGJSRlFOaUlkdmVJajJ4QjYwZmx2ZzJmcWxaWDJEU09xVEZ2ajllTU9aem9NczZGalV",
-     "http://www.edaily.co.kr/news/newspath.asp?newsid=01636726645679504",
-     "https://www.threads.com/@0biwon/post/DhBbr2UzrlU"
-    ],
-    "follow_up": false,
-    "time": "12/17 07:57"
-   }
-  ],
-  "notified_at": "2026-11-12T18:35:45+09:00",
-  "inputs": {
-   "news": 90,
-   "new_news": 66,
    "threads": 10,
    "insta": 6,
    "x_vip": 0,
