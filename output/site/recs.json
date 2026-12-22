@@ -1,20 +1,34 @@
 [
  {
   "rank": 1,
+  "topic": "급락·변동성",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "보통",
+  "title_idea": "숫자 하나로 보는 급락·변동성",
+  "format": "릴스",
+  "hook": "숫자 강조형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.3,
+  "kr_n": 8,
+  "foreign_avg": 4.42,
+  "foreign_n": 3
+ },
+ {
+  "rank": 2,
   "topic": "정치·관세",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
   "title_idea": "[오늘] 정치·관세에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
+  "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.74,
-  "kr_n": 34,
-  "foreign_avg": 1.51,
-  "foreign_n": 50
+  "kr_avg": 1.79,
+  "kr_n": 33,
+  "foreign_avg": 1.38,
+  "foreign_n": 49
  },
  {
-  "rank": 2,
+  "rank": 3,
   "topic": "AI·반도체",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -22,13 +36,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자·리스트형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.26,
-  "kr_n": 162,
-  "foreign_avg": 1.3,
+  "kr_avg": 1.27,
+  "kr_n": 160,
+  "foreign_avg": 1.31,
   "foreign_n": 102
  },
  {
-  "rank": 3,
+  "rank": 4,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -42,7 +56,7 @@
   "foreign_n": 70
  },
  {
-  "rank": 4,
+  "rank": 5,
   "topic": "알트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -52,11 +66,11 @@
   "slot": "밤(21~24시)",
   "kr_avg": null,
   "kr_n": 0,
-  "foreign_avg": 1.67,
-  "foreign_n": 23
+  "foreign_avg": 1.4,
+  "foreign_n": 22
  },
  {
-  "rank": 5,
+  "rank": 6,
   "topic": "테슬라",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "보통",
@@ -70,7 +84,21 @@
   "foreign_n": 4
  },
  {
-  "rank": 6,
+  "rank": 7,
+  "topic": "물가·경기",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 물가·경기",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "숫자 강조형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.4,
+  "kr_n": 11,
+  "foreign_avg": 0.56,
+  "foreign_n": 14
+ },
+ {
+  "rank": 8,
   "topic": "빅테크",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -82,33 +110,5 @@
   "kr_n": 5,
   "foreign_avg": 1.21,
   "foreign_n": 16
- },
- {
-  "rank": 7,
-  "topic": "초보·투자마인드",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "[오늘] 초보·투자마인드에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.31,
-  "kr_n": 17,
-  "foreign_avg": 0.75,
-  "foreign_n": 8
- },
- {
-  "rank": 8,
-  "topic": "물가·경기",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 물가·경기",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.28,
-  "kr_n": 12,
-  "foreign_avg": 0.56,
-  "foreign_n": 14
  }
 ]
