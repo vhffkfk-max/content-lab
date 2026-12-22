@@ -5,17 +5,26 @@
   "traffic": 10000,
   "topics": "",
   "econ": false,
-  "news_title": "[속보] 23시 58분, 충남 서천군 규모 3.6 지진",
+  "news_title": "23시 58분, 충남 서천군 규모 3.6 지진",
   "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8745880"
  },
  {
   "geo": "KR",
-  "term": "한국 지진",
+  "term": "국내총생산",
+  "traffic": 500,
+  "topics": "물가·경기, 환율·달러",
+  "econ": true,
+  "news_title": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
+  "news_link": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257"
+ },
+ {
+  "geo": "KR",
+  "term": "황성빈",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
-  "news_link": "https://www.hankyung.com/article/2026122265067"
+  "news_title": "윤동희? 황성빈? 롯데 외야수 치열한 경쟁 예고",
+  "news_link": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822"
  },
  {
   "geo": "KR",
@@ -28,21 +37,21 @@
  },
  {
   "geo": "KR",
-  "term": "국내총생산",
+  "term": "인테르 대 라치오",
   "traffic": 200,
-  "topics": "물가·경기, 환율·달러",
-  "econ": true,
-  "news_title": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
-  "news_link": "https://www.khan.co.kr/article/202612222243001"
+  "topics": "",
+  "econ": false,
+  "news_title": "세리에A 구단 가치 변동: 라치오 9440만 유로 급증, 유벤투스·인테르나치오날레 하락",
+  "news_link": "https://m.dongqiudi.com/ko/article/100101447"
  },
  {
   "geo": "KR",
-  "term": "재난문자",
+  "term": "정청래",
   "traffic": 200,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "기후재난 예측 AI 플랫폼 구축…드론 데이터 연계시스템 확대",
-  "news_link": "https://www.yna.co.kr/view/AKR20261222062700530"
+  "topics": "",
+  "econ": false,
+  "news_title": "최민희와 예불하고 온 정청래 “함께 마음 다잡아”…崔 “액땜하는 날”",
+  "news_link": "https://www.donga.com/news/Politics/article/all/20261222/135247803/1"
  },
  {
   "geo": "KR",
@@ -68,17 +77,8 @@
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "[맵 브리핑] 규모 7.4 지진 후 ‘주의’ 발령",
-  "news_link": "https://d.kbs.co.kr/news/view?newsCode=8745321&category=D"
- },
- {
-  "geo": "KR",
-  "term": "정청래",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "최민희와 예불하고 온 정청래 “함께 마음 다잡아”…崔 “액땜하는 날”",
-  "news_link": "https://www.donga.com/news/Politics/article/all/20261222/135247803/1"
+  "news_title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+  "news_link": "https://www.khan.co.kr/article/202612211501011"
  },
  {
   "geo": "KR",
@@ -91,92 +91,92 @@
  },
  {
   "geo": "US",
-  "term": "spcx",
-  "traffic": 10000,
+  "term": "houston weather",
+  "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-  "news_link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+  "news_title": "Houston weather: FOX 26 Storm Alert for Tuesday afternoon, rounds of strong rain",
+  "news_link": "https://www.fox26houston.com/weather/houston-weather-tuesday-dec-22-2026"
  },
  {
   "geo": "US",
-  "term": "inter - lazio",
-  "traffic": 5000,
-  "topics": "",
-  "econ": false,
-  "news_title": "LIVE Inter-Lazio 0-1: segna sempre il solito Isaksen, l'arbitro al Var per sospetto fuorigioco",
-  "news_link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/22-12-2026/inter-lazio-supercoppa-italiana-live-risultato-diretta.shtml"
- },
- {
-  "geo": "US",
-  "term": "robinhood",
-  "traffic": 5000,
-  "topics": "테슬라, 정치·관세",
-  "econ": true,
-  "news_title": "Musk, SpaceX begin donating $20 billion to Trump Accounts for children",
-  "news_link": "https://finance.yahoo.com/economy/policy/article/musk-spacex-begin-donating-20-billion-to-trump-accounts-for-children-143316827.html"
- },
- {
-  "geo": "US",
-  "term": "brian wright football",
+  "term": "bank",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Brian Wright Named Montana State Head Football Coach",
-  "news_link": "https://msubobcats.com/news/2026/12/22/brian-wright-named-montana-state-head-football-coach"
+  "news_title": "Bank Loses $235 Million in Cyberattack",
+  "news_link": "https://futurism.com/future-society/bank-loses-235-million-cyberattack"
  },
  {
   "geo": "US",
-  "term": "cedar park",
+  "term": "blizzard warning",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Iowa weather: Winter storm expected to bring heavy snow, gusty winds",
+  "news_link": "https://www.kcci.com/article/iowa-weather-snow-outlook-white-christmas-snowstorm-winter-forecast/74751052"
+ },
+ {
+  "geo": "US",
+  "term": "sheridan refunded jennifer lawrence lessons",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Taylor Sheridan Refunded a 17-Year-Old Jennifer Lawrence’s Acting Lessons and Predicted She’d Win an Oscar",
+  "news_link": "https://people.com/taylor-sheridan-refunded-17-year-old-jennifer-lawrence-acting-lessons-12406971"
+ },
+ {
+  "geo": "US",
+  "term": "chris johnson",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Police investigating 'potential active threat' at H-E-B in Cedar Park",
-  "news_link": "https://www.kvue.com/article/news/crime/threat-heb-cedar-park/269-40f4a39b-1adb-43f0-b787-a92cccda45c5"
+  "news_title": "Titans inducted Chris Johnson into their Ring of Honor at his home last week",
+  "news_link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-inducted-chris-johnson-into-their-ring-of-honor-at-his-home-last-week"
  },
  {
   "geo": "US",
-  "term": "connor mcdavid",
+  "term": "morgan freeman",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Connor McDavid and wife Lauren announce they're expecting first child",
-  "news_link": "https://www.sportsnet.ca/nhl/article/connor-mcdavid-and-wife-lauren-announce-theyre-expecting-first-child/"
+  "news_title": "Morgan Freeman's R-Rated 99-Minute Sci-Fi Thriller Flop Is Shooting Up the Global Streaming Charts",
+  "news_link": "https://movieweb.com/57-seconds-prime-video-december-2026/"
  },
  {
   "geo": "US",
-  "term": "sporting vs estoril",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Aí está o onze do Sporting: Paulo Fonseca muda oito e com uma grande surpresa",
-  "news_link": "https://www.abola.pt/noticias/ai-esta-o-onze-do-sporting-paulo-fonseca-muda-oito-e-com-uma-grande-surpresa-2026122219411475001"
- },
- {
-  "geo": "US",
-  "term": "lubbock weather",
+  "term": "annabel bowlen",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Former candidate for Lubbock County commissioner charged with murder after Slaton shooting",
-  "news_link": "https://www.kcbd.com/2026/12/22/former-candidate-lubbock-county-commissioner-charged-with-murder-after-slaton-shooting/"
+  "news_title": "Annabel Bowlen, wife of late former Broncos owner Pat Bowlen, dies at 74",
+  "news_link": "https://www.denverpost.com/2026/12/22/annabel-bowlen-obituary-denver-broncos/"
  },
  {
   "geo": "US",
-  "term": "seven year tennis doping ban",
+  "term": "post-credits scene",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Tennis player suspended for seven years after taking banned substance, tampering with investigation",
-  "news_link": "https://www.nytimes.com/athletic/7883414/2026/12/22/tennis-doping-ban-tue-akira-santillan/"
+  "news_title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
+  "news_link": "https://www.bbc.com/news/articles/cwy7780gjj2do"
  },
  {
   "geo": "US",
-  "term": "supercopa de italia",
+  "term": "sporting cp",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Inter de Milán vs Lazio: a que hora y dónde ver en vivo hoy desde México el partido de la Serie A",
-  "news_link": "https://www.infobae.com/mexico/deportes/2026/12/22/inter-de-milan-vs-lazio-a-que-hora-y-donde-ver-en-vivo-hoy-desde-mexico-el-partido-de-la-serie-a/"
+  "news_title": "Preview: Sporting Lisbon vs Estoril Praia - prediction, team news, lineups",
+  "news_link": "https://www.sportsmole.co.uk/football/sporting-lisbon/preview/sporting-lisbon-vs-estoril-prediction-team-news-lineups_611584.html"
+ },
+ {
+  "geo": "US",
+  "term": "trump eisenkot first meeting",
+  "traffic": 200,
+  "topics": "정치·관세",
+  "econ": true,
+  "news_title": "Israeli leader to pivot away from Iran regime change strategy in first meeting with Trump, official says",
+  "news_link": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
  }
 ]
