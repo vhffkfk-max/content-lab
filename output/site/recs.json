@@ -1,20 +1,6 @@
 [
  {
   "rank": 1,
-  "topic": "급락·변동성",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "보통",
-  "title_idea": "숫자 하나로 보는 급락·변동성",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": 1.27,
-  "kr_n": 8,
-  "foreign_avg": 5.82,
-  "foreign_n": 4
- },
- {
-  "rank": 2,
   "topic": "정치·관세",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -22,23 +8,37 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.7,
+  "kr_avg": 1.72,
   "kr_n": 34,
   "foreign_avg": 1.8,
   "foreign_n": 55
+ },
+ {
+  "rank": 2,
+  "topic": "AI·반도체",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "[오늘] AI·반도체에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": 1.2,
+  "kr_n": 164,
+  "foreign_avg": 1.43,
+  "foreign_n": 105
  },
  {
   "rank": 3,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
-  "title_idea": "[오늘] 비트코인에 무슨 일이? 1분 요약",
+  "title_idea": "비트코인, 지금 꼭 알아야 할 것은?",
   "format": "단일 이미지",
-  "hook": "속보·뉴스형",
+  "hook": "질문형",
   "slot": "새벽(0~6시)",
   "kr_avg": 0.55,
   "kr_n": 1,
-  "foreign_avg": 1.41,
+  "foreign_avg": 1.27,
   "foreign_n": 69
  },
  {
@@ -71,6 +71,20 @@
  },
  {
   "rank": 6,
+  "topic": "빅테크",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "빅테크 투자할 때 절대 하면 안 되는 실수",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "경고·실수형",
+  "slot": "새벽(0~6시)",
+  "kr_avg": 1.11,
+  "kr_n": 5,
+  "foreign_avg": 1.2,
+  "foreign_n": 17
+ },
+ {
+  "rank": 7,
   "topic": "초보·투자마인드",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -78,13 +92,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "속보·뉴스형",
   "slot": "새벽(0~6시)",
-  "kr_avg": 1.33,
-  "kr_n": 16,
+  "kr_avg": 1.28,
+  "kr_n": 17,
   "foreign_avg": 0.71,
   "foreign_n": 8
  },
  {
-  "rank": 7,
+  "rank": 8,
   "topic": "배당",
   "kind": "국내 검증 주제",
   "confidence": "보통",
@@ -96,19 +110,5 @@
   "kr_n": 12,
   "foreign_avg": 0.39,
   "foreign_n": 2
- },
- {
-  "rank": 8,
-  "topic": "2차전지",
-  "kind": "국내 검증 주제",
-  "confidence": "보통",
-  "title_idea": "2차전지 투자할 때 절대 하면 안 되는 실수",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "경고·실수형",
-  "slot": "새벽(0~6시)",
-  "kr_avg": 1.64,
-  "kr_n": 9,
-  "foreign_avg": null,
-  "foreign_n": 0
  }
 ]
