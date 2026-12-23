@@ -22,10 +22,10 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.91,
-  "kr_n": 29,
-  "foreign_avg": 1.33,
-  "foreign_n": 49
+  "kr_avg": 1.92,
+  "kr_n": 28,
+  "foreign_avg": 1.35,
+  "foreign_n": 48
  },
  {
   "rank": 3,
@@ -36,24 +36,24 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.54,
-  "kr_n": 1,
+  "kr_avg": 0.27,
+  "kr_n": 2,
   "foreign_avg": 1.44,
-  "foreign_n": 69
+  "foreign_n": 70
  },
  {
   "rank": 4,
   "topic": "AI·반도체",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
-  "title_idea": "AI·반도체, 지금 꼭 알아야 할 3가지",
+  "title_idea": "\"AI·반도체, 이것만 알면 돼요\"",
   "format": "캐러셀(카드뉴스)",
-  "hook": "숫자·리스트형",
+  "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.31,
-  "kr_n": 155,
+  "kr_avg": 1.33,
+  "kr_n": 151,
   "foreign_avg": 1.25,
-  "foreign_n": 101
+  "foreign_n": 100
  },
  {
   "rank": 5,
@@ -66,8 +66,8 @@
   "slot": "밤(21~24시)",
   "kr_avg": null,
   "kr_n": 0,
-  "foreign_avg": 1.53,
-  "foreign_n": 24
+  "foreign_avg": 1.54,
+  "foreign_n": 25
  },
  {
   "rank": 6,
@@ -85,20 +85,6 @@
  },
  {
   "rank": 7,
-  "topic": "빅테크",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "빅테크 투자할 때 절대 하면 안 되는 실수",
-  "format": "릴스",
-  "hook": "경고·실수형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.15,
-  "kr_n": 5,
-  "foreign_avg": 1.23,
-  "foreign_n": 16
- },
- {
-  "rank": 8,
   "topic": "물가·경기",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -110,5 +96,19 @@
   "kr_n": 11,
   "foreign_avg": 0.57,
   "foreign_n": 13
+ },
+ {
+  "rank": 8,
+  "topic": "배당",
+  "kind": "국내 검증 주제",
+  "confidence": "보통",
+  "title_idea": "배당, 지금 꼭 알아야 할 것은?",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "질문형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.57,
+  "kr_n": 11,
+  "foreign_avg": 0.55,
+  "foreign_n": 3
  }
 ]
