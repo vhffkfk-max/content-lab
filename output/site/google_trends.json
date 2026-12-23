@@ -1,21 +1,30 @@
 [
  {
   "geo": "KR",
-  "term": "지방이전",
-  "traffic": 2000,
+  "term": "공공기관 지방이전",
+  "traffic": 10000,
   "topics": "",
   "econ": false,
-  "news_title": "정부, 2차 공공기관 지방이전 발표…수도권 소재 350곳 대상",
-  "news_link": "https://www.yna.co.kr/view/AKR20261222168700001"
+  "news_title": "공공기관 174곳 지방 간다…한은 세종行, 산은·수은·기은 서울 잔류",
+  "news_link": "https://www.chosun.com/economy/real_estate/2026/12/23/EVPD6K2NZNDOBGNFKYLJ7FGGW4/"
  },
  {
   "geo": "KR",
-  "term": "강소휘",
+  "term": "히샬리송",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "여자배구 도로공사, GS칼텍스에 시즌 첫 승 거두고 선두 질주(종합)",
-  "news_link": "https://www.yna.co.kr/view/AKR20261222181751007"
+  "news_title": "토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료 170억원",
+  "news_link": "https://www.yna.co.kr/view/AKR20261222026300007"
+ },
+ {
+  "geo": "KR",
+  "term": "앤 트로픽",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
+  "news_link": "https://news.hada.io/article/anthropic-kicking-away-the-ladder"
  },
  {
   "geo": "KR",
@@ -28,12 +37,21 @@
  },
  {
   "geo": "KR",
-  "term": "보험",
+  "term": "성리",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "코트라, DB손해보험과 수출기업 해외 기술분쟁 소송보험료 지원",
-  "news_link": "https://www.yna.co.kr/view/AKR20261223024500003"
+  "news_title": "아이돌에서 '무명전설' 정상까지…성리, 팡스타에 '새 둥지'",
+  "news_link": "https://www.etnews.com/20261222000401"
+ },
+ {
+  "geo": "KR",
+  "term": "의용소방대",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "울산소방본부, 의용소방대 활동성과 공유… 지역 안전망 강화",
+  "news_link": "https://www.ujnews.co.kr/news/newsview.php?ncode=1065574904830609"
  },
  {
   "geo": "KR",
@@ -41,8 +59,8 @@
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "'가요무대' 1978회 문희옥·최유나·정미애·김국환 등 총출동",
-  "news_link": "https://www.gukjenews.com/news/articleView.html?idxno=3788974"
+  "news_title": "국악 소녀에서 ‘미스트롯’ 선(善)까지…시련 딛고 피어난 트롯 여왕 정미애",
+  "news_link": "http://www.gndomin.com/news/articleView.html?idxno=502232"
  },
  {
   "geo": "KR",
@@ -50,133 +68,115 @@
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "대구시, 개인택시조합 예산 집행 의혹 조사 착수",
-  "news_link": "https://sports.donga.com/region/article/all/20261223/135252299/1"
+  "news_title": "[화성소식]'산재 예방' 지방정부 우수사례 대상 수상 등",
+  "news_link": "https://www.newsis.com/view/NISX20261222_0003918461"
  },
  {
   "geo": "KR",
-  "term": "ionq",
+  "term": "엠디에스코리아",
   "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "IONQ Inc Stock (IONQ) Moved Down by 8.31% on Dec 22: Key Drivers Unveiled",
-  "news_link": "https://www.tradingkey.com/news/market-movers/262358286-market-movers-ionq-20261222"
+  "topics": "국내 대형주",
+  "econ": true,
+  "news_title": "[특징주] 엠디에스코리아, 코스닥 입성 첫날 공모가 두 배 웃돌아",
+  "news_link": "https://edata.ekn.kr/article/view/ekn202612230003"
  },
  {
   "geo": "KR",
   "term": "영화",
   "traffic": 100,
-  "topics": "환율·달러",
-  "econ": true,
-  "news_title": "‘어벤져스:둠스데이’ 10억 달러 돌파…엔드게임 다음으로 빨랐다",
-  "news_link": "https://www.donga.com/news/Entertainment/article/all/20261223/135252527/1"
- },
- {
-  "geo": "KR",
-  "term": "의용소방대",
-  "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "의용소방대원 눈썰미로 실종 치매노인 구해 화제",
-  "news_link": "https://www.kwnews.co.kr/article/20261222501493"
- },
- {
-  "geo": "KR",
-  "term": "인천e음",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "",
-  "news_link": ""
+  "news_title": "‘젤다의 전설’ 첫 실사 트레일러 공개, 가논돌프의 모습은?",
+  "news_link": "https://hypebeast.kr/2026/12/the-legend-of-zelda-live-action-movie-first-trailer-ganondorf-cast-release-date"
  },
  {
   "geo": "US",
-  "term": "arizona state vs washington",
-  "traffic": 20000,
+  "term": "liga mx femenil",
+  "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Live: Huskies vs. Arizona State in Independence Bowl updates: How to watch",
-  "news_link": "https://www.seattletimes.com/sports/washington-huskies-football/huskies-vs-arizona-state-in-independence-bowl-updates-how-to-watch/"
+  "news_title": "En vivo: América y Rayadas definen el título del Apertura 2026",
+  "news_link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17667159/liga-femenil-america-vs-rayadas-final-vuelta-minuto-a-minuto"
  },
  {
   "geo": "US",
-  "term": "jumanji open world",
-  "traffic": 5000,
-  "topics": "",
-  "econ": false,
-  "news_title": "'Jumanji' review: 'Open World' can't level up",
-  "news_link": "https://apnews.com/article/jumanji-open-world-movie-review-2d610cfcee5895e899134fbd32c77076"
- },
- {
-  "geo": "US",
-  "term": "deportación",
-  "traffic": 1000,
-  "topics": "정치·관세",
-  "econ": true,
-  "news_title": "Suman más de 220,000 órdenes de deportación contra menores en el segundo mandato del presidente Trump",
-  "news_link": "https://www.univision.com/noticias/inmigracion/suman-mas-de-220-000-ordenes-de-deportacion-contra-menores-en-el-segundo-mandato-del-presidente-trump"
- },
- {
-  "geo": "US",
-  "term": "legend bey",
+  "term": "high potential",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "After difficult freshman year, Ohio State RB Legend Bey to enter transfer portal",
-  "news_link": "https://247sports.com/college/ohio-state/article/ohio-state-buckeyes-football-running-back-legend-bey-to-enter-transfer-portal-293577309/"
+  "news_title": "High Potential Season 3 Trailer Begins The Hunt For Wagner's Shooter — Plus, Who's Fired?",
+  "news_link": "https://www.tvline.com/2347199/high-potential-season-3-official-trailer-who-shot-captain-wagner/"
  },
  {
   "geo": "US",
-  "term": "america vs monterrey femenil",
+  "term": "jason polin",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Sabres left wing Jason Zucker out week-to-week, Justin Danforth ready to return to lineup",
+  "news_link": "https://buffalonews.com/sports/professional/nhl/sabres/article_784ce7b7-6b25-4288-9370-576cc3aafbfd.html"
+ },
+ {
+  "geo": "US",
+  "term": "white christmas",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "White Christmas forecast hinges on a holiday week storm",
+  "news_link": "https://weather.com/2026/12/22/holiday/christmas/white-christmas-forecast-el-nino-2026"
+ },
+ {
+  "geo": "US",
+  "term": "cade cunningham",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Final multinacional: futbolistas de 9 países buscarán proclamarse campeonas de la Liga Femenil",
-  "news_link": "https://www.si.com/mx/liga-mx/final-multinacional-futbolistas-9-paises-buscaran-proclamarse-campeonas-liga-femenil"
+  "news_title": "Pistons’ depth taking ‘major’ step forward",
+  "news_link": "https://sports.yahoo.com/general/videos/pistons-depth-taking-major-step-002125059.html"
  },
  {
   "geo": "US",
-  "term": "made in america david muir tonight",
-  "traffic": 200,
+  "term": "figure skating",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "The Maui Cookie Lady featured on ABC’s ‘World News Tonight with David Muir’ in ‘Made in America’ segment",
-  "news_link": "https://mauinow.com/2026/12/22/the-maui-cookie-lady-featured-on-abcs-world-news-tonight-with-david-muir-in-made-in-america-segment/"
+  "news_title": "U.S. Figure Skating to Host Fan Fest Presented by Utah Sports Commission",
+  "news_link": "https://usfigureskating.org/news/2026/12/22/press-releases-us-figure-skating-to-host-fan-fest-presented-by-utah-sports-commission.aspx"
  },
  {
   "geo": "US",
-  "term": "netflix movies",
-  "traffic": 200,
+  "term": "top 5 news",
+  "traffic": 500,
   "topics": "AI·반도체",
   "econ": true,
-  "news_title": "Ben Affleck: I Was Told to 'Take All the AI' Out of 'Animals'",
-  "news_link": "https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/"
+  "news_title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+  "news_link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026"
  },
  {
   "geo": "US",
-  "term": "rj godfrey",
+  "term": "chicago state vs missouri",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "NCAA says PCSA clears disputed athletes to play fifth year",
-  "news_link": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year"
+  "news_title": "Tiger Tip-Off Preview: Chicago State",
+  "news_link": "https://247sports.com/college/missouri/article/mizzou-basketball-tiger-tip-off-preview-chicago-state-294736682/"
  },
  {
   "geo": "US",
-  "term": "sheng thao",
+  "term": "duncan robinson",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Jury reaches verdict in ex-Oakland Mayor Sheng Thao bribery, corruption trial",
-  "news_link": "https://abc7news.com/post/jury-reaches-verdict-ex-oakland-mayor-sheng-thao-bribery-corruption-trial/20162341/"
+  "news_title": "Duncan Robinson buries triple vs. Boston Celtics",
+  "news_link": "https://www.espn.com/video/clip/_/id/50844902/duncan-robinson-buries-triple-vs-boston-celtics"
  },
  {
   "geo": "US",
-  "term": "united arab emirates",
+  "term": "jared mccain",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "UAE blasts Israeli politicians for ‘racist statements’ against Arab Israelis",
-  "news_link": "https://www.timesofisrael.com/liveblog_entry/uae-blasts-israeli-politicians-for-racist-statements-against-arab-israelis/"
+  "news_title": "OKC Thunder guard Jared McCain hosts community event for holidays",
+  "news_link": "https://www.oklahoman.com/picture-gallery/sports/nba/thunder/2026/12/22/okc-thunder-guard-jared-mccain-hosts-community-event-for-holidays/93350459007/"
  }
 ]
