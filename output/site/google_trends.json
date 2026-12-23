@@ -1,8 +1,17 @@
 [
  {
   "geo": "KR",
+  "term": "전남대",
+  "traffic": 10000,
+  "topics": "",
+  "econ": false,
+  "news_title": "[단독] 개혁신당, 대학생 총궐기 앞두고 경찰에 공문… “행진 대열 보호해달라”",
+  "news_link": "https://www.segye.com/newsView/20261223504413"
+ },
+ {
+  "geo": "KR",
   "term": "히 샬리 송",
-  "traffic": 5000,
+  "traffic": 10000,
   "topics": "",
   "econ": false,
   "news_title": "토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료 170억원",
@@ -10,17 +19,8 @@
  },
  {
   "geo": "KR",
-  "term": "구축함",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "[영상] 미사일 탐지부터 요격까지…최신예 '다산정약용함' 조기 인도",
-  "news_link": "https://www.yna.co.kr/view/AKR20261222149600704"
- },
- {
-  "geo": "KR",
   "term": "삼전닉스",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "AI·반도체",
   "econ": true,
   "news_title": "뉴욕증시, 반도체통제법·엔비디아 강등에 하락…나스닥 1.1%↓(종합)",
@@ -28,12 +28,39 @@
  },
  {
   "geo": "KR",
-  "term": "통장",
+  "term": "뮤즈",
+  "traffic": 1000,
+  "topics": "AI·반도체, 빅테크",
+  "econ": true,
+  "news_title": "메타, AI 에이전트끼리 대화해 약속 잡는 '뮤즈 네트워크' 출시",
+  "news_link": "https://www.jemin.com/news/articleView.html?idxno=854236"
+ },
+ {
+  "geo": "KR",
+  "term": "토트넘 홋스퍼 fc",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "돌아가신 부모님 통장 방치했다간 진짜 큰일납니다 [잇슈 머니]",
-  "news_link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745950"
+  "news_title": "19개월 동안 PK ‘0개’, 그래도 심판 속일 생각 없다… 데 제르비 토트넘 감독의 신념, “차라리 지는 게 낫다”",
+  "news_link": "https://www.besteleven.com/news/articleView.html?idxno=315136"
+ },
+ {
+  "geo": "KR",
+  "term": "문재인",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "[속보]문재인 전 대통령 ‘뇌물 혐의’ 국민참여재판 배제결정 수용…일반 재판 절차 밟기로",
+  "news_link": "https://www.khan.co.kr/article/202612231114011"
+ },
+ {
+  "geo": "KR",
+  "term": "이재용",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "올해 주식부호 1위 이재용, 얼마길래…상위 10명 중 4명은 삼성가",
+  "news_link": "https://www.yonhapnewstv.co.kr/news/AKR20261223092646wyJ"
  },
  {
   "geo": "KR",
@@ -46,137 +73,110 @@
  },
  {
   "geo": "KR",
-  "term": "토트넘 홋스퍼 fc",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "19개월 동안 PK ‘0개’, 그래도 심판 속일 생각 없다… 데 제르비 토트넘 감독의 신념, “차라리 지는 게 낫다”",
-  "news_link": "https://www.besteleven.com/news/articleView.html?idxno=315136"
- },
- {
-  "geo": "KR",
-  "term": "농업협동조합",
+  "term": "김문수",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "베트남 농업협동조합(VAC) 지부 활동의 질 향상을 위한 워크숍.",
-  "news_link": "https://www.vietnam.vn/ko/hoi-thao-nang-cao-chat-luong-hoat-dong-cac-chi-hoi-vac"
+  "news_title": "서삼석 의원, 한국수산업경영인중앙연합회 선정 국정감사 우수의원상 수상",
+  "news_link": "https://www.lawissue.co.kr/view.php?ud=202612222034187536f34b3b3f63_12"
  },
  {
   "geo": "KR",
-  "term": "문재인",
+  "term": "트로트",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "文 “국민참여재판 배제 결정 수용”… 항고 포기",
-  "news_link": "https://www.donga.com/news/Society/article/all/20261223/135253774/1"
- },
- {
-  "geo": "KR",
-  "term": "음식 배달",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "[2027 플랫폼 전망] 음식 배달의 경계 허문다…배민·쿠팡이츠 새로운 승부수 By FinancialPost",
-  "news_link": "https://kr.investing.com/news/stock-market-news/article-2217485"
- },
- {
-  "geo": "KR",
-  "term": "이재용",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "올해 주식부호 1위 이재용, 얼마길래…상위 10명 중 4명은 삼성가",
-  "news_link": "https://www.yonhapnewstv.co.kr/news/AKR20261223092646wyJ"
+  "news_title": "트로트 가수 성민지, ‘사랑나눔 종이비행기 후원의 밤’서 열창",
+  "news_link": "https://www.thepublic.kr/news/articleView.html?idxno=332856"
  },
  {
   "geo": "US",
-  "term": "cooper flagg",
+  "term": "weather tornado",
+  "traffic": 10000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Tornado watch issued for much of Oklahoma on Tuesday",
+  "news_link": "https://okcfox.com/news/local/tornado-watch-issued-for-much-of-oklahoma-until-9-pm-tongiht"
+ },
+ {
+  "geo": "US",
+  "term": "apple cyber attack",
   "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Fantasy basketball: Karabell on where Cooper Flagg will be drafted next season",
-  "news_link": "https://www.espn.com/fantasy/basketball/story/_/id/50859105/fantasy-basketball-trends-nba-2026-2027"
+  "topics": "빅테크",
+  "econ": true,
+  "news_title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+  "news_link": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/"
  },
  {
   "geo": "US",
-  "term": "gsw",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Detroit Pistons vs Oklahoma City Thunder Dec 22, 2026 Play-by-Play",
-  "news_link": "https://www.nba.com/game/det-vs-okc-0022600421/play-by-play"
- },
- {
-  "geo": "US",
-  "term": "nba news",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "NBA owners unanimously approve Las Vegas expansion team",
-  "news_link": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
- },
- {
-  "geo": "US",
-  "term": "kyrie irving",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Kyrie Irving, Steph Curry's Injury Statuses for Mavericks-Warriors",
-  "news_link": "https://www.si.com/nba/mavericks/onsi/kyrie-irving-steph-curry-injury-statuses-dallas-mavericks-golden-state-warriors-al-horford-"
- },
- {
-  "geo": "US",
-  "term": "yaxel lendeborg",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "NBA Mailbag: Favorite memories from Christmas Day games?",
-  "news_link": "https://www.nba.com/news/nba-mailbag-december-22-2026"
- },
- {
-  "geo": "US",
-  "term": "scarlett camberos",
+  "term": "brandin podziemski",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Scarlett Camberos EXPLOTA en redes sociales por edición de fotografías: 'No existo para eso'",
-  "news_link": "https://www.mediotiempo.com/futbol/liga-mx-femenil/scarlett-camberos-explota-en-redes-sociales-por-edicion-de-fotografias"
+  "news_title": "Warriors' Yaxel Lendeborg lauds Brandin Podziemski as a ‘natural-born leader'",
+  "news_link": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/yaxel-lendeborg-brandin-podziemski-praise/1990065/"
  },
  {
   "geo": "US",
-  "term": "unlv basketball",
+  "term": "guardians of the galaxy vol. 3",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Cal Poly vs UNLV Prediction 12/22/2026 Today’s College Basketball Picks",
-  "news_link": "https://pickdawgz.com/college-basketball-picks/cal-poly-vs-unlv-prediction-12-22-2026-todays-college-basketball-picks/"
+  "news_title": "Marvel Unveils Its Next Threequel Movie After Ant-Man 3 & Guardians 3",
+  "news_link": "https://thedirect.com/article/marvel-ant-man-3-guardians-vol-3-threequel-movie"
  },
  {
   "geo": "US",
-  "term": "zaccharie risacher",
+  "term": "klay thompson",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Mavericks Notes: Risacher, Lively, Irving, Flagg, May",
-  "news_link": "https://www.hoopsrumors.com/2026/12/mavericks-notes-risacher-lively-irving-flagg-may.html"
+  "news_title": "Heat's Klay Thompson reaches 3,000 career 3-pointers",
+  "news_link": "https://www.espn.com/nba/story/_/id/50854132/heat-klay-thompson-reaches-3000-career-3-pointers"
  },
  {
   "geo": "US",
-  "term": "america fc",
+  "term": "meteorite",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Scientists Found Strange Spheres On the Ocean Floor. Their Chemistry Doesn’t Match Our Solar System.",
+  "news_link": "https://www.popularmechanics.com/science/a74738284/strange-spheres-on-the-ocean-floor/"
+ },
+ {
+  "geo": "US",
+  "term": "michael jordan",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Michael Jordan’s Daughter Jasmine Announces She’s Engaged to Partner Kimmy: ‘Only One Answer to Give’",
+  "news_link": "https://people.com/michael-jordans-daughter-jasmine-engaged-12408234"
+ },
+ {
+  "geo": "US",
+  "term": "4029 weather",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Bay FC Signs San Jose Native Midfielder América Frías for 2027 Season",
-  "news_link": "https://bayfc.com/press-releases/bay-fc-signs-america-frias-20261221/"
+  "news_title": "Live Coverage | Thunderstorm Warning",
+  "news_link": "https://www.4029tv.com/article/strong-severe-storms-possible-tuesday-night/74759360"
  },
  {
   "geo": "US",
-  "term": "cooper flagg girlfriend",
+  "term": "gui santos",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "“My Soulmate” – Cooper Flagg Receives Adorable Birthday Wish From Girlfriend Arianna Roberson as Mavs Star Turns 20",
-  "news_link": "https://sports.yahoo.com/mens-college-basketball/articles/soulmate-cooper-flagg-receives-adorable-160139694.html"
+  "news_title": "GSW starting Podz, Leons, Santos, Yaxel, Bassey",
+  "news_link": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-22/gsw-starting-podz-leons-santos-yaxel-bassey"
+ },
+ {
+  "geo": "US",
+  "term": "naji marshall",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Anthony Davis tallies 15/16 double-double vs. TOR",
+  "news_link": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-22/anthony-davis-tallies-15-16-double-double-vs-tor"
  }
 ]
