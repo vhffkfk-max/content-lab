@@ -22,10 +22,10 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.79,
-  "kr_n": 33,
-  "foreign_avg": 1.38,
-  "foreign_n": 48
+  "kr_avg": 1.84,
+  "kr_n": 31,
+  "foreign_avg": 1.36,
+  "foreign_n": 49
  },
  {
   "rank": 3,
@@ -36,10 +36,10 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.29,
-  "kr_n": 161,
-  "foreign_avg": 1.32,
-  "foreign_n": 101
+  "kr_avg": 1.31,
+  "kr_n": 157,
+  "foreign_avg": 1.33,
+  "foreign_n": 102
  },
  {
   "rank": 4,
@@ -50,10 +50,10 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.55,
+  "kr_avg": 0.54,
   "kr_n": 1,
-  "foreign_avg": 1.35,
-  "foreign_n": 71
+  "foreign_avg": 1.37,
+  "foreign_n": 70
  },
  {
   "rank": 5,
@@ -78,7 +78,7 @@
   "format": "릴스",
   "hook": "경고·실수형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.96,
+  "kr_avg": 0.94,
   "kr_n": 6,
   "foreign_avg": 1.26,
   "foreign_n": 15
@@ -92,23 +92,23 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.39,
+  "kr_avg": 1.38,
   "kr_n": 11,
   "foreign_avg": 0.58,
   "foreign_n": 13
  },
  {
   "rank": 8,
-  "topic": "초보·투자마인드",
-  "kind": "국내 검증 주제",
+  "topic": "테슬라",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
-  "title_idea": "[오늘] 초보·투자마인드에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
+  "title_idea": "테슬라 투자할 때 절대 하면 안 되는 실수",
+  "format": "릴스",
+  "hook": "경고·실수형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.4,
-  "kr_n": 15,
-  "foreign_avg": 0.74,
-  "foreign_n": 8
+  "kr_avg": 0.4,
+  "kr_n": 10,
+  "foreign_avg": 1.55,
+  "foreign_n": 6
  }
 ]
