@@ -1,6 +1,24 @@
 [
  {
   "geo": "KR",
+  "term": "거창군",
+  "traffic": 5000,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "거창군, AI·드론·로봇 실증수도 조성 본격화…항공우주·방산 전문가 총집결",
+  "news_link": "https://www.yna.co.kr/view/RPR20261223006600353"
+ },
+ {
+  "geo": "KR",
+  "term": "렉스턴",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "KGM, 렉스턴 PHEV 4390만원 승부수…\"글로벌 8만대 도전\"",
+  "news_link": "https://zdnet.co.kr/view/?no=20261223124756"
+ },
+ {
+  "geo": "KR",
   "term": "005930",
   "traffic": 2000,
   "topics": "AI·반도체",
@@ -10,30 +28,12 @@
  },
  {
   "geo": "KR",
-  "term": "거창군",
-  "traffic": 2000,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "거창군, AI·드론·로봇 실증수도 조성 본격화…항공우주·방산 전문가 총집결",
-  "news_link": "https://www.yna.co.kr/view/RPR20261223006600353"
- },
- {
-  "geo": "KR",
   "term": "유강남",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "‘핵심 전력’ 잃은 LG, 새 판짜기 시동",
-  "news_link": "https://www.segye.com/newsView/20261222516059"
- },
- {
-  "geo": "KR",
-  "term": "재판소원",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "[속보] 헌재, 첫 재판소원서 대법원 판결 취소‥\"재판받을 권리 침해\"",
-  "news_link": "https://imnews.imbc.com/news/2026/society/article/10002686_36918.html"
+  "news_title": "'80억 포수' 였던 유강남 앞에 놓인 두 개의 길...1억원? 5000만원? 마지막 자존심 살릴 수 있을까",
+  "news_link": "https://mhnse.com/news/articleView.html?idxno=1737427"
  },
  {
   "geo": "KR",
@@ -43,15 +43,6 @@
   "econ": false,
   "news_title": "’푸바오’ 쌍둥이 동생 잘 지낼까?…중국 적응 영상 보니",
   "news_link": "https://www.yonhapnewstv.co.kr/news/AKR20261223132236DFb"
- },
- {
-  "geo": "KR",
-  "term": "강동윤",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "강동윤·오유진 9단 백년가약…바둑 '세계 챔피언' 부부 탄생",
-  "news_link": "https://www.yna.co.kr/view/AKR20261223094200007"
  },
  {
   "geo": "KR",
@@ -74,11 +65,20 @@
  {
   "geo": "KR",
   "term": "청년문화예술패스",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "보은군, 청년문화예술패스 사업 활성화 전국 우수기관 선정",
   "news_link": "https://www.yna.co.kr/view/RPR20261222003600353"
+ },
+ {
+  "geo": "KR",
+  "term": "휴머노이드 로봇",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "로봇 400대, 24시간 설거지 연습…한대의 실수, 모두가 배운다",
+  "news_link": "https://www.donga.com/news/Physical+AI/article/all/20261223/135253117/2"
  },
  {
   "geo": "KR",
@@ -88,15 +88,6 @@
   "econ": false,
   "news_title": "헌재, '방통위원장 자동면직' 이진숙 헌법소원 각하",
   "news_link": "https://imnews.imbc.com/news/2026/society/article/10002698_36918.html"
- },
- {
-  "geo": "US",
-  "term": "weather tornado warning",
-  "traffic": 10000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Tornado watch issued for much of Oklahoma on Tuesday",
-  "news_link": "https://okcfox.com/news/local/tornado-watch-issued-for-much-of-oklahoma-until-9-pm-tongiht"
  },
  {
   "geo": "US",
@@ -110,20 +101,11 @@
  {
   "geo": "US",
   "term": "earthquake today",
-  "traffic": 500,
+  "traffic": 200,
   "topics": "",
   "econ": false,
   "news_title": "Early Morning Quake Rocks Inland Empire: Did You Feel It?",
   "news_link": "https://patch.com/california/lakeelsinore-wildomar/early-morning-quake-rocks-socal-did-you-feel-it"
- },
- {
-  "geo": "US",
-  "term": "grease",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "How Frankie Valli and ‘Jersey Boys’ Hit a High Note on Broadway",
-  "news_link": "https://www.nytimes.com/2026/12/21/theater/jersey-boys-frankie-valli-broadway.html"
  },
  {
   "geo": "US",
@@ -145,6 +127,24 @@
  },
  {
   "geo": "US",
+  "term": "weather near me",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "LIVE COVERAGE: North Texas severe weather threat",
+  "news_link": "https://www.fox4news.com/live-blog/weather/live-updates-tornado-watch-issued-north-texas"
+ },
+ {
+  "geo": "US",
+  "term": "defense rankings week 16",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "Fantasy football pickups: Mendoza, Wilson lead the way for Week 16",
+  "news_link": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50847554/fantasy-football-waivers-free-agent-pickups-nfl-week-16"
+ },
+ {
+  "geo": "US",
   "term": "ea",
   "traffic": 100,
   "topics": "",
@@ -163,20 +163,20 @@
  },
  {
   "geo": "US",
+  "term": "melbourne united",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "Melbourne United's streak over as Hickey's Hawks reign supreme",
+  "news_link": "https://www.espn.com/nbl/story/_/id/50835631/nbl-hawks-end-united-win-streak"
+ },
+ {
+  "geo": "US",
   "term": "power outage",
   "traffic": 100,
   "topics": "",
   "econ": false,
   "news_title": "Live Map: Track power outages due to severe storms",
   "news_link": "https://www.wdsu.com/article/louisiana-power-outages-live-map-tracking-severe-weather-dec-23/74778149"
- },
- {
-  "geo": "US",
-  "term": "weather near me",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "LIVE COVERAGE: North Texas severe weather threat",
-  "news_link": "https://www.fox4news.com/live-blog/weather/live-updates-tornado-watch-issued-north-texas"
  }
 ]
