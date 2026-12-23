@@ -1,63 +1,823 @@
 [
  {
-  "source": "다음 뉴스",
-  "section": "데일리안",
+  "source": "머니투데이",
+  "section": "전체",
   "region": "KR",
-  "title": "비수도권 中企 청년미래적금 기여금 25% 소급…내년 1월 8일까지 신청",
-  "link": "https://v.daum.net/v/20261223093206908",
+  "title": "나주시, 호남권 반도체 국가산단 배후로 '노안 산단' 거점화 박차",
+  "link": "https://www.mt.co.kr/policy/2026/12/23/2026122309560136909",
+  "topics": "AI·반도체",
+  "popular": false,
+  "published": "12/23 10:05"
+ },
+ {
+  "source": "머니투데이",
+  "section": "전체",
+  "region": "KR",
+  "title": "[속보]韓총리 \"수도권 공공기관 340개 중 174개 기관 지방이전…3만5000명 규모\"",
+  "link": "https://www.mt.co.kr/politics/2026/12/23/2026122310031526848",
   "topics": "",
   "popular": false,
-  "published": "12/23 09:32"
+  "published": "12/23 10:05"
  },
  {
   "source": "다음 뉴스",
-  "section": "이투데이",
+  "section": "경향신문",
   "region": "KR",
-  "title": "셀트리온 ‘베그젤마’, 유럽 2년 연속 처방 1위…EU5 점유율 34%",
-  "link": "https://v.daum.net/v/20261223093203897",
+  "title": "손님 오면 물건 숨기고, 오븐까지 수납공간으로···한국인, 31개국 중 1위",
+  "link": "https://v.daum.net/v/20261223100533781",
   "topics": "",
   "popular": false,
-  "published": "12/23 09:32"
+  "published": "12/23 10:05"
  },
  {
   "source": "다음 뉴스",
-  "section": "에너지경제",
+  "section": "아이뉴스24",
   "region": "KR",
-  "title": "경제계 “내년 경제정책방향 환영”…규제·노동·사업재편 후속책 주문",
-  "link": "https://v.daum.net/v/20261223093152892",
+  "title": "이재용 주식가치 39조원 '1위'⋯최태원·조현준 톱10 진입",
+  "link": "https://v.daum.net/v/20261223100533780",
   "topics": "",
   "popular": false,
-  "published": "12/23 09:31"
- },
- {
-  "source": "다음 뉴스",
-  "section": "메트로경제",
-  "region": "KR",
-  "title": "내년 517억달러 외화빚, ‘품절남’ 한국 기업 웃음 사라질까",
-  "link": "https://v.daum.net/v/20261223093135883",
-  "topics": "환율·달러",
-  "popular": false,
-  "published": "12/23 09:31"
+  "published": "12/23 10:05"
  },
  {
   "source": "다음 뉴스",
   "section": "뉴시스",
   "region": "KR",
-  "title": "금호건설, 성탄절 맞아 지역사회에 이불·목도리 기부",
-  "link": "https://v.daum.net/v/20261223093124874",
+  "title": "모호한 사유로 계약 해지·마일리지 종료…금융투자 불공정약관 시정 요청",
+  "link": "https://v.daum.net/v/20261223100531773",
   "topics": "",
   "popular": false,
-  "published": "12/23 09:31"
+  "published": "12/23 10:05"
  },
  {
   "source": "다음 뉴스",
-  "section": "전자신문",
+  "section": "국제신문",
   "region": "KR",
-  "title": "롯데쇼핑, 주주 우대 멤버십 2회차 운영…혜택 확대",
-  "link": "https://v.daum.net/v/20261223093122866",
+  "title": "해양환경공단·대한무역투자진흥공사 등 14개 공공기관 부산으로 이전",
+  "link": "https://v.daum.net/v/20261223100531774",
   "topics": "",
   "popular": false,
-  "published": "12/23 09:31"
+  "published": "12/23 10:05"
+ },
+ {
+  "source": "다음 뉴스",
+  "section": "헤럴드경제",
+  "region": "KR",
+  "title": "BYD 딜러 첫 1만대 출고…DT네트웍스, 고객 1000명 영화관 초청",
+  "link": "https://v.daum.net/v/20261223100530772",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:05"
+ },
+ {
+  "source": "다음 뉴스",
+  "section": "헤럴드경제",
+  "region": "KR",
+  "title": "외국인 13거래일 만에 ‘사자’ 전환…코스피 2.45% 급등, 5300선 탈환 [투자360]",
+  "link": "https://v.daum.net/v/20261223100528770",
+  "topics": "국내 대형주",
+  "popular": false,
+  "published": "12/23 10:05"
+ },
+ {
+  "source": "다음 뉴스",
+  "section": "신아일보",
+  "region": "KR",
+  "title": "KGC, 국가유산청과 맞손…인삼문화 유네스코 등재 추진",
+  "link": "https://v.daum.net/v/20261223100525769",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:05"
+ },
+ {
+  "source": "다음 뉴스",
+  "section": "헤럴드경제",
+  "region": "KR",
+  "title": "포용금융 주문 1년 만에…카드사 5곳 중 4곳 ‘사장님 대출 금리’ 올랐다 [머니뭐니]",
+  "link": "https://v.daum.net/v/20261223100524767",
+  "topics": "금리·연준",
+  "popular": false,
+  "published": "12/23 10:05"
+ },
+ {
+  "source": "아시아경제",
+  "section": "증권",
+  "region": "KR",
+  "title": "\"원칙·절차 없는 지방이전 반대\"…공제회·KIC 노조 규탄",
+  "link": "https://view.asiae.co.kr/article/2026122310042332783",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:04"
+ },
+ {
+  "source": "뉴시스",
+  "section": "경제",
+  "region": "KR",
+  "title": "엔화, 美 금리인상 계속 관측에 1달러=161엔대 중반 하락 출발",
+  "link": "https://www.newsis.com/view/NISX20261223_0003920686",
+  "topics": "금리·연준, 환율·달러",
+  "popular": false,
+  "published": "12/23 10:04"
+ },
+ {
+  "source": "뉴시스",
+  "section": "금융",
+  "region": "KR",
+  "title": "인카금융서비스, 설계사 교육체계 정비…사내강사 25명 선발",
+  "link": "https://www.newsis.com/view/NISX20261223_0003920629",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:04"
+ },
+ {
+  "source": "머니투데이",
+  "section": "전체",
+  "region": "KR",
+  "title": "법무법인 바른, 인도 로펌 ELP와 업무협약 체결",
+  "link": "https://www.mt.co.kr/society/2026/12/23/2026122309221860268",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:03"
+ },
+ {
+  "source": "뉴시스",
+  "section": "금융",
+  "region": "KR",
+  "title": "서학개미 '최애' 바뀌었다…코인株 버리고 ETF 담아",
+  "link": "https://www.newsis.com/view/NISX20261223_0003920620",
+  "topics": "ETF·지수투자",
+  "popular": false,
+  "published": "12/23 10:03"
+ },
+ {
+  "source": "연합인포맥스",
+  "section": "전체",
+  "region": "KR",
+  "title": "카카오엔터, 웹툰·웹소설 사업 물적분할해 픽코마에 매각",
+  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450978",
+  "topics": "국내 대형주",
+  "popular": false,
+  "published": "12/23 10:03"
+ },
+ {
+  "source": "연합인포맥스",
+  "section": "전체",
+  "region": "KR",
+  "title": "포스코인터, 인니 가스전 1.2억달러에 인수…트리플코어 박차",
+  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450977",
+  "topics": "환율·달러",
+  "popular": false,
+  "published": "12/23 10:03"
+ },
+ {
+  "source": "머니투데이",
+  "section": "전체",
+  "region": "KR",
+  "title": "\"AI로 감염병 조기 감지·200일 내 백신 개발\"…질병청, AX 전략 수립",
+  "link": "https://www.mt.co.kr/thebio/2026/12/23/2026122308570244060",
+  "topics": "AI·반도체",
+  "popular": false,
+  "published": "12/23 10:02"
+ },
+ {
+  "source": "파이낸셜뉴스",
+  "section": "경제",
+  "region": "KR",
+  "title": "[속보] 한 총리 \"한국은행 등은 기관 상황 따라 협의해 이전 추진\"",
+  "link": "https://www.fnnews.com/news/202612230957081327",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:02"
+ },
+ {
+  "source": "뉴시스",
+  "section": "경제",
+  "region": "KR",
+  "title": "지방이전 직원에 월 최대 90만원…아파트 특공은 빠져[공공기관 이전]",
+  "link": "https://www.newsis.com/view/NISX20261223_0003920631",
+  "topics": "부동산",
+  "popular": false,
+  "published": "12/23 10:02"
+ },
+ {
+  "source": "뉴시스",
+  "section": "경제",
+  "region": "KR",
+  "title": "\"100% 복귀\" 선언한 젠슨 황… 엔비디아, '반도체 임대' 승부수 던졌다",
+  "link": "https://www.newsis.com/view/NISX20261223_0003920387",
+  "topics": "AI·반도체",
+  "popular": false,
+  "published": "12/23 10:02"
+ },
+ {
+  "source": "뉴시스",
+  "section": "금융",
+  "region": "KR",
+  "title": "미·중 반도체 갈등에 희토류·요소수株 급등…유니온머티리얼 '上'",
+  "link": "https://www.newsis.com/view/NISX20261223_0003920667",
+  "topics": "AI·반도체",
+  "popular": false,
+  "published": "12/23 10:02"
+ },
+ {
+  "source": "뉴시스",
+  "section": "경제",
+  "region": "KR",
+  "title": "한은·예보·서금원·한국공항공사·마사회…174곳 옮긴다[공공기관 이전]",
+  "link": "https://www.newsis.com/view/NISX20261223_0003920655",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:02"
+ },
+ {
+  "source": "파이낸셜뉴스",
+  "section": "경제",
+  "region": "KR",
+  "title": "부산진해경제자유구역 홍보관 인기...방문객 1년 새 41.2% 증가",
+  "link": "https://www.fnnews.com/news/202612230952156827",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:01"
+ },
+ {
+  "source": "파이낸셜뉴스",
+  "section": "경제",
+  "region": "KR",
+  "title": "[속보] 정부, 한국은행 세종 이전 확정..공공기관 이전 명단에 포함",
+  "link": "https://www.fnnews.com/news/202612230942053216",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:01"
+ },
+ {
+  "source": "연합인포맥스",
+  "section": "전체",
+  "region": "KR",
+  "title": "한은 세종 이전 공식화…신현송 총재 메시지 주시",
+  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450976",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:01"
+ },
+ {
+  "source": "MarketWatch",
+  "section": "Top Stories",
+  "region": "US",
+  "title": "Is it fair to ask a family member for a loan right before Christmas?",
+  "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "머니투데이",
+  "section": "전체",
+  "region": "KR",
+  "title": "\"우리 개 쳤으니 인사사고, 경찰 불러달라\"…운전자에게 따진 견주 부부",
+  "link": "https://www.mt.co.kr/society/2026/12/23/2026122309475285782",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "머니투데이",
+  "section": "전체",
+  "region": "KR",
+  "title": "우주서 '셀카' 찍는 토종 위성카메라, 유럽 간다…스텝랩 첫 해외 수출",
+  "link": "https://www.mt.co.kr/future/2026/12/23/2026122308400364355",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "머니투데이",
+  "section": "전체",
+  "region": "KR",
+  "title": "LG전자, 폴란드서 히트펌프 만든다…유럽 현지 공략 속도",
+  "link": "https://www.mt.co.kr/industry/2026/12/23/2026122309004851728",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "아시아경제",
+  "section": "경제",
+  "region": "KR",
+  "title": "통폐합하면 임금 더 올려준다…공공기관 최대 5.9% 인상",
+  "link": "https://view.asiae.co.kr/article/2026122309560455086",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "아시아경제",
+  "section": "경제",
+  "region": "KR",
+  "title": "안덕수 국세청장 \"체납관리단, 국가 재정수입 촘촘 관리하는 디딤돌\"",
+  "link": "https://view.asiae.co.kr/article/2026122309290879434",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "아시아경제",
+  "section": "경제",
+  "region": "KR",
+  "title": "\"경영정책 바뀌면 마일리지 끝\"…증권·신탁사 불공정 약관 무더기 시정 요청",
+  "link": "https://view.asiae.co.kr/article/2026122308443305171",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "파이낸셜뉴스",
+  "section": "증권",
+  "region": "KR",
+  "title": "KODEX 미국AI에이전트액티브, 메타·앤스로픽에 집중…42.6% 편입",
+  "link": "https://www.fnnews.com/news/202612230956430296",
+  "topics": "AI·반도체, 빅테크",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "연합인포맥스",
+  "section": "전체",
+  "region": "KR",
+  "title": "공정위, 금융투자업자 불공정 약관 36개 조항 시정 요청",
+  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450968",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "연합인포맥스",
+  "section": "전체",
+  "region": "KR",
+  "title": "[인터뷰] 도이치운용 대표 \"주식·채권·부동산 구분은 옛날식…TPA가 미래\"",
+  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450966",
+  "topics": "부동산",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "연합인포맥스",
+  "section": "전체",
+  "region": "KR",
+  "title": "LG전자, 폴란드에 히트펌프 생산라인 신설…내년 1월 가동",
+  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450967",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "연합인포맥스",
+  "section": "전체",
+  "region": "KR",
+  "title": "2차 공공기관 지방 이전 지역별 배치 결과",
+  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450973",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "이투데이",
+  "section": "증권",
+  "region": "KR",
+  "title": "[특징주] 공공기관 지방이전 기대에 건설주 강세⋯현대건설 8.67%↑",
+  "link": "https://www.etoday.co.kr/news/view/2664399",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "동아일보",
+  "section": "경제",
+  "region": "KR",
+  "title": "담소, 겨울 신메뉴 ‘얼큰 순대국’ 출시…직영점서 우선 판매",
+  "link": "https://www.donga.com/news/Economy/article/all/20261222/135248717/1",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 10:00"
+ },
+ {
+  "source": "동아일보",
+  "section": "경제",
+  "region": "KR",
+  "title": "600㎏ 들고 두발로 걷는다…‘키 290㎝’ 슈퍼로봇 공개",
+  "link": "https://www.donga.com/news/Economy/article/all/20261223/135252869/1",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:59"
+ },
+ {
+  "source": "조선비즈",
+  "section": "전체",
+  "region": "KR",
+  "title": "라온시큐어, 양자내성암호 진단·전환 솔루션 2종 출시",
+  "link": "https://biz.chosun.com/it-science/ict/2026/12/23/NWXBXOEAPND2VDHZO4CPMMBBGE/",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:58"
+ },
+ {
+  "source": "연합뉴스",
+  "section": "경제",
+  "region": "KR",
+  "title": "한화운용 'PLUS 머니마켓액티브' ETF, 순자산 1조원 돌파",
+  "link": "https://www.yna.co.kr/view/AKR20261223050800008",
+  "topics": "ETF·지수투자",
+  "popular": false,
+  "published": "12/23 09:57"
+ },
+ {
+  "source": "연합뉴스",
+  "section": "경제",
+  "region": "KR",
+  "title": "창원 마천산단, 국토부 노후 산단 재생사업 선정…180억 투입",
+  "link": "https://www.yna.co.kr/view/AKR20261223050100052",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:57"
+ },
+ {
+  "source": "조선비즈",
+  "section": "전체",
+  "region": "KR",
+  "title": "LS에코에너지 베트남 법인 올해 매출 3000억…신사업 속도낸다",
+  "link": "https://biz.chosun.com/industry/company/2026/12/23/BGPF2R5WAVHAJFED77LO3JULV4/",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:57"
+ },
+ {
+  "source": "조선비즈",
+  "section": "전체",
+  "region": "KR",
+  "title": "포스코DX, 사장 직속 AI 조직 신설… 제조업 AX·로봇 사업 강화",
+  "link": "https://biz.chosun.com/it-science/ict/2026/12/23/GFHMNJNEVJBXXNNSNA74S3ZEEI/",
+  "topics": "AI·반도체",
+  "popular": false,
+  "published": "12/23 09:57"
+ },
+ {
+  "source": "아시아경제",
+  "section": "증권",
+  "region": "KR",
+  "title": "코스피 상승출발…외인·기관 매수에 2%대↑",
+  "link": "https://view.asiae.co.kr/article/2026122309565866666",
+  "topics": "국내 대형주",
+  "popular": false,
+  "published": "12/23 09:57"
+ },
+ {
+  "source": "연합뉴스",
+  "section": "마켓",
+  "region": "KR",
+  "title": "코스피, 2%대 강세…'저가매수+외국인 순매수 전환'(종합)",
+  "link": "https://www.yna.co.kr/view/AKR20261223035351008",
+  "topics": "국내 대형주",
+  "popular": false,
+  "published": "12/23 09:56"
+ },
+ {
+  "source": "아시아경제",
+  "section": "증권",
+  "region": "KR",
+  "title": "\"일찍, 정기적으로, 꾸준히\" 신한증권이 공개한 '연금투자 십계명'",
+  "link": "https://view.asiae.co.kr/article/2026122309563060777",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:56"
+ },
+ {
+  "source": "이데일리",
+  "section": "증권",
+  "region": "KR",
+  "title": "시장이 흔들릴 때 커지는 저가 매수 관심…신용·미수 부담은 어떻게?",
+  "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=33882406645681472",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:55"
+ },
+ {
+  "source": "조선비즈",
+  "section": "전체",
+  "region": "KR",
+  "title": "AIが稼働費の調達に動く 自律性や意識巡り議論も",
+  "link": "https://biz.chosun.com/jp/jp-it/2026/12/23/OWBQJZVVIFGHVENBXFRWYZMQV4/",
+  "topics": "AI·반도체",
+  "popular": false,
+  "published": "12/23 09:54"
+ },
+ {
+  "source": "조선비즈",
+  "section": "전체",
+  "region": "KR",
+  "title": "철학자에 “돈 받고 일하겠다” 이메일…스스로 운영비 마련 나선 AI",
+  "link": "https://biz.chosun.com/it-science/ict/2026/12/23/VDCAZNXGNZCEHEIWKS5TGT7CVM/",
+  "topics": "AI·반도체",
+  "popular": false,
+  "published": "12/23 09:54"
+ },
+ {
+  "source": "연합뉴스",
+  "section": "경제",
+  "region": "KR",
+  "title": "[특징주] 美 반도체 수출통제법에 중국 보복 우려…희토류 관련주 강세",
+  "link": "https://www.yna.co.kr/view/AKR20261223048900008",
+  "topics": "AI·반도체",
+  "popular": false,
+  "published": "12/23 09:52"
+ },
+ {
+  "source": "조선비즈",
+  "section": "전체",
+  "region": "KR",
+  "title": "韓国住宅保証公社、革新成果と若者の提案を共有",
+  "link": "https://biz.chosun.com/jp/jp-realestate/2026/12/23/6YAF2E3EVFB3VDBW625OHKP4G4/",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:52"
+ },
+ {
+  "source": "조선비즈",
+  "section": "전체",
+  "region": "KR",
+  "title": "주택도시보증공사, ‘혁신의 날’ 개최… 국민 투표·청년 제안 공유",
+  "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/23/CDTTLVL6FZDEXLLTQPC37CZVAU/",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:52"
+ },
+ {
+  "source": "이투데이",
+  "section": "증권",
+  "region": "KR",
+  "title": "하나증권, 서울시 미취업 청년 130명에 건강검진 지원",
+  "link": "https://www.etoday.co.kr/news/view/2664402",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:52"
+ },
+ {
+  "source": "동아일보",
+  "section": "경제",
+  "region": "KR",
+  "title": "엔젤스헤이븐, 우간다 종자·염소 관리 교육…현지 조합원 첫 강사 참여",
+  "link": "https://www.donga.com/news/Economy/article/all/20261223/135252774/1",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:52"
+ },
+ {
+  "source": "헤럴드경제",
+  "section": "금융",
+  "region": "KR",
+  "title": "카카오뱅크서 팔린 증권사 금융상품, 올해 1조원 돌파",
+  "link": "https://biz.heraldcorp.com/article/10978067",
+  "topics": "국내 대형주",
+  "popular": false,
+  "published": "12/23 09:50"
+ },
+ {
+  "source": "이투데이",
+  "section": "증권",
+  "region": "KR",
+  "title": "제닉스로보틱스, 中 에스앤에스텍 법인 등 41억원 물류자동화 장비 수주",
+  "link": "https://www.etoday.co.kr/news/view/2664390",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:50"
+ },
+ {
+  "source": "이데일리",
+  "section": "증권",
+  "region": "KR",
+  "title": "1년 새 주식 가치 5181억 ‘껑충’…안철수, 100대 주식부호 등극",
+  "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03089766645681472",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:49"
+ },
+ {
+  "source": "연합뉴스",
+  "section": "경제",
+  "region": "KR",
+  "title": "소비자분쟁조정위, '취소 번복' 한강 수영대회 참가비 환급 결정",
+  "link": "https://www.yna.co.kr/view/AKR20261223043800030",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:47"
+ },
+ {
+  "source": "파이낸셜뉴스",
+  "section": "증권",
+  "region": "KR",
+  "title": "美 반도체 악재에도 코스피 급반등…외국인도 돌아왔다[fn오전시황]",
+  "link": "https://www.fnnews.com/news/202612230939552325",
+  "topics": "AI·반도체, 국내 대형주",
+  "popular": false,
+  "published": "12/23 09:47"
+ },
+ {
+  "source": "이투데이",
+  "section": "증권",
+  "region": "KR",
+  "title": "[특징주] 美 반도체 규제에 中 '반격' 예고… LS에코에너지·유니온 등 희토류株 급등",
+  "link": "https://www.etoday.co.kr/news/view/2664400",
+  "topics": "AI·반도체",
+  "popular": false,
+  "published": "12/23 09:46"
+ },
+ {
+  "source": "파이낸셜뉴스",
+  "section": "증권",
+  "region": "KR",
+  "title": "'슈링크'만으론 부족하다…미용의료기기株, 내년 승부 가를 '새 무기'는",
+  "link": "https://www.fnnews.com/news/202612230941119113",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:45"
+ },
+ {
+  "source": "CNBC",
+  "section": "Top News",
+  "region": "US",
+  "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+  "link": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+  "topics": "물가·경기",
+  "popular": false,
+  "published": "12/23 09:44"
+ },
+ {
+  "source": "이데일리",
+  "section": "증권",
+  "region": "KR",
+  "title": "한공회 ‘올해의 인물’에 이승환 삼일회계법인 AX 노드 리더",
+  "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03053686645681472",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:43"
+ },
+ {
+  "source": "이투데이",
+  "section": "증권",
+  "region": "KR",
+  "title": "[특징주] 규제 완화 기대에 손해보험주 연일 상승⋯한화손보 5%↑",
+  "link": "https://www.etoday.co.kr/news/view/2664383",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:42"
+ },
+ {
+  "source": "연합뉴스",
+  "section": "경제",
+  "region": "KR",
+  "title": "원주시 소상공인종합정보센터, 원도심 문화의 거리로 이전",
+  "link": "https://www.yna.co.kr/view/AKR20261223039800062",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:41"
+ },
+ {
+  "source": "인베스팅닷컴",
+  "section": "주식 시장",
+  "region": "KR",
+  "title": "[2027 증시 전망] ‘1만피’ 사라진 자리…’금리·외국인·주주환원’ 체크 포인트",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2217677",
+  "topics": "금리·연준",
+  "popular": false,
+  "published": "12/23 09:38"
+ },
+ {
+  "source": "SBS Biz",
+  "section": "경제",
+  "region": "KR",
+  "title": "코스피, 개장초 1%대 상승 출발…코스닥은 약보합세",
+  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905982&plink=RSSLINK&cooper=RSSREADER",
+  "topics": "국내 대형주",
+  "popular": false,
+  "published": "12/23 09:38"
+ },
+ {
+  "source": "매일경제",
+  "section": "증권",
+  "region": "KR",
+  "title": "우진플라임, GM·협력사 초청 기술세미나 개최…경량화 사출성형으로 양산 공략",
+  "link": "https://www.mk.co.kr/news/stock/12241006",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:37"
+ },
+ {
+  "source": "파이낸셜뉴스",
+  "section": "증권",
+  "region": "KR",
+  "title": "LG, 내년 연결 영업이익 39.6% 성장…목표가 상향",
+  "link": "https://www.fnnews.com/news/202612230914199327",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:37"
+ },
+ {
+  "source": "연합뉴스",
+  "section": "경제",
+  "region": "KR",
+  "title": "대학생 아이디어에 식품데이터를 더하다…식품진흥원 경진대회",
+  "link": "https://www.yna.co.kr/view/AKR20261223043200055",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:36"
+ },
+ {
+  "source": "연합뉴스",
+  "section": "마켓",
+  "region": "KR",
+  "title": "美 최대 전력망, 원전 16기분 부족…AI발 비상",
+  "link": "https://www.yna.co.kr/view/AKR20261223043500009",
+  "topics": "AI·반도체",
+  "popular": false,
+  "published": "12/23 09:36"
+ },
+ {
+  "source": "Bloomberg",
+  "section": "Markets",
+  "region": "US",
+  "title": "More Australians Selling Homes at Loss",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:36"
+ },
+ {
+  "source": "매일경제",
+  "section": "증권",
+  "region": "KR",
+  "title": "美증시 하락에도 코스피, 5200선 회복…외국인·기관 동반 매수",
+  "link": "https://www.mk.co.kr/news/stock/12241005",
+  "topics": "국내 대형주",
+  "popular": false,
+  "published": "12/23 09:35"
+ },
+ {
+  "source": "이데일리",
+  "section": "증권",
+  "region": "KR",
+  "title": "고대역폭메모리 웨이퍼 검사 수요 구체화…반도체 장비주 투자 기회를 찾는다면?",
+  "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=33879126645681472",
+  "topics": "AI·반도체",
+  "popular": false,
+  "published": "12/23 09:35"
+ },
+ {
+  "source": "Seeking Alpha",
+  "section": "Market Currents",
+  "region": "US",
+  "title": "Oil prices pop 3%-plus as attacks on shipping, infrastructure spread across Persian Gulf",
+  "link": "https://seekingalpha.com/news/4685986-oil-prices-pop-3-plus-as-attacks-on-shipping-infrastructure-spread-across-persian-gulf?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:35"
+ },
+ {
+  "source": "헤럴드경제",
+  "section": "금융",
+  "region": "KR",
+  "title": "[단독] 전북은행, 국내 금융권 최초 리플 페이먼츠 기반 해외송금 상용화 [은행권 해외송금 새판 짜기]",
+  "link": "https://biz.heraldcorp.com/article/10978029",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:33"
+ },
+ {
+  "source": "한국경제",
+  "section": "경제",
+  "region": "KR",
+  "title": "도미노피자, 26~28일 모든 피자 포장 주문 50% 할인",
+  "link": "https://www.hankyung.com/article/202612237037i",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:32"
+ },
+ {
+  "source": "동아일보",
+  "section": "경제",
+  "region": "KR",
+  "title": "SNS 가입 제한, 부모 ‘만 16세’ vs 청소년 ‘만 13세’…시각차 뚜렷",
+  "link": "https://www.donga.com/news/Economy/article/all/20261223/135252583/1",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:32"
+ },
+ {
+  "source": "동아일보",
+  "section": "경제",
+  "region": "KR",
+  "title": "강남 급매물 늘어도 ‘그림의 떡’…“강남불패 무너졌다 보긴 일러”",
+  "link": "https://www.donga.com/news/Economy/article/all/20261223/135252571/1",
+  "topics": "",
+  "popular": false,
+  "published": "12/23 09:32"
  },
  {
   "source": "MarketWatch",
@@ -70,214 +830,24 @@
   "published": "12/23 09:30"
  },
  {
-  "source": "아시아경제",
-  "section": "증권",
+  "source": "인베스팅닷컴",
+  "section": "주식 시장",
   "region": "KR",
-  "title": "크릿벤처스, 올해 AI 분야 17곳 투자",
-  "link": "https://view.asiae.co.kr/article/2026122309305710569",
-  "topics": "AI·반도체",
-  "popular": false,
-  "published": "12/23 09:30"
- },
- {
-  "source": "다음 뉴스",
-  "section": "아이뉴스24",
-  "region": "KR",
-  "title": "한국엡손, 창립 30주년 맞아 따뜻한 나눔⋯파트너사도 동참",
-  "link": "https://v.daum.net/v/20261223093050848",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:30"
- },
- {
-  "source": "다음 뉴스",
-  "section": "데일리안",
-  "region": "KR",
-  "title": "무신사, 패션 넘어 엔터·게임까지…IP 협업 거래액 184억원",
-  "link": "https://v.daum.net/v/20261223093050847",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:30"
- },
- {
-  "source": "머니투데이",
-  "section": "전체",
-  "region": "KR",
-  "title": "\"어쩐지 많이 보이더라\"..기아 PV5, 누적 판매 7만대 돌파",
-  "link": "https://www.mt.co.kr/industry/2026/12/23/2026122309233655960",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:29"
- },
- {
-  "source": "아시아경제",
-  "section": "증권",
-  "region": "KR",
-  "title": "미래에셋운용, TIGER 글로벌LLM액티브 ETF 상장 이후 32.74% 상승",
-  "link": "https://view.asiae.co.kr/article/2026122309295493194",
-  "topics": "ETF·지수투자",
-  "popular": false,
-  "published": "12/23 09:29"
- },
- {
-  "source": "아시아경제",
-  "section": "증권",
-  "region": "KR",
-  "title": "'블루포인트 투자' 알엑스·에스엔디스플레이, DCP 선정…최대 200억 확보",
-  "link": "https://view.asiae.co.kr/article/2026122309291582716",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:29"
- },
- {
-  "source": "머니투데이",
-  "section": "전체",
-  "region": "KR",
-  "title": "BBQ, 광운대와 손잡고 AI·로봇 F&B 혁신 나선다",
-  "link": "https://www.mt.co.kr/living/2026/12/23/2026122308565927507",
+  "title": "AI 칩 수출 규제에 美 증시 하락…미국 주식 선물 보합",
+  "link": "https://kr.investing.com/news/stock-market-news/article-2217661",
   "topics": "AI·반도체",
   "popular": false,
   "published": "12/23 09:28"
  },
  {
-  "source": "뉴시스",
-  "section": "금융",
+  "source": "매일경제",
+  "section": "증권",
   "region": "KR",
-  "title": "美반도체 급락에도 코스피 개장 초 2% 상승…기관·외인 '사자'",
-  "link": "https://www.newsis.com/view/NISX20261223_0003920549",
-  "topics": "AI·반도체, 국내 대형주, 급락·변동성",
-  "popular": false,
-  "published": "12/23 09:28"
- },
- {
-  "source": "연합인포맥스",
-  "section": "전체",
-  "region": "KR",
-  "title": "NDF, 1,336.20/ 1,336.60원…1.75원↓",
-  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450959",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:28"
- },
- {
-  "source": "CNBC",
-  "section": "Top News",
-  "region": "US",
-  "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
-  "link": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-  "topics": "물가·경기",
-  "popular": false,
-  "published": "12/23 09:27"
- },
- {
-  "source": "머니투데이",
-  "section": "전체",
-  "region": "KR",
-  "title": "\"올해는 제발\"…솔로 남녀가 꿈꾸는 크리스마스 데이트 1위는",
-  "link": "https://www.mt.co.kr/society/2026/12/23/2026122309185837965",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:27"
- },
- {
-  "source": "머니투데이",
-  "section": "전체",
-  "region": "KR",
-  "title": "스무살 '의성마늘햄', 지역상생에서 '2030'까지 잡았다...\"분절햄 1위\"",
-  "link": "https://www.mt.co.kr/living/2026/12/23/2026122309013228394",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:27"
- },
- {
-  "source": "머니투데이",
-  "section": "전체",
-  "region": "KR",
-  "title": "동구서 화순전남대병원까지 10분…2.9조 들여 '광역생활권' 만든다",
-  "link": "https://www.mt.co.kr/policy/2026/12/23/2026122223350475516",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:27"
- },
- {
-  "source": "연합인포맥스",
-  "section": "전체",
-  "region": "KR",
-  "title": "[외환] 글로벌 달러 숨 고르기…1,330원 중반대",
-  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450958",
-  "topics": "환율·달러",
-  "popular": false,
-  "published": "12/23 09:27"
- },
- {
-  "source": "뉴시스",
-  "section": "금융",
-  "region": "KR",
-  "title": "농협금융 차기 회장 인선…금융당국 전현직 고위관료 '3파전'",
-  "link": "https://www.newsis.com/view/NISX20261223_0003920465",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:26"
- },
- {
-  "source": "조선비즈",
-  "section": "전체",
-  "region": "KR",
-  "title": "[특징주] 리브스메드, 수술로봇 연내 허가 불투명해지자 26% 급락",
-  "link": "https://biz.chosun.com/stock/stock_general/2026/12/23/LGGYGPWPEZERNDWP7SO6MDISBM/",
-  "topics": "급락·변동성",
-  "popular": false,
-  "published": "12/23 09:25"
- },
- {
-  "source": "조선비즈",
-  "section": "전체",
-  "region": "KR",
-  "title": "원·달러 환율, 1.4원 내린 1337.9원",
-  "link": "https://biz.chosun.com/policy/policy_sub/2026/12/23/IK2PAHKNEBGO7JDVQVXENCLN3I/",
-  "topics": "환율·달러",
-  "popular": false,
-  "published": "12/23 09:25"
- },
- {
-  "source": "조선비즈",
-  "section": "전체",
-  "region": "KR",
-  "title": "[특징주] 제이에스링크, 북미 휴머노이드 영구자석 100억 공급 소식에 17% 급등",
-  "link": "https://biz.chosun.com/stock/stock_general/2026/12/23/VM6OPPUPRFEG5AXK5QL7BTKAA4/",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:25"
- },
- {
-  "source": "머니투데이",
-  "section": "전체",
-  "region": "KR",
-  "title": "\"같은 교회 권사라 믿었는데\"…가족 집까지 팔아 19억 건넨 식당 사장",
-  "link": "https://www.mt.co.kr/society/2026/12/23/2026122309030296143",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:25"
- },
- {
-  "source": "파이낸셜뉴스",
-  "section": "경제",
-  "region": "KR",
-  "title": "반도체 호황에 주식부호 100인 재산 18조 늘었다…1위 이재용 주식 재산은 얼마",
-  "link": "https://www.fnnews.com/news/202612230702106282",
+  "title": "[MK시그널] LG전자, AI 데이터센터 냉각 솔루션 및 로보틱스 신사업 모멘텀 부각 등에 주가 상승률 12.19% 기록",
+  "link": "https://www.mk.co.kr/news/stock/12240981",
   "topics": "AI·반도체",
   "popular": false,
   "published": "12/23 09:25"
- },
- {
-  "source": "조선비즈",
-  "section": "전체",
-  "region": "KR",
-  "title": "성탄절에 한파 전망… 남부엔 눈·비",
-  "link": "https://biz.chosun.com/topics/topics_social/2026/12/23/X2WTMSY3E5GRFEKCE2UMWD4SDQ/",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:24"
  },
  {
   "source": "동아일보",
@@ -288,66 +858,6 @@
   "topics": "",
   "popular": false,
   "published": "12/23 09:24"
- },
- {
-  "source": "조선비즈",
-  "section": "전체",
-  "region": "KR",
-  "title": "마라도나 사망 6년 만에 의료진 6명 유죄… 주치의에 징역 10년",
-  "link": "https://biz.chosun.com/international/global_people/2026/12/23/JVHW2PU4CNDN5ODQUERGYNKUNE/",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:23"
- },
- {
-  "source": "머니투데이",
-  "section": "전체",
-  "region": "KR",
-  "title": "아톤, 삼동보이스타운에 '아동 디지털 안전' 후원금 전달",
-  "link": "https://www.mt.co.kr/tech/2026/12/23/2026122309215874880",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:23"
- },
- {
-  "source": "연합인포맥스",
-  "section": "전체",
-  "region": "KR",
-  "title": "[뉴욕 마켓 브리핑](23일)",
-  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450957",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:23"
- },
- {
-  "source": "연합뉴스",
-  "section": "경제",
-  "region": "KR",
-  "title": "'구내식당' 넘어 안방 공략…급식업계, 간편식 메뉴 잇따라 출시",
-  "link": "https://www.yna.co.kr/view/AKR20261223031800030",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:22"
- },
- {
-  "source": "조선비즈",
-  "section": "전체",
-  "region": "KR",
-  "title": "サムスン物産、スマートビルに決済機能 トスと連携",
-  "link": "https://biz.chosun.com/jp/jp-realestate/2026/12/23/2MLV4LKGYBBPHCVQZ4FHAFV4NE/",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:22"
- },
- {
-  "source": "조선비즈",
-  "section": "전체",
-  "region": "KR",
-  "title": "삼성물산, 스마트빌딩 ‘바인드’에 결제 기능 도입",
-  "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/23/PGJCYG5MQBE5BGKE5TFEVO3ICI/",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:22"
  },
  {
   "source": "이투데이",
@@ -368,16 +878,6 @@
   "topics": "",
   "popular": false,
   "published": "12/23 09:22"
- },
- {
-  "source": "머니투데이",
-  "section": "전체",
-  "region": "KR",
-  "title": "8년간 딸 키운 전업 아빠, 양육권 원하자…아내 \"무슨 돈으로 키우게?\"",
-  "link": "https://www.mt.co.kr/society/2026/12/23/2026122308174243543",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:21"
  },
  {
   "source": "동아일보",
@@ -410,32 +910,12 @@
   "published": "12/23 09:20"
  },
  {
-  "source": "연합뉴스",
-  "section": "마켓",
+  "source": "한국경제",
+  "section": "증권",
   "region": "KR",
-  "title": "빗썸, 'AI 트레이드 킷' 누적 거래 1조원 돌파 기념 행사",
-  "link": "https://www.yna.co.kr/view/AKR20261223038700002",
-  "topics": "AI·반도체",
-  "popular": false,
-  "published": "12/23 09:19"
- },
- {
-  "source": "연합뉴스",
-  "section": "경제",
-  "region": "KR",
-  "title": "위성사진까지 동원…충남도, 비과세·감면 요건 위반 105억 추징",
-  "link": "https://www.yna.co.kr/view/AKR20261223038100063",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:18"
- },
- {
-  "source": "아시아경제",
-  "section": "경제",
-  "region": "KR",
-  "title": "\"해외 기술분쟁 부담 덜어준다\"…DB손보·코트라 협력",
-  "link": "https://view.asiae.co.kr/article/2026122309184610841",
-  "topics": "",
+  "title": "美반도체주 급락에도 코스피 상승 출발…삼성전자·하이닉스 강세",
+  "link": "https://www.hankyung.com/article/2026122369476",
+  "topics": "AI·반도체, 국내 대형주, 급락·변동성",
   "popular": false,
   "published": "12/23 09:18"
  },
@@ -446,26 +926,6 @@
   "title": "[밤 사이 해외뉴스]사람 눈 피해 '차세대 AI' 개발 방해?…앤스로픽 AI의 섬뜩한 가능성",
   "link": "https://www.hankyung.com/article/202612236915i",
   "topics": "AI·반도체",
-  "popular": false,
-  "published": "12/23 09:17"
- },
- {
-  "source": "뉴시스",
-  "section": "금융",
-  "region": "KR",
-  "title": "美반도체 급락에도…삼성전자 3%↑ SK하이닉스 2%↑",
-  "link": "https://www.newsis.com/view/NISX20261223_0003920501",
-  "topics": "AI·반도체, 국내 대형주, 급락·변동성",
-  "popular": false,
-  "published": "12/23 09:17"
- },
- {
-  "source": "이투데이",
-  "section": "증권",
-  "region": "KR",
-  "title": "코스피, 외국인·기관 동반 매수에 5200선 회복…삼전ㆍSK하닉 ↑",
-  "link": "https://www.etoday.co.kr/news/view/2664359",
-  "topics": "국내 대형주",
   "popular": false,
   "published": "12/23 09:17"
  },
@@ -490,26 +950,6 @@
   "published": "12/23 09:16"
  },
  {
-  "source": "동아일보",
-  "section": "경제",
-  "region": "KR",
-  "title": "기아 PV5, 글로벌 판매 7만대 돌파…유럽 전기 밴 1위 ‘질주’",
-  "link": "https://www.donga.com/news/Economy/article/all/20261223/135252364/1",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:16"
- },
- {
-  "source": "연합뉴스",
-  "section": "경제",
-  "region": "KR",
-  "title": "삼성물산, 토스페이먼츠 손잡고 공간·핀테크 융합서비스 개발",
-  "link": "https://www.yna.co.kr/view/AKR20261223036900003",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:15"
- },
- {
   "source": "한국경제",
   "section": "경제",
   "region": "KR",
@@ -518,26 +958,6 @@
   "topics": "",
   "popular": false,
   "published": "12/23 09:15"
- },
- {
-  "source": "파이낸셜뉴스",
-  "section": "증권",
-  "region": "KR",
-  "title": "삼성전자 주도 '제조 AX' 판 커진다…반도체·로봇·보안 공급사 주목",
-  "link": "https://www.fnnews.com/news/202612230909254224",
-  "topics": "AI·반도체, 국내 대형주",
-  "popular": false,
-  "published": "12/23 09:15"
- },
- {
-  "source": "연합뉴스",
-  "section": "경제",
-  "region": "KR",
-  "title": "식품업계, 전통문화 활용 확대…무형유산 후원·디저트 출시",
-  "link": "https://www.yna.co.kr/view/AKR20261223030200030",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:14"
  },
  {
   "source": "매일경제",
@@ -550,41 +970,11 @@
   "published": "12/23 09:14"
  },
  {
-  "source": "파이낸셜뉴스",
-  "section": "경제",
-  "region": "KR",
-  "title": "\"일해도 내 집 마련은 꿈?\" 청년 10명 중 9명 무주택, 1인 가구 20%는 '비주택' 거주",
-  "link": "https://www.fnnews.com/news/202612230803002525",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:13"
- },
- {
-  "source": "연합뉴스",
-  "section": "마켓",
-  "region": "KR",
-  "title": "\"앤트로픽 안전 시스템, 에이전트의 이탈 탐지 불충분\"",
-  "link": "https://www.yna.co.kr/view/AKR20261223033700009",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:12"
- },
- {
   "source": "한국경제",
   "section": "증권",
   "region": "KR",
   "title": "엠디에스코리아, 상장 첫날 장 초반 100%대 '급등'",
   "link": "https://www.hankyung.com/article/2026122369416",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:12"
- },
- {
-  "source": "파이낸셜뉴스",
-  "section": "경제",
-  "region": "KR",
-  "title": "인터넷으로 산 로또 고액 당첨금, 내년부터 온라인 수령 가능해진다",
-  "link": "https://www.fnnews.com/news/202612230801447311",
   "topics": "",
   "popular": false,
   "published": "12/23 09:12"
@@ -600,16 +990,6 @@
   "published": "12/23 09:12"
  },
  {
-  "source": "연합인포맥스",
-  "section": "전체",
-  "region": "KR",
-  "title": "엘-에리언 \"내가 젠슨 황이라면 밖으로 나오지 않았을 것\"",
-  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450955",
-  "topics": "AI·반도체",
-  "popular": false,
-  "published": "12/23 09:11"
- },
- {
   "source": "MarketWatch",
   "section": "Top Stories",
   "region": "US",
@@ -618,36 +998,6 @@
   "topics": "",
   "popular": false,
   "published": "12/23 09:10"
- },
- {
-  "source": "아시아경제",
-  "section": "경제",
-  "region": "KR",
-  "title": "박홍근 \"기획예산처 출범 1년…국민 체감할 변화로 답해야\"",
-  "link": "https://view.asiae.co.kr/article/2026122309103681822",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:10"
- },
- {
-  "source": "뉴시스",
-  "section": "금융",
-  "region": "KR",
-  "title": "펩트론, 월 1회 비만약 'PT403' 임상1상 첫 투여",
-  "link": "https://www.newsis.com/view/NISX20261223_0003920485",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:09"
- },
- {
-  "source": "이투데이",
-  "section": "증권",
-  "region": "KR",
-  "title": "한투운용, ACE ETF 대학생 서포터즈 2기 활동 성료",
-  "link": "https://www.etoday.co.kr/news/view/2664351",
-  "topics": "ETF·지수투자",
-  "popular": false,
-  "published": "12/23 09:09"
  },
  {
   "source": "매일경제",
@@ -670,32 +1020,12 @@
   "published": "12/23 09:08"
  },
  {
-  "source": "연합인포맥스",
-  "section": "전체",
-  "region": "KR",
-  "title": "[이재명 경제학③] 산업 정책의 귀환…잠재성장률 3%의 승부수",
-  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450954",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:08"
- },
- {
   "source": "인베스팅닷컴",
   "section": "주식 시장",
   "region": "KR",
   "title": "[오늘(23일) 날씨] 출근길 빙판·안개 주의…수도권·충북 초미세먼지 ’나쁨’",
   "link": "https://kr.investing.com/news/stock-market-news/article-2217654",
   "topics": "",
-  "popular": false,
-  "published": "12/23 09:07"
- },
- {
-  "source": "이투데이",
-  "section": "증권",
-  "region": "KR",
-  "title": "DB證 “삼성SDI, ESS 수주 늘었지만 전기차 배터리 부진⋯목표가↓”",
-  "link": "https://www.etoday.co.kr/news/view/2664343",
-  "topics": "2차전지",
   "popular": false,
   "published": "12/23 09:07"
  },
@@ -740,61 +1070,11 @@
   "published": "12/23 09:06"
  },
  {
-  "source": "파이낸셜뉴스",
-  "section": "증권",
-  "region": "KR",
-  "title": "퇴직연금 75%가 원리금보장형…신한증권, '연금투자 십계명' 제시",
-  "link": "https://www.fnnews.com/news/202612230858348696",
-  "topics": "연금·절세",
-  "popular": false,
-  "published": "12/23 09:06"
- },
- {
-  "source": "파이낸셜뉴스",
-  "section": "증권",
-  "region": "KR",
-  "title": "지투지바이오, 메타바이오메드 공개매수 무산…489억원 회수",
-  "link": "https://www.fnnews.com/news/202612230853331513",
-  "topics": "빅테크",
-  "popular": false,
-  "published": "12/23 09:06"
- },
- {
-  "source": "파이낸셜뉴스",
-  "section": "증권",
-  "region": "KR",
-  "title": "\"실리콘투, AI 시대에도 대체 불가한 유통 경쟁력…내년 매출 2조 육박\"",
-  "link": "https://www.fnnews.com/news/202612230845321131",
-  "topics": "AI·반도체",
-  "popular": false,
-  "published": "12/23 09:06"
- },
- {
   "source": "한국경제",
   "section": "경제",
   "region": "KR",
   "title": "상미당홀딩스, 서울 환경공무관에 호빵 3만1800개 전달",
   "link": "https://www.hankyung.com/article/202612236939i",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:05"
- },
- {
-  "source": "연합인포맥스",
-  "section": "전체",
-  "region": "KR",
-  "title": "[LCR의 덫-②] '10년 고정금리'로는 해결 어려워…'부내 유동화' 주목",
-  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450953",
-  "topics": "금리·연준",
-  "popular": false,
-  "published": "12/23 09:05"
- },
- {
-  "source": "연합인포맥스",
-  "section": "전체",
-  "region": "KR",
-  "title": "[LCR의 덫-①] 은행채 260조 '만기 폭탄'…빚 늘리는 은행권",
-  "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450952",
   "topics": "",
   "popular": false,
   "published": "12/23 09:05"
@@ -810,41 +1090,11 @@
   "published": "12/23 09:03"
  },
  {
-  "source": "아시아경제",
-  "section": "증권",
-  "region": "KR",
-  "title": "코스닥, 1.38P 오른 745.65 출발(0.19%↑)",
-  "link": "https://view.asiae.co.kr/article/2026122309032547896",
-  "topics": "국내 대형주",
-  "popular": false,
-  "published": "12/23 09:03"
- },
- {
-  "source": "뉴시스",
-  "section": "금융",
-  "region": "KR",
-  "title": "하나證 \"대한항공, 내년 유가 하락·합병 시너지 기대…목표가 4만5000원\"",
-  "link": "https://www.newsis.com/view/NISX20261223_0003920454",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:03"
- },
- {
   "source": "매일경제",
   "section": "증권",
   "region": "KR",
   "title": "토마토시스템, 전 직원 AI 실무교육 완료…AX 전환 속도",
   "link": "https://www.mk.co.kr/news/stock/12240941",
-  "topics": "AI·반도체",
-  "popular": false,
-  "published": "12/23 09:02"
- },
- {
-  "source": "아시아경제",
-  "section": "증권",
-  "region": "KR",
-  "title": "폴라리스오피스, 소방청 문서 80만건 HWPX 전환…공공 AI 시장 공략",
-  "link": "https://view.asiae.co.kr/article/2026122309025341887",
   "topics": "AI·반도체",
   "popular": false,
   "published": "12/23 09:02"
@@ -868,26 +1118,6 @@
   "topics": "",
   "popular": false,
   "published": "12/23 09:01"
- },
- {
-  "source": "뉴시스",
-  "section": "금융",
-  "region": "KR",
-  "title": "[속보]코스피, 27.23포인트(0.53%) 오른 5200.64 출발",
-  "link": "https://www.newsis.com/view/NISX20261223_0003920431",
-  "topics": "국내 대형주",
-  "popular": false,
-  "published": "12/23 09:01"
- },
- {
-  "source": "동아일보",
-  "section": "경제",
-  "region": "KR",
-  "title": "펜타시큐리티·크립토랩, 양자내성암호 상용화 협력…서울·도쿄에 전환 센터 개소 예정",
-  "link": "https://www.donga.com/news/Economy/article/all/20261222/135248415/1",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 09:00"
  },
  {
   "source": "SBS Biz",
@@ -950,36 +1180,6 @@
   "published": "12/23 08:55"
  },
  {
-  "source": "인베스팅닷컴",
-  "section": "주식 시장",
-  "region": "KR",
-  "title": "Coles Group, 경쟁사 Woolworths 사이버 사고에 매출 증가 전망",
-  "link": "https://kr.investing.com/news/stock-market-news/article-2217634",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 08:53"
- },
- {
-  "source": "한국경제",
-  "section": "증권",
-  "region": "KR",
-  "title": "초고수들, LG전자·SK하이닉스 '콕'…코스피 곱버스 발빠르게 차익실현",
-  "link": "https://www.hankyung.com/article/202612236803i",
-  "topics": "AI·반도체, 국내 대형주",
-  "popular": false,
-  "published": "12/23 08:53"
- },
- {
-  "source": "동아일보",
-  "section": "경제",
-  "region": "KR",
-  "title": "‘양자 위협’ 우려 덜었나…비트코인 6% 급등, 6500만원선 회복",
-  "link": "https://www.donga.com/news/Economy/article/all/20261223/135252154/1",
-  "topics": "비트코인",
-  "popular": false,
-  "published": "12/23 08:52"
- },
- {
   "source": "매일경제",
   "section": "경제",
   "region": "KR",
@@ -998,16 +1198,6 @@
   "topics": "",
   "popular": false,
   "published": "12/23 08:45"
- },
- {
-  "source": "동아일보",
-  "section": "경제",
-  "region": "KR",
-  "title": "바이브컴퍼니, 93억 규모 시민참여 정책 AI 플랫폼 개발",
-  "link": "https://www.donga.com/news/Economy/article/all/20261222/135248502/1",
-  "topics": "AI·반도체",
-  "popular": false,
-  "published": "12/23 08:40"
  },
  {
   "source": "이데일리",
@@ -1040,16 +1230,6 @@
   "published": "12/23 08:36"
  },
  {
-  "source": "이데일리",
-  "section": "증권",
-  "region": "KR",
-  "title": "'식품 제조' 엠디에스코리아, 23일 코스닥 데뷔[오늘상장]",
-  "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02761766645681472",
-  "topics": "국내 대형주",
-  "popular": false,
-  "published": "12/23 08:26"
- },
- {
   "source": "CNBC",
   "section": "Top News",
   "region": "US",
@@ -1070,14 +1250,14 @@
   "published": "12/23 08:22"
  },
  {
-  "source": "매일경제",
-  "section": "증권",
+  "source": "헤럴드경제",
+  "section": "금융",
   "region": "KR",
-  "title": "“우주서 첫 촬영 성공했다”…누리호 5차 발사체서 찍은 아름다운 지구",
-  "link": "https://www.mk.co.kr/news/stock/12240921",
-  "topics": "",
+  "title": "빗썸, ‘AI 트레이드 킷’ 거래대금 1조원 돌파…수수료 무료 이벤트",
+  "link": "https://biz.heraldcorp.com/article/10977881",
+  "topics": "AI·반도체",
   "popular": false,
-  "published": "12/23 08:21"
+  "published": "12/23 08:22"
  },
  {
   "source": "Bloomberg",
@@ -1100,16 +1280,6 @@
   "published": "12/23 08:20"
  },
  {
-  "source": "이데일리",
-  "section": "증권",
-  "region": "KR",
-  "title": "13세에 308억, 3세에 145억...국내 최연소 주식 슈퍼리치",
-  "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02728966645681472",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 08:16"
- },
- {
   "source": "CNBC",
   "section": "Top News",
   "region": "US",
@@ -1118,16 +1288,6 @@
   "topics": "",
   "popular": false,
   "published": "12/23 08:12"
- },
- {
-  "source": "매일경제",
-  "section": "증권",
-  "region": "KR",
-  "title": "“산타는 오지 않았다?”…올해 증시 고점에 물린 개미들 한숨",
-  "link": "https://www.mk.co.kr/news/stock/12240919",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 08:11"
  },
  {
   "source": "SBS Biz",
@@ -1188,26 +1348,6 @@
   "topics": "",
   "popular": false,
   "published": "12/23 08:02"
- },
- {
-  "source": "동아일보",
-  "section": "경제",
-  "region": "KR",
-  "title": "마통 쓰는 직장인들 연말이 더 춥다…금리 8% 눈앞에 ‘발동동’",
-  "link": "https://www.donga.com/news/Economy/article/all/20261223/135251885/1",
-  "topics": "금리·연준",
-  "popular": false,
-  "published": "12/23 08:01"
- },
- {
-  "source": "매일경제",
-  "section": "증권",
-  "region": "KR",
-  "title": "LG헬로비전, 연말 ‘마음나눔 더블기부’로 9천만원 모금…네티즌 참여 37%↑",
-  "link": "https://www.mk.co.kr/news/stock/12240907",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 08:00"
  },
  {
   "source": "Seeking Alpha",
@@ -1290,36 +1430,6 @@
   "published": "12/23 07:37"
  },
  {
-  "source": "Bloomberg",
-  "section": "Markets",
-  "region": "US",
-  "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
-  "topics": "AI·반도체",
-  "popular": false,
-  "published": "12/23 07:34"
- },
- {
-  "source": "Seeking Alpha",
-  "section": "Market Currents",
-  "region": "US",
-  "title": "Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets",
-  "link": "https://seekingalpha.com/news/4685970-gold-slips-below-3600-as-rising-oil-prices-reinforce-fed-rate-hike-bets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 07:30"
- },
- {
-  "source": "SBS Biz",
-  "section": "경제",
-  "region": "KR",
-  "title": "가정용 전기 요금 오를까…\"단계적 인상 검토 중\"",
-  "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905603&plink=RSSLINK&cooper=RSSREADER",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 07:25"
- },
- {
   "source": "Financial Times",
   "section": "Markets",
   "region": "US",
@@ -1348,16 +1458,6 @@
   "topics": "AI·반도체, 물가·경기",
   "popular": false,
   "published": "12/23 06:43"
- },
- {
-  "source": "MarketWatch",
-  "section": "Top Stories",
-  "region": "US",
-  "title": "Is it fair to ask a family member for a loan right before Christmas?",
-  "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 06:30"
  },
  {
   "source": "MarketWatch",
@@ -1430,26 +1530,6 @@
   "published": "12/23 00:53"
  },
  {
-  "source": "헤럴드경제",
-  "section": "금융",
-  "region": "KR",
-  "title": "금융위 “생산적 금융, 지역·中企로 확대”…산은, 내년 국민성장펀드 40조로 늘린다",
-  "link": "https://biz.heraldcorp.com/article/10977401",
-  "topics": "",
-  "popular": false,
-  "published": "12/23 00:08"
- },
- {
-  "source": "헤럴드경제",
-  "section": "금융",
-  "region": "KR",
-  "title": "금리 1%P 오르면 기업 이자부담 절반 상쇄…중소기업은 ‘빚 폭탄’ [머니뭐니]",
-  "link": "https://biz.heraldcorp.com/article/10977260",
-  "topics": "금리·연준",
-  "popular": false,
-  "published": "12/22 23:01"
- },
- {
   "source": "Financial Times",
   "section": "Markets",
   "region": "US",
@@ -1478,16 +1558,6 @@
   "topics": "",
   "popular": false,
   "published": "12/22 20:52"
- },
- {
-  "source": "헤럴드경제",
-  "section": "금융",
-  "region": "KR",
-  "title": "“고향에 20만원 기부했더니 삼겹살에 20만원 돌려받아”…올해 더 커진 세액공제 혜택 [찐이야! 짠테크]",
-  "link": "https://biz.heraldcorp.com/article/10977082",
-  "topics": "",
-  "popular": false,
-  "published": "12/22 20:50"
  },
  {
   "source": "Financial Times",
