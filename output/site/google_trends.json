@@ -1,6 +1,24 @@
 [
  {
   "geo": "KR",
+  "term": "005930",
+  "traffic": 2000,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
+  "news_link": "https://www.fool.com/investing/2026/12/21/samsung-and-tsmc-just-shared-great-news-for-this-top-semiconductor-stock/"
+ },
+ {
+  "geo": "KR",
+  "term": "스파이더맨",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "일반관 1개·특별관 2개 ‘쿠키 차별’ 원성…어벤져스도 백기",
+  "news_link": "https://www.khan.co.kr/article/202612232019025"
+ },
+ {
+  "geo": "KR",
   "term": "sbs",
   "traffic": 500,
   "topics": "",
@@ -10,39 +28,12 @@
  },
  {
   "geo": "KR",
-  "term": "김연아",
+  "term": "삼전닉스",
   "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "'김연아 라이벌' 산타 복장+빙판 활주! 日 찬사 쏟아지네…\"넋 잃고 바라보게 돼\"",
-  "news_link": "https://www.xportsnews.com/article/2231457"
- },
- {
-  "geo": "KR",
-  "term": "스파이더맨",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "일반관 1개·특별관 2개 ‘쿠키 차별’ 원성…어벤져스도 백기",
-  "news_link": "https://www.khan.co.kr/article/202612232019025"
- },
- {
-  "geo": "KR",
-  "term": "조석래",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "서울대병원 의료진, 효성그룹 조석래 명예회장 살인 혐의 입건",
-  "news_link": "https://imnews.imbc.com/news/2026/society/article/10002969_36918.html"
- },
- {
-  "geo": "KR",
-  "term": "패션",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "현대백화점, 해외패션 FW 시즌오프 행사…\"최대 50% 할인\"",
-  "news_link": "https://www.yna.co.kr/view/AKR20261224032800030"
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "\"AI가 칩까지 설계\"…삼전닉스 '장기계약' 흔들리나 [빈난새의 빈틈없이 마켓]",
+  "news_link": "https://www.hankyung.com/article/202612240098i"
  },
  {
   "geo": "KR",
@@ -55,21 +46,12 @@
  },
  {
   "geo": "KR",
-  "term": "더중앙플러스",
+  "term": "방화",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "",
-  "news_link": ""
- },
- {
-  "geo": "KR",
-  "term": "스테픈 커리",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "덜 뛰고도 더 위력적… 거꾸로 가는 38세 커리의 ‘농구 시계’",
-  "news_link": "https://www.donga.com/news/Sports/article/all/20261223/135250867/2"
+  "news_title": "\"담뱃불 실수\"라더니‥'서대문 빌라 화재' 20대 방화 혐의 구속 송치",
+  "news_link": "https://imnews.imbc.com/news/2026/society/article/10002939_36918.html"
  },
  {
   "geo": "KR",
@@ -77,17 +59,35 @@
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "여수 국동항서 80대 바다 추락…해경, 10분 만에 구조",
-  "news_link": "https://www.newsis.com/view/NISX20261224_0003923175"
+  "news_title": "유족과 시민이 지켜온 여수 순국장병 묘역, 전남·광주 첫 국가관리묘역 됐다",
+  "news_link": "https://www.fnnews.com/news/202612241525159007"
  },
  {
   "geo": "KR",
   "term": "울진군",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "울진군 청소년방과후아카데미, 겨울캠프 운영… 88명에 특별한 추억 선사",
+  "news_link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318516"
+ },
+ {
+  "geo": "KR",
+  "term": "이해욱",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
+  "news_link": "https://www.khan.co.kr/article/202612241444001"
+ },
+ {
+  "geo": "KR",
+  "term": "전국노래자랑",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "황이주 울진군수 \"청소년 건강한 성장 지원\"…겨울캠프 운영",
-  "news_link": "https://www.gukjenews.com/news/articleView.html?idxno=3792341"
+  "news_title": "영탁·이찬원·박서진 한자리에…‘전국노래자랑’ 연말결선 특집",
+  "news_link": "https://sports.donga.com/ent/article/all/20261224/135260483/1"
  },
  {
   "geo": "US",
@@ -100,12 +100,30 @@
  },
  {
   "geo": "US",
+  "term": "consumers energy",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Heavy lake-effect, strong winds: what to expect",
+  "news_link": "https://www.woodtv.com/weather/severe-thunderstorms-on-wednesday-followed-by-christmas-eve-snow/"
+ },
+ {
+  "geo": "US",
   "term": "costco price reductions tariff refunds",
   "traffic": 200,
   "topics": "정치·관세",
   "econ": true,
   "news_title": "Costco uses tariff refunds to discount customer favorites",
   "news_link": "https://www.seattletimes.com/business/retail/costco-uses-tariff-refunds-to-discount-customer-favorites/"
+ },
+ {
+  "geo": "US",
+  "term": "friday",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "NFL Christmas week games: Ranking the 4 weekday games by what's on the line",
+  "news_link": "https://sports.yahoo.com/nfl/article/nfl-christmas-week-games-ranking-the-4-weekday-games-by-whats-on-the-line-074236128.html"
  },
  {
   "geo": "US",
@@ -118,6 +136,15 @@
  },
  {
   "geo": "US",
+  "term": "perth wildcats",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Match preview: Sixers preparing for Christmas Eve cracker against Wildcats",
+  "news_link": "https://www.adelaide36ers.com/news/match-preview-sixers-preparing-for-christmas-eve-cracker-against-wildcats"
+ },
+ {
+  "geo": "US",
   "term": "remodeling",
   "traffic": 200,
   "topics": "",
@@ -127,12 +154,12 @@
  },
  {
   "geo": "US",
-  "term": "texans vs eagles",
-  "traffic": 200,
+  "term": "blade",
+  "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Texans vs. Eagles Injury Report",
-  "news_link": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve"
+  "news_title": "‘Your Mother Your Mother Your Mother’ director reveals how Mahershala Ali channels Clint Eastwood, teases never-made ‘Blade’ movie",
+  "news_link": "https://www.goldderby.com/film/2026/your-mother-marhershala-ali-blade-clint-eastwood-director-interview/"
  },
  {
   "geo": "US",
@@ -145,38 +172,11 @@
  },
  {
   "geo": "US",
-  "term": "kiyan anthony",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Syracuse Coach Reveals What Has Changed With Kiyan Anthony",
-  "news_link": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-coach-reveals-changed-kiyan-004515810.html"
- },
- {
-  "geo": "US",
   "term": "nicki minaj",
   "traffic": 100,
   "topics": "",
   "econ": false,
   "news_title": "The Number Ones: Nicki Minaj’s “Super Freaky Girl”",
   "news_link": "https://stereogum.com/2534832/the-number-ones-nicki-minajs-super-freaky-girl/columns/the-number-ones"
- },
- {
-  "geo": "US",
-  "term": "perth wildcats",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Match preview: Sixers preparing for Christmas Eve cracker against Wildcats",
-  "news_link": "https://www.adelaide36ers.com/news/match-preview-sixers-preparing-for-christmas-eve-cracker-against-wildcats"
- },
- {
-  "geo": "US",
-  "term": "ubisoft",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Assassin’s Creed Black Flag Resynced Switch 2 Speculation Fueled by Ubisoft Brasil Post",
-  "news_link": "https://twistedvoxel.com/assassin-creed-black-flag-resynced-switch-2-eshop/"
  }
 ]
