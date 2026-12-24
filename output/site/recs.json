@@ -10,8 +10,8 @@
   "slot": "밤(21~24시)",
   "kr_avg": 1.83,
   "kr_n": 22,
-  "foreign_avg": 1.35,
-  "foreign_n": 42
+  "foreign_avg": 1.29,
+  "foreign_n": 40
  },
  {
   "rank": 2,
@@ -22,27 +22,13 @@
   "format": "단일 이미지",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.4,
-  "kr_n": 147,
-  "foreign_avg": 1.12,
-  "foreign_n": 95
+  "kr_avg": 1.42,
+  "kr_n": 146,
+  "foreign_avg": 1.0,
+  "foreign_n": 89
  },
  {
   "rank": 3,
-  "topic": "비트코인",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "비트코인, 지금 꼭 알아야 할 것은?",
-  "format": "단일 이미지",
-  "hook": "질문형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 0.35,
-  "kr_n": 4,
-  "foreign_avg": 1.49,
-  "foreign_n": 64
- },
- {
-  "rank": 4,
   "topic": "물가·경기",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -52,8 +38,22 @@
   "slot": "밤(21~24시)",
   "kr_avg": 2.26,
   "kr_n": 11,
-  "foreign_avg": 0.59,
+  "foreign_avg": 0.6,
   "foreign_n": 15
+ },
+ {
+  "rank": 4,
+  "topic": "비트코인",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "비트코인, 지금 꼭 알아야 할 것은?",
+  "format": "단일 이미지",
+  "hook": "질문형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 0.35,
+  "kr_n": 4,
+  "foreign_avg": 1.45,
+  "foreign_n": 62
  },
  {
   "rank": 5,
@@ -66,7 +66,7 @@
   "slot": "밤(21~24시)",
   "kr_avg": 0.77,
   "kr_n": 10,
-  "foreign_avg": 2.04,
+  "foreign_avg": 2.05,
   "foreign_n": 5
  },
  {
@@ -81,7 +81,7 @@
   "kr_avg": 0.31,
   "kr_n": 1,
   "foreign_avg": 1.35,
-  "foreign_n": 25
+  "foreign_n": 24
  },
  {
   "rank": 7,
@@ -108,7 +108,7 @@
   "slot": "밤(21~24시)",
   "kr_avg": 1.44,
   "kr_n": 21,
-  "foreign_avg": 0.87,
+  "foreign_avg": 0.86,
   "foreign_n": 6
  }
 ]
