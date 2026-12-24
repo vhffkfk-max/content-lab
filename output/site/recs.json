@@ -11,10 +11,24 @@
   "kr_avg": 1.83,
   "kr_n": 22,
   "foreign_avg": 1.32,
-  "foreign_n": 42
+  "foreign_n": 43
  },
  {
   "rank": 2,
+  "topic": "비트코인",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "[오늘] 비트코인에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 0.35,
+  "kr_n": 4,
+  "foreign_avg": 1.53,
+  "foreign_n": 65
+ },
+ {
+  "rank": 3,
   "topic": "AI·반도체",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -22,24 +36,10 @@
   "format": "단일 이미지",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.41,
+  "kr_avg": 1.4,
   "kr_n": 146,
-  "foreign_avg": 1.13,
-  "foreign_n": 96
- },
- {
-  "rank": 3,
-  "topic": "비트코인",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "비트코인, 지금 꼭 알아야 할 것은?",
-  "format": "단일 이미지",
-  "hook": "질문형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 0.36,
-  "kr_n": 4,
-  "foreign_avg": 1.5,
-  "foreign_n": 66
+  "foreign_avg": 1.14,
+  "foreign_n": 95
  },
  {
   "rank": 4,
@@ -52,7 +52,7 @@
   "slot": "밤(21~24시)",
   "kr_avg": 2.26,
   "kr_n": 11,
-  "foreign_avg": 0.58,
+  "foreign_avg": 0.6,
   "foreign_n": 15
  },
  {
@@ -64,9 +64,9 @@
   "format": "릴스",
   "hook": "경고·실수형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.65,
+  "kr_avg": 0.76,
   "kr_n": 10,
-  "foreign_avg": 2.07,
+  "foreign_avg": 2.09,
   "foreign_n": 5
  },
  {
@@ -78,13 +78,27 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.33,
+  "kr_avg": 0.31,
   "kr_n": 1,
   "foreign_avg": 1.4,
   "foreign_n": 24
  },
  {
   "rank": 7,
+  "topic": "ETF·지수투자",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 ETF·지수투자",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "숫자 강조형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.13,
+  "kr_n": 8,
+  "foreign_avg": 1.21,
+  "foreign_n": 24
+ },
+ {
+  "rank": 8,
   "topic": "빅테크",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -96,19 +110,5 @@
   "kr_n": 8,
   "foreign_avg": 1.24,
   "foreign_n": 15
- },
- {
-  "rank": 8,
-  "topic": "실적발표",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 실적발표",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.37,
-  "kr_n": 21,
-  "foreign_avg": 0.85,
-  "foreign_n": 6
  }
 ]
