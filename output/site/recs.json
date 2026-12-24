@@ -8,7 +8,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "경고·실수형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.46,
+  "kr_avg": 1.48,
   "kr_n": 7,
   "foreign_avg": 5.96,
   "foreign_n": 2
@@ -22,10 +22,10 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "밤(21~24시)",
-  "kr_avg": 2.2,
-  "kr_n": 23,
-  "foreign_avg": 1.31,
-  "foreign_n": 44
+  "kr_avg": 2.12,
+  "kr_n": 24,
+  "foreign_avg": 1.33,
+  "foreign_n": 43
  },
  {
   "rank": 3,
@@ -36,7 +36,7 @@
   "format": "단일 이미지",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.38,
+  "kr_avg": 1.39,
   "kr_n": 151,
   "foreign_avg": 1.12,
   "foreign_n": 98
@@ -50,27 +50,13 @@
   "format": "단일 이미지",
   "hook": "질문형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.35,
+  "kr_avg": 0.36,
   "kr_n": 4,
-  "foreign_avg": 1.46,
-  "foreign_n": 69
+  "foreign_avg": 1.47,
+  "foreign_n": 68
  },
  {
   "rank": 5,
-  "topic": "알트코인",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 알트코인",
-  "format": "단일 이미지",
-  "hook": "숫자 강조형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 0.31,
-  "kr_n": 1,
-  "foreign_avg": 1.36,
-  "foreign_n": 25
- },
- {
-  "rank": 6,
   "topic": "테슬라",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "보통",
@@ -78,10 +64,24 @@
   "format": "릴스",
   "hook": "경고·실수형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.31,
-  "kr_n": 8,
-  "foreign_avg": 1.96,
+  "kr_avg": 0.34,
+  "kr_n": 9,
+  "foreign_avg": 2.02,
   "foreign_n": 5
+ },
+ {
+  "rank": 6,
+  "topic": "알트코인",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 알트코인",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 0.32,
+  "kr_n": 1,
+  "foreign_avg": 1.39,
+  "foreign_n": 24
  },
  {
   "rank": 7,
@@ -106,9 +106,9 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "경고·실수형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.96,
-  "kr_n": 7,
-  "foreign_avg": 1.22,
+  "kr_avg": 0.86,
+  "kr_n": 8,
+  "foreign_avg": 1.23,
   "foreign_n": 15
  }
 ]
