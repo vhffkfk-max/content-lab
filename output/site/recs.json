@@ -10,11 +10,25 @@
   "slot": "밤(21~24시)",
   "kr_avg": 1.78,
   "kr_n": 23,
-  "foreign_avg": 1.34,
+  "foreign_avg": 1.35,
   "foreign_n": 43
  },
  {
   "rank": 2,
+  "topic": "AI·반도체",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "\"AI·반도체, 이것만 알면 돼요\"",
+  "format": "단일 이미지",
+  "hook": "인용형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.39,
+  "kr_n": 144,
+  "foreign_avg": 1.12,
+  "foreign_n": 98
+ },
+ {
+  "rank": 3,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -28,20 +42,6 @@
   "foreign_n": 68
  },
  {
-  "rank": 3,
-  "topic": "AI·반도체",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "\"AI·반도체, 이것만 알면 돼요\"",
-  "format": "단일 이미지",
-  "hook": "인용형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.37,
-  "kr_n": 145,
-  "foreign_avg": 1.11,
-  "foreign_n": 98
- },
- {
   "rank": 4,
   "topic": "물가·경기",
   "kind": "국내 검증 주제",
@@ -52,8 +52,8 @@
   "slot": "밤(21~24시)",
   "kr_avg": 2.25,
   "kr_n": 11,
-  "foreign_avg": 0.61,
-  "foreign_n": 14
+  "foreign_avg": 0.58,
+  "foreign_n": 15
  },
  {
   "rank": 5,
@@ -64,9 +64,9 @@
   "format": "릴스",
   "hook": "경고·실수형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.35,
+  "kr_avg": 0.67,
   "kr_n": 9,
-  "foreign_avg": 2.02,
+  "foreign_avg": 2.06,
   "foreign_n": 5
  },
  {
@@ -78,7 +78,7 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.32,
+  "kr_avg": 0.33,
   "kr_n": 1,
   "foreign_avg": 1.39,
   "foreign_n": 24
@@ -92,23 +92,23 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "경고·실수형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.59,
+  "kr_avg": 0.6,
   "kr_n": 8,
-  "foreign_avg": 1.23,
+  "foreign_avg": 1.24,
   "foreign_n": 15
  },
  {
   "rank": 8,
-  "topic": "2차전지",
+  "topic": "실적발표",
   "kind": "국내 검증 주제",
-  "confidence": "보통",
-  "title_idea": "2차전지 투자할 때 절대 하면 안 되는 실수",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "경고·실수형",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 실적발표",
+  "format": "단일 이미지",
+  "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.6,
-  "kr_n": 8,
-  "foreign_avg": null,
-  "foreign_n": 0
+  "kr_avg": 1.2,
+  "kr_n": 21,
+  "foreign_avg": 0.85,
+  "foreign_n": 6
  }
 ]
