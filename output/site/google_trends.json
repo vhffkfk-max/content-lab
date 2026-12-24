@@ -11,7 +11,7 @@
  {
   "geo": "KR",
   "term": "국민연금공단",
-  "traffic": 2000,
+  "traffic": 5000,
   "topics": "연금·절세",
   "econ": true,
   "news_title": "‘신청해야 받는’ 국민연금 바뀐다…수급연령 되면 자동지급",
@@ -20,7 +20,7 @@
  {
   "geo": "KR",
   "term": "천소윤",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "",
   "econ": false,
   "news_title": "'왜이렇게 예뻐요?' 천소윤 치어리더, 배구장 녹이는 완벽 미모 [치얼UP영상]",
@@ -28,21 +28,30 @@
  },
  {
   "geo": "KR",
-  "term": "헌법재판소",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "조희대측, 재판관 기피신청 보류…직무정지 가처분은 적극 검토",
-  "news_link": "https://www.donga.com/news/Society/article/all/20261224/135260717/1"
- },
- {
-  "geo": "KR",
   "term": "중국인",
-  "traffic": 500,
+  "traffic": 1000,
   "topics": "",
   "econ": false,
   "news_title": "\"월세로 날린 돈만 6000만원\"…중국인들이 몰려든 韓 동네는 [차이나 워치]",
   "news_link": "https://www.hankyung.com/article/202612239122i"
+ },
+ {
+  "geo": "KR",
+  "term": "헌법재판소",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "조희대측 \"재판관 기피신청 보류…직무정지 가처분은 추후 결론\"(종합)",
+  "news_link": "https://www.yna.co.kr/view/AKR20261224056951004"
+ },
+ {
+  "geo": "KR",
+  "term": "사업",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "제천시, 의림지 모노레일 조성·운영 BOT 방식으로 추진",
+  "news_link": "https://www.news1.kr/local/sejong-chungbuk/6397796"
  },
  {
   "geo": "KR",
@@ -55,6 +64,15 @@
  },
  {
   "geo": "KR",
+  "term": "셀트리온",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "셀트리온 주가 2,500원 상승 후 장마감",
+  "news_link": "https://m.anewsa.com/article_sub3.php?number=3231454&type=&mobile="
+ },
+ {
+  "geo": "KR",
   "term": "혼외자",
   "traffic": 200,
   "topics": "",
@@ -64,119 +82,101 @@
  },
  {
   "geo": "KR",
-  "term": "도둑",
+  "term": "사모펀드",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "병원 다녀왔더니 월세 사라졌다…고은아의 과거 여배우 폭로 재조명",
-  "news_link": "https://www.fnnews.com/news/202612231957121631"
- },
- {
-  "geo": "KR",
-  "term": "삼성카드",
-  "traffic": 100,
-  "topics": "국내 대형주, 실적발표",
-  "econ": true,
-  "news_title": "[삼성카드 밸류업]① 실적 1위와 주가 괴리…‘PBR 0.5배’ 늪",
-  "news_link": "https://v.daum.net/v/xi72zuztue"
- },
- {
-  "geo": "KR",
-  "term": "스페이스x",
-  "traffic": 100,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다",
-  "news_link": "https://www.mk.co.kr/news/world/12241958"
+  "news_title": "한국 내수 떠나는 PEF들…조 단위 베팅의 결말은 '0원' 평가",
+  "news_link": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380172.html"
  },
  {
   "geo": "US",
-  "term": "warriors vs clippers",
-  "traffic": 10000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Warriors Announce Stephen Curry Injury News Before Clippers Game",
-  "news_link": "https://sports.yahoo.com/nba/articles/warriors-announce-stephen-curry-injury-203348615.html"
- },
- {
-  "geo": "US",
-  "term": "mavericks vs kings",
-  "traffic": 5000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Mavericks vs. Kings Injury Report: 8 Players Ruled Out",
-  "news_link": "https://sports.yahoo.com/nba/articles/mavericks-vs-kings-injury-report-205738712.html"
- },
- {
-  "geo": "US",
-  "term": "donald trump",
+  "term": "chicago bulls vs miami heat",
   "traffic": 2000,
-  "topics": "정치·관세",
-  "econ": true,
-  "news_title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-  "news_link": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+  "topics": "",
+  "econ": false,
+  "news_title": "Bulls 143-110 Heat (Dec 23, 2026) Game Recap",
+  "news_link": "https://www.espn.com/nba/recap/_/gameId/401910177"
  },
  {
   "geo": "US",
-  "term": "jude law",
+  "term": "jumanji open world",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "'Doomsday', 'Dune 3', 'Jumanji' Could Set Christmas Box Office Record",
+  "news_link": "https://deadline.com/2026/12/box-office-doomsday-dune-3-jumanji-projection-1237257257/"
+ },
+ {
+  "geo": "US",
+  "term": "celtics standings",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Andrew Garfield Reveals the Unusual Routine That Made Jude Law His ‘Brother Forever’",
-  "news_link": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/andrew-garfield-reveals-unusual-routine-160005452.html"
+  "news_title": "NBA Power Rankings: The holiday wish list for every team",
+  "news_link": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
  },
  {
   "geo": "US",
-  "term": "mustafa ali",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "MJF & Worlds End Final 3 Added to Dynamite: Holiday Bash",
-  "news_link": "https://www.allelitewrestling.com/news/mjf-takeshita-wardlow-nick-wayne-aew-dynamite-holiday-bash-december-23-2026"
- },
- {
-  "geo": "US",
-  "term": "sonny cumbie",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Side by side: Comparing Luke Olson's Louisiana Tech contract with Sonny Cumbie's deal at New Mexico",
-  "news_link": "https://www.footballscoop.com/2026/12/23/luke-olson-louisiana-tech-contract-vs-sonny-cumbie-new-mexico-deal-comparison"
- },
- {
-  "geo": "US",
-  "term": "celtics score",
+  "term": "celtics schedule",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Celtics Cut Ties With 6’6″ Wing Fearing Locker Room Implosion With Jayson Tatum",
-  "news_link": "https://sports.yahoo.com/nba/articles/celtics-cut-ties-6-6-192412737.html"
+  "news_title": "Austin Reaves, Jayson Tatum named Week 9 NBA Players of the Week",
+  "news_link": "https://www.nba.com/news/nba-players-of-the-week-austin-reaves-jayson-tatum-week-9"
  },
  {
   "geo": "US",
-  "term": "vince vaughn",
+  "term": "deni avdija",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Vince Vaughn Shares Daughter's Plans for Her First Car",
-  "news_link": "https://www.limapagi.id/en/vince-vaughn-daughter-first-car"
+  "news_title": "Deni Avdija Remains a Huge Value in the NBA",
+  "news_link": "https://www.blazersedge.com/trail-blazers-news/120120/deni-avdija-portland-trail-blazers-nba-all-value-team-espn-2026"
  },
  {
   "geo": "US",
-  "term": "artificial intelligence labor market data",
-  "traffic": 200,
+  "term": "devin booker",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Is A.I. Affecting the Job Market? More Evidence Points to Yes.",
-  "news_link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html"
+  "news_title": "Here Come The Suns, Doo Doo Doo Doo",
+  "news_link": "https://defector.com/here-come-the-suns-doo-doo-doo-doo"
  },
  {
   "geo": "US",
-  "term": "hugh grant",
+  "term": "sixers score",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Why Philly embraced LeBron -- and how it compares to L.A.",
+  "news_link": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la"
+ },
+ {
+  "geo": "US",
+  "term": "king",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "OPINION: 'Love Actually' is actually good",
-  "news_link": "https://www.ballstatedailynews.com/article/love-actually-is-actually-good-daily-news-ball-state-20261221"
+  "news_title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+  "news_link": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather"
+ },
+ {
+  "geo": "US",
+  "term": "rudy gobert",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "New Rudy Gobert Rumors on Wolves' Contract Stance Ahead of NBA Trade Deadline",
+  "news_link": "https://bleacherreport.com/articles/25548431-new-rudy-gobert-rumors-wolves-contract-stance-ahead-nba-trade-deadline"
+ },
+ {
+  "geo": "US",
+  "term": "sicario",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Asesinan a hombre de 25 años dentro de su vivienda en el barrio Las Colonias, en Soledad",
+  "news_link": "https://www.elheraldo.co/judicial/2026/12/23/asesinan-a-hombre-de-25-anos-dentro-de-su-vivienda-en-el-barrio-las-colonias-en-soledad/"
  }
 ]
