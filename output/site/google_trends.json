@@ -2,20 +2,11 @@
  {
   "geo": "KR",
   "term": "날씨",
-  "traffic": 100000,
+  "traffic": 200000,
   "topics": "",
   "econ": false,
   "news_title": "‘화이트 크리스마스’가 폭설로…성탄절 최강한파 온다",
   "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8747843"
- },
- {
-  "geo": "KR",
-  "term": "weather",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Tailgate forecast: Christmas NFL games and college bowl games",
-  "news_link": "https://weather.com/2026/12/24/sports-recreation/christmas-nfl-bowl-games-tailgate-forecast"
  },
  {
   "geo": "KR",
@@ -28,35 +19,17 @@
  },
  {
   "geo": "KR",
-  "term": "s&p 500",
-  "traffic": 200,
-  "topics": "ETF·지수투자",
-  "econ": true,
-  "news_title": "US Stocks Rise Across the Board Amid Expectations for 'Santa Rally'",
-  "news_link": "https://news.sbs.co.kr/english/article.do?news_id=N1008909475"
- },
- {
-  "geo": "KR",
-  "term": "schd",
-  "traffic": 200,
-  "topics": "배당",
-  "econ": true,
-  "news_title": "SCHD: No Longer A Dividend Growth Play (NYSEARCA:SCHD)",
-  "news_link": "https://seekingalpha.com/article/4979892-schd-no-longer-a-dividend-growth-play"
- },
- {
-  "geo": "KR",
-  "term": "skhy",
-  "traffic": 200,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "SK Hynix to Invest $10 Billion in AI and Semiconductor Fund",
-  "news_link": "https://www.chosun.com/english/industry-en/2026/12/24/4PTQMN6CVZBJJDSQ4PMI446E3U/"
+  "term": "天气",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "布宜诺斯艾利斯的天气：12月25日有暴风雨，圣诞节周末天气晴朗，气温达30°C",
+  "news_link": "https://noticiasambientales.com/environment-zh/%E5%B8%83%E5%AE%9C%E8%AF%BA%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF%E7%9A%84%E5%A4%A9%E6%B0%94%EF%BC%9A12%E6%9C%8825%E6%97%A5%E6%9C%89%E6%9A%B4%E9%A3%8E%E9%9B%A8%EF%BC%8C%E5%9C%A3%E8%AF%9E%E8%8A%82/"
  },
  {
   "geo": "KR",
   "term": "박주호",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "'여섯 식구' 박주호♥안나, 조리원 퇴소하자마자 갓난아이와 외출… \"100일 기다린 적 없어\"",
@@ -64,17 +37,26 @@
  },
  {
   "geo": "KR",
-  "term": "天氣",
-  "traffic": 100,
+  "term": "음주 운전",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "低溫特報",
-  "news_link": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html"
+  "news_title": "성탄 전날 밤 음주 마세라티 역주행…50대 숨지고 3명 부상",
+  "news_link": "https://www.kyeonggi.com/article/20261225580020"
+ },
+ {
+  "geo": "KR",
+  "term": "김수현",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "김수현 광고 일주일도 안 돼 '회생 신청'…홈플러스 모델료 두고 소송전 [지금이뉴스]",
+  "news_link": "https://m.ytn.co.kr/news_view.amp.php?param=0545_202612240840014437"
  },
  {
   "geo": "KR",
   "term": "배재정",
-  "traffic": 100,
+  "traffic": 200,
   "topics": "",
   "econ": false,
   "news_title": "배재정 전 의원, 정당법·정치자금법 위반 벌금형",
@@ -82,101 +64,119 @@
  },
  {
   "geo": "KR",
+  "term": "양민혁",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "‘한국인 전멸’ PL에서 또 살아남은 ‘늦깎이 노력파’ 일본 공격수! 사카모토, 코번트리와 재계약",
+  "news_link": "https://www.footballist.co.kr/news/articleView.html?idxno=218230"
+ },
+ {
+  "geo": "KR",
+  "term": "다우 존스 산업평균지수",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
+  "news_link": "https://www.yna.co.kr/view/AKR20261225004151072"
+ },
+ {
+  "geo": "KR",
   "term": "집",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "“내 집에 모르는 사람이?”…1년 비워둔 빌라에 무슨 일이",
-  "news_link": "https://www.donga.com/news/Society/article/all/20261225/135265491/1"
+  "news_title": "'4월 결혼' 이규한, '♥솔비' 결혼 선물 지켰다 \"실버 버튼\"('홈즈')",
+  "news_link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G42TCNRRGNQWIZRVGZSTGNDEGQ/"
  },
  {
   "geo": "US",
-  "term": "grinch",
+  "term": "christine baranski",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Taylor Momsen Shares Throwback Photos with Jim Carrey as She Reflects on Their “Grinch” Reunion",
-  "news_link": "https://www.yahoo.com/entertainment/celebrity/articles/taylor-momsen-shares-throwback-photos-031656678.html"
+  "news_title": "Christine Baranski Movies and TV Shows: Where to Watch",
+  "news_link": "https://adigitalboom.com/culture/christine-baranski-movies-and-tv-shows/"
  },
  {
   "geo": "US",
-  "term": "panda",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Diana Taurasi, Derrick Rose among first-time Hall of Fame candidates",
-  "news_link": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates"
- },
- {
-  "geo": "US",
-  "term": "arbys",
+  "term": "christmas songs",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "New Arby’s Menu Items Were Just Spotted In This One City",
-  "news_link": "https://sporked.com/article/new-arbys-menu-items-were-just-spotted-in-this-one-city/"
+  "news_title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+  "news_link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/"
  },
  {
   "geo": "US",
-  "term": "ksi",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "KSI had secret return fight 7 days before Jake Paul vs. Cedric Doumbe",
-  "news_link": "https://sports.yahoo.com/boxing/article/ksi-had-secret-return-fight-7-days-before-jake-paul-vs-cedric-doumbe-185818152.html"
- },
- {
-  "geo": "US",
-  "term": "melania trump",
-  "traffic": 500,
-  "topics": "정치·관세",
-  "econ": true,
-  "news_title": "Trumps pose for official White House Christmas portrait",
-  "news_link": "https://www.yahoo.com/news/politics/articles/trumps-pose-official-white-house-170336656.html"
- },
- {
-  "geo": "US",
-  "term": "new tesla models 2027",
-  "traffic": 500,
-  "topics": "테슬라",
-  "econ": true,
-  "news_title": "4 New Tesla Models Making Their Debut In 2027",
-  "news_link": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/"
- },
- {
-  "geo": "US",
-  "term": "purple alert",
+  "term": "arresto",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Purple Alert issued for missing man in Wichita",
-  "news_link": "https://www.ksn.com/news/local/purple-alert-issued-for-missing-wichita-man/"
+  "news_title": "Armi clandestine tra barbecue e tubi dell'acqua, blitz dei carabinieri a Siderno: un arresto",
+  "news_link": "https://www.reggiotoday.it/cronaca/siderno-carabinieri-sequestro-armi-clandestine-arresto.html"
  },
  {
   "geo": "US",
-  "term": "seattle airport ice detention ruling",
+  "term": "cj stroud",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
-  "news_link": "https://www.cnn.com/2026/12/24/us/seattle-airport-ice-arrest-ruling"
+  "news_title": "#5 When a ‘Fun Stat’ Is Enough: Marvin Harrison Jr., CJ Stroud & the Art of Not Overreacting",
+  "news_link": "https://sports.yahoo.com/general/videos/5-fun-stat-enough-marvin-220004024.html"
  },
  {
   "geo": "US",
-  "term": "kieran culkin",
-  "traffic": 200,
+  "term": "lamine yamal",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Kieran Culkin Movies and TV Shows, Home Alone to an Oscar",
-  "news_link": "https://adigitalboom.com/culture/kieran-culkin-movies-and-tv-shows/"
+  "news_title": "Lamine Yamal’s new message to football, via pink handbags, Rosalia’s sister and Kendall Jenner - The Athletic",
+  "news_link": "https://www.nytimes.com/athletic/7883118/2026/12/24/lamine-yamal-barcelona-rosalia-jenner-fashion/"
  },
  {
   "geo": "US",
   "term": "logan paul",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "Logan Paul Calls WWE Fans ‘Sheep’ After They Track His Private Flights",
   "news_link": "https://sports.yahoo.com/wrestling/articles/logan-paul-calls-wwe-fans-185129005.html"
+ },
+ {
+  "geo": "US",
+  "term": "russo brothers on doomsday spoilers",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "The Russo Brothers Reveal It Was a Mutual Decision to Kill Off [Spoiler] in ‘Avengers: Doomsday’",
+  "news_link": "https://www.thewrap.com/creative-content/movies/the-russo-brothers-discuss-decision-to-kill-off-characters-avengers-doomsday/"
+ },
+ {
+  "geo": "US",
+  "term": "weather in philadelphia for eagles game",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Tailgate forecast: Christmas NFL games and college bowl games",
+  "news_link": "https://weather.com/2026/12/24/sports-recreation/christmas-nfl-bowl-games-tailgate-forecast"
+ },
+ {
+  "geo": "US",
+  "term": "amazon driver saves christmas surprise",
+  "traffic": 200,
+  "topics": "빅테크",
+  "econ": true,
+  "news_title": "Dad Thanks Amazon Delivery Driver for Saving Christmas After Daughter’s Gift Is Almost Spoiled with Packaging (Exclusive)",
+  "news_link": "https://people.com/dad-thanks-amazon-delivery-driver-saving-christmas-gift-almost-spoiled-exclusive-12403548"
+ },
+ {
+  "geo": "US",
+  "term": "texas vs georgia",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Jazz 120-119 Lakers (11 Dec, 2026) Final Score",
+  "news_link": "https://www.espn.ph/nba/game/_/gameId/401937115/jazz-lakers"
  }
 ]
