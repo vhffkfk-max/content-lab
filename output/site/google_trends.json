@@ -10,12 +10,30 @@
  },
  {
   "geo": "KR",
+  "term": "피파",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
+  "news_link": "https://www.ggilbo.com/news/articleView.html?idxno=1200731"
+ },
+ {
+  "geo": "KR",
   "term": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-  "traffic": 500,
+  "traffic": 1000,
   "topics": "",
   "econ": false,
   "news_title": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
   "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8747069"
+ },
+ {
+  "geo": "KR",
+  "term": "네이버 시계",
+  "traffic": 500,
+  "topics": "국내 대형주",
+  "econ": true,
+  "news_title": "\"왕년 직함 버릴 수 있을까\" 5060 재취업 필수 질문 5가지",
+  "news_link": "https://story.pay.naver.com/content/4045"
  },
  {
   "geo": "KR",
@@ -25,15 +43,6 @@
   "econ": true,
   "news_title": "“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립]",
   "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8747594"
- },
- {
-  "geo": "KR",
-  "term": "피파온라인4",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
-  "news_link": "https://www.ggilbo.com/news/articleView.html?idxno=1200731"
  },
  {
   "geo": "KR",
@@ -68,17 +77,8 @@
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "질문에 답하는 아리나 사발렌카",
-  "news_link": "https://www.yna.co.kr/view/PYH20261224144200061"
- },
- {
-  "geo": "KR",
-  "term": "중소벤처기업진흥공단",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "",
-  "news_link": ""
+  "news_title": "여자 테니스 최강자들 한국에… 설레는 크리스마스",
+  "news_link": "https://www.chosun.com/international/international_general/2026/12/25/CVHWTY4MNNBFFONKMYDSAPNKTY/"
  },
  {
   "geo": "KR",
@@ -91,12 +91,21 @@
  },
  {
   "geo": "US",
-  "term": "abc",
-  "traffic": 1000,
+  "term": "dow jones industrial average",
+  "traffic": 10000,
   "topics": "",
   "econ": false,
-  "news_title": "Pygmy hippo Poppy gets new baby brother right before Christmas",
-  "news_link": "https://abcnews.com/US/pygmy-hippo-poppy-gets-new-baby-brother-christmas/story?id=139171200"
+  "news_title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+  "news_link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+ },
+ {
+  "geo": "US",
+  "term": "subway",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Brooklyn subway punch victim's death ruled homicide",
+  "news_link": "https://abc7ny.com/post/brooklyn-subway-punch-victims-death-ruled-homicide/20192938/"
  },
  {
   "geo": "US",
@@ -109,44 +118,8 @@
  },
  {
   "geo": "US",
-  "term": "caitlin clark",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Caitlin Clark Dealt Unfortunate News Ahead of Career Decision",
-  "news_link": "https://athlonsports.com/wnba/indiana-fever/caitlin-clark-extension-max-supermax-2027-mvp-rule-indiana-fever"
- },
- {
-  "geo": "US",
-  "term": "chantelle cameron",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
-  "news_link": "https://www.bbc.com/sport/boxing/articles/cwkgr4v3kz3go"
- },
- {
-  "geo": "US",
-  "term": "dijon lee jr",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Alabama's Dijon Lee Jr. Enters Transfer Portal, Projecting Landing Spots for Starting CB",
-  "news_link": "https://bleacherreport.com/articles/25548762-alabamas-dijon-lee-jr-enters-transfer-portal-projecting-landing-spots-starting-cb"
- },
- {
-  "geo": "US",
-  "term": "modern warfare 4 sales",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
-  "news_link": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing"
- },
- {
-  "geo": "US",
   "term": "openai rogue ai story debunked",
-  "traffic": 500,
+  "traffic": 1000,
   "topics": "AI·반도체",
   "econ": true,
   "news_title": "A Sonnet for Another Machine",
@@ -155,11 +128,20 @@
  {
   "geo": "US",
   "term": "apple emergency iphone security update",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "빅테크",
   "econ": true,
   "news_title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
   "news_link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+ },
+ {
+  "geo": "US",
+  "term": "michael lewis",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Michael Lewis Highlights Two Books on Sports and Psychology",
+  "news_link": "https://peradaban.id/en/michael-lewis-books-sports-psychology"
  },
  {
   "geo": "US",
@@ -172,11 +154,29 @@
  },
  {
   "geo": "US",
+  "term": "ksenia rakhmanchik",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Ksenia Rakhmanchik commits to Wisconsin volleyball via transfer portal",
+  "news_link": "https://www.jsonline.com/story/sports/college/uw/2026/12/24/wisconsin-badgers-volleyball-transfer-portal-commit-ksenia-rakhmanchik-baylor-all-american/93351675007/"
+ },
+ {
+  "geo": "US",
   "term": "martin short",
   "traffic": 200,
   "topics": "",
   "econ": false,
   "news_title": "The 1 Food Martin Short Refuses to Eat—Even for $10,000",
   "news_link": "https://www.allrecipes.com/martin-short-raw-tomatoes-12393119"
+ },
+ {
+  "geo": "US",
+  "term": "tank dell",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Texans rule out four; WR Tank Dell is questionable",
+  "news_link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-four-wr-tank-dell-is-questionable"
  }
 ]
