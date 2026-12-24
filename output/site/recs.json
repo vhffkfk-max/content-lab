@@ -8,7 +8,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.71,
+  "kr_avg": 1.67,
   "kr_n": 6,
   "foreign_avg": 5.96,
   "foreign_n": 2
@@ -22,13 +22,27 @@
   "format": "단일 이미지",
   "hook": "속보·뉴스형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.99,
+  "kr_avg": 1.98,
   "kr_n": 26,
-  "foreign_avg": 1.38,
-  "foreign_n": 43
+  "foreign_avg": 1.39,
+  "foreign_n": 44
  },
  {
   "rank": 3,
+  "topic": "환율·달러",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "환율·달러, 한 줄 정리",
+  "format": "단일 이미지",
+  "hook": "짧은 한 줄",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.2,
+  "kr_n": 31,
+  "foreign_avg": 2.26,
+  "foreign_n": 3
+ },
+ {
+  "rank": 4,
   "topic": "AI·반도체",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -36,27 +50,27 @@
   "format": "단일 이미지",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.38,
-  "kr_n": 154,
-  "foreign_avg": 1.12,
-  "foreign_n": 100
- },
- {
-  "rank": 4,
-  "topic": "비트코인",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "비트코인, 지금 꼭 알아야 할 것은?",
-  "format": "단일 이미지",
-  "hook": "질문형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 0.4,
-  "kr_n": 3,
-  "foreign_avg": 1.46,
-  "foreign_n": 68
+  "kr_avg": 1.39,
+  "kr_n": 153,
+  "foreign_avg": 1.11,
+  "foreign_n": 99
  },
  {
   "rank": 5,
+  "topic": "비트코인",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "[오늘] 비트코인에 무슨 일이? 1분 요약",
+  "format": "단일 이미지",
+  "hook": "속보·뉴스형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 0.4,
+  "kr_n": 3,
+  "foreign_avg": 1.47,
+  "foreign_n": 67
+ },
+ {
+  "rank": 6,
   "topic": "알트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -70,7 +84,21 @@
   "foreign_n": 25
  },
  {
-  "rank": 6,
+  "rank": 7,
+  "topic": "테슬라",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "보통",
+  "title_idea": "\"테슬라, 이것만 알면 돼요\"",
+  "format": "릴스",
+  "hook": "인용형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 0.26,
+  "kr_n": 8,
+  "foreign_avg": 1.83,
+  "foreign_n": 5
+ },
+ {
+  "rank": 8,
   "topic": "빅테크",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -78,37 +106,9 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.03,
-  "kr_n": 8,
+  "kr_avg": 1.07,
+  "kr_n": 7,
   "foreign_avg": 1.28,
   "foreign_n": 14
- },
- {
-  "rank": 7,
-  "topic": "물가·경기",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 물가·경기",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.35,
-  "kr_n": 12,
-  "foreign_avg": 0.6,
-  "foreign_n": 14
- },
- {
-  "rank": 8,
-  "topic": "배당",
-  "kind": "국내 검증 주제",
-  "confidence": "보통",
-  "title_idea": "\"배당, 이것만 알면 돼요\"",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "인용형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.7,
-  "kr_n": 10,
-  "foreign_avg": 0.74,
-  "foreign_n": 2
  }
 ]
