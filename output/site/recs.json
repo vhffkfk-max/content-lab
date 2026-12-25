@@ -10,7 +10,7 @@
   "slot": "밤(21~24시)",
   "kr_avg": 0.99,
   "kr_n": 10,
-  "foreign_avg": 2.99,
+  "foreign_avg": 3.14,
   "foreign_n": 6
  },
  {
@@ -22,9 +22,9 @@
   "format": "단일 이미지",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.49,
-  "kr_n": 135,
-  "foreign_avg": 1.02,
+  "kr_avg": 1.48,
+  "kr_n": 133,
+  "foreign_avg": 1.03,
   "foreign_n": 90
  },
  {
@@ -43,17 +43,17 @@
  },
  {
   "rank": 4,
-  "topic": "비트코인",
-  "kind": "해외 선행 주제 (선점 기회)",
+  "topic": "정치·관세",
+  "kind": "국내 검증 주제",
   "confidence": "높음",
-  "title_idea": "비트코인, 지금 꼭 알아야 할 것은?",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "질문형",
+  "title_idea": "숫자 하나로 보는 정치·관세",
+  "format": "릴스",
+  "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.35,
-  "kr_n": 4,
-  "foreign_avg": 1.48,
-  "foreign_n": 57
+  "kr_avg": 1.82,
+  "kr_n": 22,
+  "foreign_avg": 1.03,
+  "foreign_n": 34
  },
  {
   "rank": 5,
@@ -64,24 +64,24 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "경고·실수형",
   "slot": "밤(21~24시)",
-  "kr_avg": 2.36,
+  "kr_avg": 2.35,
   "kr_n": 10,
-  "foreign_avg": 0.54,
+  "foreign_avg": 0.55,
   "foreign_n": 11
  },
  {
   "rank": 6,
-  "topic": "정치·관세",
-  "kind": "국내 검증 주제",
+  "topic": "비트코인",
+  "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 정치·관세",
-  "format": "릴스",
-  "hook": "숫자 강조형",
+  "title_idea": "비트코인, 지금 꼭 알아야 할 것은?",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "질문형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.8,
-  "kr_n": 22,
-  "foreign_avg": 1.01,
-  "foreign_n": 34
+  "kr_avg": 0.34,
+  "kr_n": 4,
+  "foreign_avg": 1.44,
+  "foreign_n": 60
  },
  {
   "rank": 7,
@@ -94,8 +94,8 @@
   "slot": "밤(21~24시)",
   "kr_avg": 0.32,
   "kr_n": 1,
-  "foreign_avg": 1.43,
-  "foreign_n": 23
+  "foreign_avg": 1.41,
+  "foreign_n": 24
  },
  {
   "rank": 8,
@@ -106,8 +106,8 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.5,
-  "kr_n": 20,
+  "kr_avg": 1.42,
+  "kr_n": 21,
   "foreign_avg": 1.01,
   "foreign_n": 4
  }
