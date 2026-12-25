@@ -1,20 +1,6 @@
 [
  {
   "rank": 1,
-  "topic": "급락·변동성",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "보통",
-  "title_idea": "급락·변동성 투자할 때 절대 하면 안 되는 실수",
-  "format": "릴스",
-  "hook": "경고·실수형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 0.78,
-  "kr_n": 5,
-  "foreign_avg": 4.03,
-  "foreign_n": 3
- },
- {
-  "rank": 2,
   "topic": "AI·반도체",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -22,10 +8,24 @@
   "format": "단일 이미지",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.44,
-  "kr_n": 145,
+  "kr_avg": 1.45,
+  "kr_n": 143,
   "foreign_avg": 1.0,
   "foreign_n": 90
+ },
+ {
+  "rank": 2,
+  "topic": "급락·변동성",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "보통",
+  "title_idea": "급락·변동성 투자할 때 절대 하면 안 되는 실수",
+  "format": "릴스",
+  "hook": "경고·실수형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 0.56,
+  "kr_n": 3,
+  "foreign_avg": 4.03,
+  "foreign_n": 3
  },
  {
   "rank": 3,
@@ -36,13 +36,27 @@
   "format": "릴스",
   "hook": "경고·실수형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.96,
+  "kr_avg": 0.95,
   "kr_n": 10,
-  "foreign_avg": 2.71,
+  "foreign_avg": 2.72,
   "foreign_n": 6
  },
  {
   "rank": 4,
+  "topic": "물가·경기",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 물가·경기",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "숫자 강조형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 2.26,
+  "kr_n": 11,
+  "foreign_avg": 0.71,
+  "foreign_n": 12
+ },
+ {
+  "rank": 5,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -54,20 +68,6 @@
   "kr_n": 4,
   "foreign_avg": 1.43,
   "foreign_n": 60
- },
- {
-  "rank": 5,
-  "topic": "물가·경기",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 물가·경기",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 2.25,
-  "kr_n": 11,
-  "foreign_avg": 0.71,
-  "foreign_n": 12
  },
  {
   "rank": 6,
@@ -106,7 +106,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.51,
+  "kr_avg": 1.5,
   "kr_n": 21,
   "foreign_avg": 0.91,
   "foreign_n": 5
