@@ -1,30 +1,48 @@
 [
  {
   "geo": "KR",
-  "term": "이자",
+  "term": "외야수",
   "traffic": 10000,
-  "topics": "금리·연준, 부동산",
-  "econ": true,
-  "news_title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
-  "news_link": "https://www.mk.co.kr/news/economy/12241478"
+  "topics": "",
+  "econ": false,
+  "news_title": "[영상] 프로야구 ‘쩐의 시대’…최근 5년 ‘혜자 계약’은?",
+  "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8747490"
  },
  {
   "geo": "KR",
-  "term": "외야수",
-  "traffic": 5000,
+  "term": "이자",
+  "traffic": 10000,
   "topics": "",
   "econ": false,
-  "news_title": "프로야구 NC, 김주원과 10년 310억원 역대 최대 규모 계약",
-  "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8746387"
+  "news_title": "고정형보다 비싸진 변동형 주담대, 갈아타려면 ‘재산정일·수수료’ 따져야",
+  "news_link": "https://biz.chosun.com/stock/finance/2026/12/25/XGAAJX7W7NCM7CSG6RMLM4QKMI/"
  },
  {
   "geo": "KR",
   "term": "xrp 레저",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "환율·달러, 알트코인",
   "econ": true,
   "news_title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
   "news_link": "https://www.coinreaders.com/280983"
+ },
+ {
+  "geo": "KR",
+  "term": "당구",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "조명우, 허정한에 막판 뒤집기 랭킹1위로 올해 마감…女3쿠션 박세정 1위 지켜",
+  "news_link": "https://mkbn.mk.co.kr/news/sports/12242065"
+ },
+ {
+  "geo": "KR",
+  "term": "조희대 대법원장 탄핵소추",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "운동권 여당 의원들 “86세대 낡은정치, 떠날 때 됐다”",
+  "news_link": "https://www.joongang.co.kr/article/25490762"
  },
  {
   "geo": "KR",
@@ -37,24 +55,6 @@
  },
  {
   "geo": "KR",
-  "term": "당구",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "조명우, 허정한에 막판 뒤집기 랭킹1위로 올해 마감…女3쿠션 박세정 1위 지켜",
-  "news_link": "https://mkbn.mk.co.kr/news/sports/12242065"
- },
- {
-  "geo": "KR",
-  "term": "진중권",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "아이유 이어 유리도 ’선결제’ 악플 몸살…“선처·합의 없다“",
-  "news_link": "https://www.yonhapnewstv.co.kr/news/AKR20261225145349VY8"
- },
- {
-  "geo": "KR",
   "term": "세종역",
   "traffic": 200,
   "topics": "",
@@ -64,21 +64,21 @@
  },
  {
   "geo": "KR",
-  "term": "조희대 대법원장 탄핵소추",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
-  "news_link": "https://www.yna.co.kr/view/AKR20261225026051001"
+  "term": "관세청",
+  "traffic": 100,
+  "topics": "AI·반도체, 정치·관세",
+  "econ": true,
+  "news_title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+  "news_link": "https://www.yna.co.kr/view/AKR20261225038000002"
  },
  {
   "geo": "KR",
-  "term": "김제시",
+  "term": "닛케이 평균주가",
   "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "김제시, 두산 3천992억 증설투자 원스톱 행정지원 본격화",
-  "news_link": "https://www.yna.co.kr/view/AKR20261224105600055"
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
+  "news_link": "https://www.jemin.com/news/articleView.html?idxno=855159"
  },
  {
   "geo": "KR",
@@ -86,8 +86,8 @@
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "석유 최고가, 이번엔 동결…내년 휘발유부터 단계적 정상화 검토",
-  "news_link": "https://www.edaily.co.kr/News/Read?newsId=04752726645681800&mediaCodeNo=257"
+  "news_title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순",
+  "news_link": "https://www.yna.co.kr/view/AKR20261224116100003"
  },
  {
   "geo": "US",
@@ -101,11 +101,29 @@
  {
   "geo": "US",
   "term": "nintendo",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "",
   "econ": false,
   "news_title": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
   "news_link": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development"
+ },
+ {
+  "geo": "US",
+  "term": "chris henchy arrested",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Brooke Shields Posts Christmas Eve Photo with 2 Daughters, Husband Chris Henchy Absent After Hamptons Arrest",
+  "news_link": "https://people.com/brooke-shields-christmas-eve-photo-with-daughters-husband-chris-henchy-absent-after-arrest-12413422"
+ },
+ {
+  "geo": "US",
+  "term": "meta glasses",
+  "traffic": 500,
+  "topics": "빅테크",
+  "econ": true,
+  "news_title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
+  "news_link": "https://www.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
  },
  {
   "geo": "US",
@@ -118,39 +136,12 @@
  },
  {
   "geo": "US",
-  "term": "chris henchy arrested",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Brooke Shields Posts Christmas Eve Photo with 2 Daughters, Husband Chris Henchy Absent After Hamptons Arrest",
-  "news_link": "https://people.com/brooke-shields-christmas-eve-photo-with-daughters-husband-chris-henchy-absent-after-arrest-12413422"
- },
- {
-  "geo": "US",
   "term": "emma watson",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "See Daniel Radcliffe, Emma Watson and More Harry Potter Stars Then & Now",
-  "news_link": "https://www.eonline.com/news/1438916/harry-potter-stars-then-now-daniel-radcliffe-emma-watson-more"
- },
- {
-  "geo": "US",
-  "term": "jorge ortiz de pinedo",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Jorge Ortiz de Pinedo y su esposa llevan “una semana hospitalizados”: ¿cuál es su estado?",
-  "news_link": "https://www.univision.com/famosos/jorge-ortiz-de-pinedo-esposa-llevan-una-semana-hospitalizados-estado"
- },
- {
-  "geo": "US",
-  "term": "bobbi althoff",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Bobbi Althoff Says She Bankrolled Tyler Hawkins for 18 Months in Bonus 'Mormon Wives' Footage",
-  "news_link": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/bobbi-althoff-boyfriend-financial-support"
+  "news_title": "Emma Watson graduates from Oxford University on Christmas",
+  "news_link": "https://www.oxfordmail.co.uk/news/26847301.emma-watson-graduates-oxford-university-christmas/"
  },
  {
   "geo": "US",
@@ -176,7 +167,16 @@
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Suspenden venta de entradas para conciertos de Shakira en país sudamericano tras ruptura de productoras y dudas por el permiso del estadio",
-  "news_link": "https://www.ntn24.com/noticias-entretenimiento/suspenden-venta-de-entradas-para-conciertos-de-shakira-en-pais-sudamericano-tras-ruptura-de-productoras-y-dudas-por-el-permiso-del-estadio-674548"
+  "news_title": "El concierto de Shakira en cifras",
+  "news_link": "https://www.elnuevodia.com/negocios/turismo/notas/el-concierto-de-shakira-en-cifras/"
+ },
+ {
+  "geo": "US",
+  "term": "star wars",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "More Ways to Watch Star Wars: Ahsoka Season 1",
+  "news_link": "https://www.starwars.com/news/ahsoka-special-look"
  }
 ]
