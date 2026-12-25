@@ -15,20 +15,6 @@
  },
  {
   "rank": 2,
-  "topic": "AI·반도체",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "\"AI·반도체, 이것만 알면 돼요\"",
-  "format": "단일 이미지",
-  "hook": "인용형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.47,
-  "kr_n": 132,
-  "foreign_avg": 1.03,
-  "foreign_n": 90
- },
- {
-  "rank": 3,
   "topic": "급락·변동성",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "보통",
@@ -42,6 +28,20 @@
   "foreign_n": 3
  },
  {
+  "rank": 3,
+  "topic": "AI·반도체",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "\"AI·반도체, 이것만 알면 돼요\"",
+  "format": "단일 이미지",
+  "hook": "인용형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.46,
+  "kr_n": 133,
+  "foreign_avg": 1.03,
+  "foreign_n": 89
+ },
+ {
   "rank": 4,
   "topic": "물가·경기",
   "kind": "국내 검증 주제",
@@ -50,7 +50,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "경고·실수형",
   "slot": "밤(21~24시)",
-  "kr_avg": 2.52,
+  "kr_avg": 2.45,
   "kr_n": 9,
   "foreign_avg": 0.55,
   "foreign_n": 11
@@ -64,7 +64,7 @@
   "format": "릴스",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.82,
+  "kr_avg": 1.84,
   "kr_n": 22,
   "foreign_avg": 1.03,
   "foreign_n": 34
@@ -81,7 +81,7 @@
   "kr_avg": 0.34,
   "kr_n": 4,
   "foreign_avg": 1.44,
-  "foreign_n": 60
+  "foreign_n": 59
  },
  {
   "rank": 7,
@@ -106,8 +106,8 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.42,
-  "kr_n": 21,
+  "kr_avg": 1.45,
+  "kr_n": 20,
   "foreign_avg": 1.01,
   "foreign_n": 4
  }
