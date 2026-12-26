@@ -22,7 +22,7 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.8,
+  "kr_avg": 0.88,
   "kr_n": 4,
   "foreign_avg": 4.08,
   "foreign_n": 3
@@ -36,13 +36,27 @@
   "format": "단일 이미지",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.42,
+  "kr_avg": 1.44,
   "kr_n": 125,
   "foreign_avg": 1.1,
-  "foreign_n": 82
+  "foreign_n": 81
  },
  {
   "rank": 4,
+  "topic": "환율·달러",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "\"환율·달러, 이것만 알면 돼요\"",
+  "format": "릴스",
+  "hook": "인용형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 0.99,
+  "kr_n": 28,
+  "foreign_avg": 2.04,
+  "foreign_n": 4
+ },
+ {
+  "rank": 5,
   "topic": "물가·경기",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -56,7 +70,7 @@
   "foreign_n": 9
  },
  {
-  "rank": 5,
+  "rank": 6,
   "topic": "정치·관세",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -66,11 +80,11 @@
   "slot": "밤(21~24시)",
   "kr_avg": 1.74,
   "kr_n": 21,
-  "foreign_avg": 1.05,
+  "foreign_avg": 1.06,
   "foreign_n": 32
  },
  {
-  "rank": 6,
+  "rank": 7,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -84,7 +98,7 @@
   "foreign_n": 56
  },
  {
-  "rank": 7,
+  "rank": 8,
   "topic": "실적발표",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -92,23 +106,9 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.45,
+  "kr_avg": 1.46,
   "kr_n": 20,
   "foreign_avg": 0.87,
   "foreign_n": 3
- },
- {
-  "rank": 8,
-  "topic": "국내 대형주",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "국내 대형주, 지금 꼭 알아야 할 것은?",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "질문형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.23,
-  "kr_n": 38,
-  "foreign_avg": null,
-  "foreign_n": 0
  }
 ]
