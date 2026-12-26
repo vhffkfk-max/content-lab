@@ -24,7 +24,7 @@
   "slot": "밤(21~24시)",
   "kr_avg": 0.8,
   "kr_n": 4,
-  "foreign_avg": 4.08,
+  "foreign_avg": 4.09,
   "foreign_n": 3
  },
  {
@@ -33,13 +33,13 @@
   "kind": "국내 검증 주제",
   "confidence": "높음",
   "title_idea": "\"AI·반도체, 이것만 알면 돼요\"",
-  "format": "단일 이미지",
+  "format": "캐러셀(카드뉴스)",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.39,
-  "kr_n": 125,
-  "foreign_avg": 1.11,
-  "foreign_n": 80
+  "kr_avg": 1.41,
+  "kr_n": 124,
+  "foreign_avg": 1.1,
+  "foreign_n": 81
  },
  {
   "rank": 4,
@@ -57,20 +57,6 @@
  },
  {
   "rank": 5,
-  "topic": "정치·관세",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 정치·관세",
-  "format": "릴스",
-  "hook": "숫자 강조형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.62,
-  "kr_n": 18,
-  "foreign_avg": 1.05,
-  "foreign_n": 31
- },
- {
-  "rank": 6,
   "topic": "물가·경기",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -78,10 +64,24 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 2.12,
+  "kr_avg": 2.13,
   "kr_n": 8,
   "foreign_avg": 0.63,
   "foreign_n": 9
+ },
+ {
+  "rank": 6,
+  "topic": "정치·관세",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 정치·관세",
+  "format": "릴스",
+  "hook": "숫자 강조형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.56,
+  "kr_n": 17,
+  "foreign_avg": 1.02,
+  "foreign_n": 32
  },
  {
   "rank": 7,
@@ -106,8 +106,8 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.47,
-  "kr_n": 20,
+  "kr_avg": 1.54,
+  "kr_n": 19,
   "foreign_avg": 0.88,
   "foreign_n": 3
  }
