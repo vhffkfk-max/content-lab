@@ -2,19 +2,19 @@
  {
   "dim": "길이",
   "key": "100자 미만",
-  "n": 479,
-  "spread": 1.21,
+  "n": 478,
+  "spread": 1.22,
   "rate": 1.1,
-  "vs": 4.08,
+  "vs": 4.04,
   "small": false
  },
  {
   "dim": "길이",
   "key": "100~300자",
-  "n": 852,
+  "n": 853,
   "spread": 0.25,
   "rate": 1.3,
-  "vs": 0.85,
+  "vs": 0.84,
   "small": false
  },
  {
@@ -23,7 +23,7 @@
   "n": 268,
   "spread": 0.09,
   "rate": 1.2,
-  "vs": 0.29,
+  "vs": 0.3,
   "small": false
  },
  {
@@ -41,8 +41,17 @@
   "n": 12,
   "spread": 0.44,
   "rate": 1.6,
-  "vs": 1.49,
+  "vs": 1.46,
   "small": true
+ },
+ {
+  "dim": "첫 줄",
+  "key": "속보형",
+  "n": 39,
+  "spread": 0.41,
+  "rate": 0.7,
+  "vs": 1.36,
+  "small": false
  },
  {
   "dim": "첫 줄",
@@ -50,16 +59,7 @@
   "n": 159,
   "spread": 0.38,
   "rate": 1.2,
-  "vs": 1.29,
-  "small": false
- },
- {
-  "dim": "첫 줄",
-  "key": "속보형",
-  "n": 39,
-  "spread": 0.38,
-  "rate": 0.7,
-  "vs": 1.29,
+  "vs": 1.27,
   "small": false
  },
  {
@@ -68,24 +68,24 @@
   "n": 37,
   "spread": 0.32,
   "rate": 2.5,
-  "vs": 1.09,
+  "vs": 1.07,
   "small": false
  },
  {
   "dim": "첫 줄",
   "key": "평서형",
-  "n": 1021,
+  "n": 1018,
   "spread": 0.3,
   "rate": 1.3,
-  "vs": 1.0,
+  "vs": 0.99,
   "small": false
  },
  {
   "dim": "첫 줄",
   "key": "숫자형",
-  "n": 308,
-  "spread": 0.24,
-  "rate": 1.1,
+  "n": 311,
+  "spread": 0.25,
+  "rate": 1.0,
   "vs": 0.81,
   "small": false
  },
@@ -95,7 +95,7 @@
   "n": 23,
   "spread": 0.14,
   "rate": 0.7,
-  "vs": 0.49,
+  "vs": 0.48,
   "small": true
  }
 ]
