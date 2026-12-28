@@ -1,21 +1,21 @@
 [
  {
   "geo": "KR",
-  "term": "투자",
-  "traffic": 5000,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "AI 부채 늘면서 보험 비용도 사상 최고치로 급등",
-  "news_link": "https://www.yna.co.kr/view/AKR20261228020100009"
- },
- {
-  "geo": "KR",
   "term": "장례",
-  "traffic": 2000,
+  "traffic": 5000,
   "topics": "",
   "econ": false,
   "news_title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
   "news_link": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/"
+ },
+ {
+  "geo": "KR",
+  "term": "수출규제",
+  "traffic": 500,
+  "topics": "AI·반도체, 정치·관세",
+  "econ": true,
+  "news_title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
+  "news_link": "https://imnews.imbc.com/news/2026/world/article/10003492_36925.html"
  },
  {
   "geo": "KR",
@@ -28,30 +28,48 @@
  },
  {
   "geo": "KR",
-  "term": "갑질",
+  "term": "극우",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "\"회사 허락 없이 집 나가지 마\"…괴롭힘 신고에 돌아온 공문",
-  "news_link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910200"
+  "news_title": "김민석 친형 김민웅, 재계 총수 겨냥 ‘曺 탄핵반대 배후설’ 주장",
+  "news_link": "https://www.chosun.com/politics/assembly/2026/12/28/MDYERZSTBZANJO6S5X4ETBT3AM/"
  },
  {
   "geo": "KR",
-  "term": "뉴데일리",
+  "term": "연말정산",
+  "traffic": 200,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "李대통령 \"언제까지 무료 보장될지 누가 알겠나\"...연일 AI 자립 강조",
+  "news_link": "https://zdnet.co.kr/view/?no=20261227070602"
+ },
+ {
+  "geo": "KR",
+  "term": "이효리",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "\"현실판 K드라마\" 美·中 달군 탄핵 규탄 학생총회",
-  "news_link": "https://www.chosun.com/national/national_general/2026/12/28/6VSMCHC56JED3DM4A4ULBN5L7I/"
+  "news_title": "이상순, 미주신경 기능 저하 후유증 고백 “아직 괜찮지 않아”",
+  "news_link": "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1"
  },
  {
   "geo": "KR",
-  "term": "관광객",
-  "traffic": 100,
+  "term": "정치",
+  "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "절벽 밑 가방 건지고, 낯선 외국인 품고…\"제주관광 지킨 영웅\"",
-  "news_link": "https://www.newsis.com/view/NISX20261228_0003925360"
+  "news_title": "김민석, 이언주·곽상언 ‘조희대 탄핵소추 취소’ 주장에 “징계 갈 수도”",
+  "news_link": "https://www.khan.co.kr/article/202612280959001"
+ },
+ {
+  "geo": "KR",
+  "term": "지역화폐",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "아산시, 아산페이 올해 추진시책 중 으뜸",
+  "news_link": "https://www.viva100.com/article/20261228500014"
  },
  {
   "geo": "KR",
@@ -64,15 +82,6 @@
  },
  {
   "geo": "KR",
-  "term": "삼성증권",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "삼성증권, 홈페이지 28일부터 내년 1월 3일 운영 중단",
-  "news_link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308995"
- },
- {
-  "geo": "KR",
   "term": "중동",
   "traffic": 100,
   "topics": "",
@@ -81,102 +90,93 @@
   "news_link": "https://imnews.imbc.com/news/2026/world/article/10003537_36925.html"
  },
  {
-  "geo": "KR",
-  "term": "지역화폐",
-  "traffic": 100,
-  "topics": "배당, 실적발표",
-  "econ": true,
-  "news_title": "지역화폐株, 실적 좋아졌는데 주가는 4분의 1토막… 국민배당으로 반전 올까",
-  "news_link": "https://weekly.donga.com/List/article/all/11/6513049/1"
- },
- {
   "geo": "US",
-  "term": "76ers vs clippers",
-  "traffic": 10000,
+  "term": "cam little",
+  "traffic": 5000,
   "topics": "",
   "econ": false,
-  "news_title": "76ers rule out LeBron James (lower back) vs. Clippers",
-  "news_link": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers"
+  "news_title": "Jake Moody makes 64-yard field goal, Chad Ryland makes 62-yard field goal minutes apart",
+  "news_link": "https://sports.yahoo.com/nfl/articles/jake-moody-makes-64-yard-194406224.html"
  },
  {
   "geo": "US",
-  "term": "grizzlies vs lakers",
-  "traffic": 10000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Memphis Grizzlies vs LA Lakers Prediction, Picks & Odds | NBA Sunday",
-  "news_link": "https://www.sportsgambler.com/betting-tips/basketball/memphis-grizzlies-vs-la-lakers-prediction-odds-6020031/"
- },
- {
-  "geo": "US",
-  "term": "trevor lawrence",
-  "traffic": 10000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Travis Hunter (thumb) won't play vs. Cowboys: Jaguars SNF inactives",
-  "news_link": "https://sports.yahoo.com/nfl/articles/travis-hunter-thumb-wont-play-235253292.html"
- },
- {
-  "geo": "US",
-  "term": "human towers 60 minutes",
+  "term": "rob lowe",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Human towers, an activity for ordinary people doing extraordinary things — together",
-  "news_link": "https://www.cbsnews.com/news/human-towers-catalonia-spain-60-minutes/"
+  "news_title": "Rob Lowe Recalls Getting Kicked in the Crotch by His Son After Dressing Up as Bigfoot to Scare His Kids (Exclusive)",
+  "news_link": "https://people.com/rob-lowe-kicked-in-the-crotch-by-his-son-exclusive-12411101"
  },
  {
   "geo": "US",
-  "term": "joey porter jr",
+  "term": "mariska hargitay",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Cowboys Mock Draft Pairs Joey Porter Jr. With Georgia Cornerback",
-  "news_link": "https://www.newsbreak.com/dallas-sports-journal-325793972/5094075681247-cowboys-mock-draft-pairs-joey-porter-jr-with-georgia-cornerback"
+  "news_title": "Mariska Hargitay Teases Broadway Return After Her ‘Life-Changing’ Debut: ‘Oh, You’ll See Me Again’",
+  "news_link": "https://people.com/mariska-hargitay-teases-broadway-return-after-every-brilliant-thing-12413005"
  },
  {
   "geo": "US",
-  "term": "trevor lawrence wife",
+  "term": "shavon revel",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Trevor Lawrence on Life with Second Baby, Says It’s ‘Different Experience Than First’",
-  "news_link": "https://people.com/trevor-lawrence-on-life-with-second-baby-says-its-different-experience-than-first-12416884"
+  "news_title": "Dallas Cowboys confirm they'll play a defender who had surgery only days ago in Sunday Night Football matchup vs Jaguars",
+  "news_link": "https://atozsports.com/nfl/dallas-cowboys-news/inactives-week-16-vs-jaguars/"
  },
  {
   "geo": "US",
-  "term": "ameer abdullah",
+  "term": "anthony campanile",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Jaguars 16-10 Texans (Dec 20, 2026) Game Recap",
-  "news_link": "https://www.espn.com/nfl/recap/_/gameId/401873132"
+  "news_title": "Jaguars defense has been unyielding on fourth down in recent games",
+  "news_link": "https://www.miamiherald.com/sports/article318720193.html"
  },
  {
   "geo": "US",
-  "term": "caleb downs",
+  "term": "carter bryant",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Cowboys Rookie Caleb Downs Nears Big Milestone Before Jaguars Game",
-  "news_link": "https://www.newsbreak.com/dallas-sports-journal-325793972/5093984170015-cowboys-rookie-caleb-downs-nears-big-milestone-before-jaguars-game"
+  "news_title": "Carter Bryant's offensive growth won't matter if foul trouble keeps him off the floor",
+  "news_link": "https://airalamo.com/carter-bryant-s-offensive-growth-won-t-matter-if-foul-trouble-keeps-him-off-the-floor"
  },
  {
   "geo": "US",
-  "term": "brian schottenheimer",
-  "traffic": 200,
+  "term": "celine dion",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Schottenheimer -- Cowboys' scout team cards found, not game plan",
-  "news_link": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan"
+  "news_title": "“Singing Life”: Celine Dion Reflects on Gratitude and Triumphant Return to the Stage",
+  "news_link": "https://vocal.media/journal/singing-life-celine-dion-reflects-on-gratitude-and-triumphant-return-to-the-stage"
  },
  {
   "geo": "US",
-  "term": "quinnen williams",
+  "term": "cowboys injury",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Cowboys WR Dealt Season-Ending Injury News",
+  "news_link": "https://sports.yahoo.com/nfl/articles/cowboys-wr-dealt-season-ending-205819612.html"
+ },
+ {
+  "geo": "US",
+  "term": "jake ferguson",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Cowboys TE Jake Ferguson has season-ending surgery",
+  "news_link": "https://www.espn.com/nfl/story/_/id/50867378/cowboys-te-jake-ferguson-season-ending-surgery"
+ },
+ {
+  "geo": "US",
+  "term": "lakers vs grizzlies",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Quinnen Williams has pledged to raise the standard",
-  "news_link": "https://www.bloggingtheboys.com/dallas-cowboys-roster/231508/quinnen-williams-hope-future"
+  "news_title": "Lakers Notes: Doncic, Reaves, Rotation, James",
+  "news_link": "https://www.hoopsrumors.com/2026/12/lakers-notes-doncic-reaves-rotation-james.html"
  }
 ]
