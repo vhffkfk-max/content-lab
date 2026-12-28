@@ -15,6 +15,20 @@
  },
  {
   "rank": 2,
+  "topic": "테슬라",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "\"테슬라, 이것만 알면 돼요\"",
+  "format": "릴스",
+  "hook": "인용형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.13,
+  "kr_n": 7,
+  "foreign_avg": 2.89,
+  "foreign_n": 8
+ },
+ {
+  "rank": 3,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -24,11 +38,11 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.35,
   "kr_n": 4,
-  "foreign_avg": 1.5,
-  "foreign_n": 56
+  "foreign_avg": 1.52,
+  "foreign_n": 54
  },
  {
-  "rank": 3,
+  "rank": 4,
   "topic": "정치·관세",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -36,13 +50,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "인용형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.45,
+  "kr_avg": 1.47,
   "kr_n": 20,
   "foreign_avg": 1.27,
   "foreign_n": 41
  },
  {
-  "rank": 4,
+  "rank": 5,
   "topic": "AI·반도체",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -50,13 +64,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자·리스트형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.34,
+  "kr_avg": 1.35,
   "kr_n": 119,
   "foreign_avg": 1.27,
   "foreign_n": 90
  },
  {
-  "rank": 5,
+  "rank": 6,
   "topic": "환율·달러",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -70,7 +84,7 @@
   "foreign_n": 6
  },
  {
-  "rank": 6,
+  "rank": 7,
   "topic": "물가·경기",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -84,7 +98,7 @@
   "foreign_n": 6
  },
  {
-  "rank": 7,
+  "rank": 8,
   "topic": "빅테크",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -96,19 +110,5 @@
   "kr_n": 11,
   "foreign_avg": 1.38,
   "foreign_n": 11
- },
- {
-  "rank": 8,
-  "topic": "실적발표",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 실적발표",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.25,
-  "kr_n": 17,
-  "foreign_avg": 0.37,
-  "foreign_n": 1
  }
 ]
