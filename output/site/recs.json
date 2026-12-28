@@ -8,27 +8,13 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.75,
+  "kr_avg": 0.95,
   "kr_n": 7,
   "foreign_avg": 3.76,
   "foreign_n": 5
  },
  {
   "rank": 2,
-  "topic": "AI·반도체",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "AI·반도체, 지금 꼭 알아야 할 3가지",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자·리스트형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.41,
-  "kr_n": 117,
-  "foreign_avg": 1.29,
-  "foreign_n": 88
- },
- {
-  "rank": 3,
   "topic": "비트코인",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -38,11 +24,39 @@
   "slot": "밤(21~24시)",
   "kr_avg": 0.35,
   "kr_n": 4,
-  "foreign_avg": 1.48,
+  "foreign_avg": 1.49,
   "foreign_n": 56
  },
  {
+  "rank": 3,
+  "topic": "정치·관세",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "\"정치·관세, 이것만 알면 돼요\"",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "인용형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.48,
+  "kr_n": 19,
+  "foreign_avg": 1.25,
+  "foreign_n": 41
+ },
+ {
   "rank": 4,
+  "topic": "AI·반도체",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "AI·반도체, 지금 꼭 알아야 할 3가지",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "숫자·리스트형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.35,
+  "kr_n": 118,
+  "foreign_avg": 1.27,
+  "foreign_n": 90
+ },
+ {
+  "rank": 5,
   "topic": "환율·달러",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -50,13 +64,13 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.63,
-  "kr_n": 20,
+  "kr_avg": 0.61,
+  "kr_n": 21,
   "foreign_avg": 1.61,
   "foreign_n": 6
  },
  {
-  "rank": 5,
+  "rank": 6,
   "topic": "물가·경기",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -70,7 +84,7 @@
   "foreign_n": 6
  },
  {
-  "rank": 6,
+  "rank": 7,
   "topic": "빅테크",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -78,13 +92,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.59,
+  "kr_avg": 0.6,
   "kr_n": 11,
   "foreign_avg": 1.45,
   "foreign_n": 12
  },
  {
-  "rank": 7,
+  "rank": 8,
   "topic": "실적발표",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -96,19 +110,5 @@
   "kr_n": 16,
   "foreign_avg": 0.38,
   "foreign_n": 1
- },
- {
-  "rank": 8,
-  "topic": "2차전지",
-  "kind": "국내 검증 주제",
-  "confidence": "낮음",
-  "title_idea": "\"2차전지, 이것만 알면 돼요\"",
-  "format": "릴스",
-  "hook": "인용형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 2.19,
-  "kr_n": 3,
-  "foreign_avg": null,
-  "foreign_n": 0
  }
 ]
