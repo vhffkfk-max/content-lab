@@ -8,9 +8,9 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.88,
-  "kr_n": 5,
-  "foreign_avg": 4.56,
+  "kr_avg": 0.82,
+  "kr_n": 6,
+  "foreign_avg": 4.57,
   "foreign_n": 4
  },
  {
@@ -18,14 +18,14 @@
   "topic": "AI·반도체",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
-  "title_idea": "\"AI·반도체, 이것만 알면 돼요\"",
+  "title_idea": "AI·반도체, 지금 꼭 알아야 할 3가지",
   "format": "캐러셀(카드뉴스)",
-  "hook": "인용형",
+  "hook": "숫자·리스트형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.46,
-  "kr_n": 126,
-  "foreign_avg": 1.28,
-  "foreign_n": 86
+  "kr_avg": 1.49,
+  "kr_n": 123,
+  "foreign_avg": 1.26,
+  "foreign_n": 88
  },
  {
   "rank": 3,
@@ -38,25 +38,11 @@
   "slot": "밤(21~24시)",
   "kr_avg": 0.35,
   "kr_n": 4,
-  "foreign_avg": 1.51,
-  "foreign_n": 56
+  "foreign_avg": 1.49,
+  "foreign_n": 55
  },
  {
   "rank": 4,
-  "topic": "정치·관세",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 정치·관세",
-  "format": "릴스",
-  "hook": "숫자 강조형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.44,
-  "kr_n": 14,
-  "foreign_avg": 1.08,
-  "foreign_n": 34
- },
- {
-  "rank": 5,
   "topic": "빅테크",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -65,26 +51,12 @@
   "hook": "인용형",
   "slot": "밤(21~24시)",
   "kr_avg": 0.53,
-  "kr_n": 9,
-  "foreign_avg": 1.42,
+  "kr_n": 10,
+  "foreign_avg": 1.45,
   "foreign_n": 12
  },
  {
-  "rank": 6,
-  "topic": "물가·경기",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "물가·경기, 지금 꼭 알아야 할 것은?",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "질문형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.89,
-  "kr_n": 8,
-  "foreign_avg": 0.63,
-  "foreign_n": 7
- },
- {
-  "rank": 7,
+  "rank": 5,
   "topic": "환율·달러",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -92,13 +64,27 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.76,
-  "kr_n": 21,
+  "kr_avg": 0.73,
+  "kr_n": 22,
   "foreign_avg": 1.56,
   "foreign_n": 6
  },
  {
-  "rank": 8,
+  "rank": 6,
+  "topic": "물가·경기",
+  "kind": "국내 검증 주제",
+  "confidence": "보통",
+  "title_idea": "물가·경기, 지금 꼭 알아야 할 것은?",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "질문형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.89,
+  "kr_n": 8,
+  "foreign_avg": 0.68,
+  "foreign_n": 6
+ },
+ {
+  "rank": 7,
   "topic": "실적발표",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -106,9 +92,23 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.42,
-  "kr_n": 16,
+  "kr_avg": 1.36,
+  "kr_n": 17,
   "foreign_avg": 0.95,
+  "foreign_n": 2
+ },
+ {
+  "rank": 8,
+  "topic": "초보·투자마인드",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "[오늘] 초보·투자마인드에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.2,
+  "kr_n": 19,
+  "foreign_avg": 0.4,
   "foreign_n": 2
  }
 ]
