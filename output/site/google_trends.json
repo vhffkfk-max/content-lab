@@ -10,17 +10,8 @@
  },
  {
   "geo": "KR",
-  "term": "노화",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "살 빼는 약이 노화까지 늦춘다?…생쥐 수명 12% 늘어",
-  "news_link": "https://www.mk.co.kr/news/society/12245068"
- },
- {
-  "geo": "KR",
   "term": "탄핵",
-  "traffic": 2000,
+  "traffic": 5000,
   "topics": "",
   "econ": false,
   "news_title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구",
@@ -29,7 +20,7 @@
  {
   "geo": "KR",
   "term": "김민",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "",
   "econ": false,
   "news_title": "‘동두천 자연인’ 배우 김민, 방송 출연료 1000만 원 전액 기부",
@@ -38,11 +29,29 @@
  {
   "geo": "KR",
   "term": "은행",
+  "traffic": 2000,
+  "topics": "연금·절세",
+  "econ": true,
+  "news_title": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
+  "news_link": "https://stock.mk.co.kr/news/view/1225187"
+ },
+ {
+  "geo": "KR",
+  "term": "대한민국 청와대",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "[인사] 신한투자증권",
-  "news_link": "https://www.yna.co.kr/view/AKR20261229122800008"
+  "news_title": "장차관급 인사 임명장 수여식",
+  "news_link": "https://www.president.go.kr/photos/president/8je9LYMn"
+ },
+ {
+  "geo": "KR",
+  "term": "여군",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "北 여군, 생리대 없어 천으로 대체…행군 중 민가에 도움 요청",
+  "news_link": "https://www.dailynk.com/20261229-2/"
  },
  {
   "geo": "KR",
@@ -64,30 +73,21 @@
  },
  {
   "geo": "KR",
-  "term": "대한민국 청와대",
+  "term": "마이클 버리",
   "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "장차관급 인사 임명장 수여식",
-  "news_link": "https://www.president.go.kr/photos/president/8je9LYMn"
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "\"AI 거품 이미 터졌다, 하지만…\" 마이클 버리의 경고",
+  "news_link": "https://www.hankyung.com/article/202612297809i"
  },
  {
   "geo": "KR",
-  "term": "여군",
-  "traffic": 500,
+  "term": "장봉도",
+  "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "北 여군, 생리대 없어 천으로 대체…행군 중 민가에 도움 요청",
-  "news_link": "https://www.dailynk.com/20261229-2/"
- },
- {
-  "geo": "KR",
-  "term": "오상욱",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "'오상욱 열애설' 하루카, 흰 패딩 男에 와락 안겨 입맞춤…공개연애 못 참았나 [핫피플]",
-  "news_link": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GQ2DKYLEMY3DEYLBMEYDKYJWMY/"
+  "news_title": "인천 장봉도∼모도 연도교 건설사업, 예비타당성조사 통과",
+  "news_link": "https://www.yna.co.kr/view/AKR20261229081600065"
  },
  {
   "geo": "US",
@@ -95,7 +95,7 @@
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "NorCal storm live updates: Sierra traffic held on I-80 after spinouts; chain controls in effect",
+  "news_title": "NorCal storm live updates: Sierra chain controls in effect",
   "news_link": "https://www.kcra.com/article/northern-california-storm-rain-wind-snow-december-2026/74803287"
  },
  {
@@ -131,8 +131,8 @@
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "南大碎尸案疑凶91岁已落网？律师回应 网传消息不实",
-  "news_link": "https://news.china.com/socialgd/10000169/20261229/50099708.html"
+  "news_title": "南大碎尸案一名91岁嫌犯落网？警方回应",
+  "news_link": "https://news.ifeng.com/c/8zFjIp2gL57"
  },
  {
   "geo": "US",
@@ -145,21 +145,21 @@
  },
  {
   "geo": "US",
-  "term": "mark ruffalo",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-  "news_link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead"
- },
- {
-  "geo": "US",
   "term": "mlb lockout",
   "traffic": 100,
   "topics": "",
   "econ": false,
   "news_title": "Abdul El-Sayed 'sad' Tarik Skubal left Tigers, has MLB lockout idea",
   "news_link": "https://www.freep.com/story/sports/mlb/tigers/2026/12/28/detroit-tigers-abdul-ey-sayed-tarik-skubal-mlb-lockout/93403144007/"
+ },
+ {
+  "geo": "US",
+  "term": "mona kimura",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "Mona Kimura, SAHO Make Weight for K-1 Flyweight Title Fight",
+  "news_link": "https://bvmsports.com/2026/12/28/mona-kimura-saho-make-weight-for-k-1-flyweight-title-fight/"
  },
  {
   "geo": "US",
