@@ -1,44 +1,8 @@
 [
  {
   "geo": "KR",
-  "term": "탄핵",
-  "traffic": 5000,
-  "topics": "",
-  "econ": false,
-  "news_title": "[속보]헌재, 조희대 측에 “이재명 사건 예외적 신속 기일지정 이유 밝혀달라”",
-  "news_link": "https://www.khan.co.kr/article/202612291636001"
- },
- {
-  "geo": "KR",
-  "term": "은행",
-  "traffic": 2000,
-  "topics": "연금·절세",
-  "econ": true,
-  "news_title": "신한은행, 퇴직연금·자산관리 독립 조직 신설…미래 성장사업 강화",
-  "news_link": "https://marketin.edaily.co.kr/News/ReadE?newsId=04798646645683440"
- },
- {
-  "geo": "KR",
-  "term": "김민수",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "'15경기 무득점→5경기 4골' 김민수, 레인저스서 \"아직 배가 고프다\"",
-  "news_link": "https://www.jemin.com/news/articleView.html?idxno=856083"
- },
- {
-  "geo": "KR",
-  "term": "대한민국 청와대",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "장차관급 인사 임명장 수여식",
-  "news_link": "https://www.president.go.kr/photos/president/8je9LYMn"
- },
- {
-  "geo": "KR",
   "term": "마이클 버리",
-  "traffic": 500,
+  "traffic": 1000,
   "topics": "AI·반도체",
   "econ": true,
   "news_title": "\"AI 거품 이미 터졌다, 하지만…\" 마이클 버리의 경고",
@@ -47,11 +11,38 @@
  {
   "geo": "KR",
   "term": "안양 정관장 대 창원 lg",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "‘마레이 출전 가능성↑’ 1위 정관장 vs 5위 LG…29일 안양서 3라운드 격돌",
+  "news_link": "https://www.jemin.com/news/articleView.html?idxno=855897"
+ },
+ {
+  "geo": "KR",
+  "term": "지참금",
+  "traffic": 500,
+  "topics": "부동산",
+  "econ": true,
+  "news_title": "아파트 5채, 포르셰, 금괴…60억대 지참금 자랑한 中신부",
+  "news_link": "https://www.donga.com/news/Inter/article/all/20261229/135283640/2"
+ },
+ {
+  "geo": "KR",
+  "term": "한국보훈복지의료공단",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "",
-  "news_link": ""
+  "news_title": "보훈공단·한국노인복지중앙회, 노후복지 증진 협약",
+  "news_link": "https://www.yna.co.kr/view/AKR20261229122400062"
+ },
+ {
+  "geo": "KR",
+  "term": "과태료",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "정부, '픽시 자전거' 제동‥자전거 도로 달리면 과태료 낸다",
+  "news_link": "https://imnews.imbc.com/news/2026/society/article/10003842_36918.html"
  },
  {
   "geo": "KR",
@@ -61,6 +52,15 @@
   "econ": false,
   "news_title": "러 외무 \"나토 추가 확장 중단·동유럽 전력 축소 요구 여전히 유효\"",
   "news_link": "https://www.news1.kr/world/europe/6402098"
+ },
+ {
+  "geo": "KR",
+  "term": "장봉도",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "“장봉도 소외 해소…교통 혼잡 대책 병행을”",
+  "news_link": "http://incheonilbo.com/news/articleView.html?idxno=1340435"
  },
  {
   "geo": "KR",
@@ -82,26 +82,26 @@
  },
  {
   "geo": "KR",
-  "term": "장봉도",
+  "term": "수성못",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "인천 장봉도∼모도 연도교 건설사업, 예비타당성조사 통과",
-  "news_link": "https://www.yna.co.kr/view/AKR20261229081600065"
+  "news_title": "경일대 학생들, 수성못서 지역 미술작품 미디어아트로 재해석",
+  "news_link": "https://www.hankookilbo.com/news/article/A2026122909050001539"
  },
  {
   "geo": "US",
-  "term": "cramer urges buying tech stock",
-  "traffic": 5000,
+  "term": "ohio lottery",
+  "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
-  "news_link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-major-tech-040700907.html"
+  "news_title": "Powerball winning numbers, results for Monday, Dec. 28, 2026",
+  "news_link": "https://www.freep.com/story/news/lottery/2026/12/28/powerball-numbers-monday-december-28-2026-results/92992496007/"
  },
  {
   "geo": "US",
   "term": "guantanamo bay",
-  "traffic": 2000,
+  "traffic": 1000,
   "topics": "",
   "econ": false,
   "news_title": "What Is Guantanamo Bay and Why Does the U.S. Have a Base There?",
@@ -109,39 +109,48 @@
  },
  {
   "geo": "US",
-  "term": "lake tahoe weather",
+  "term": "sports",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "NorCal storm live updates: Sierra chain controls in effect",
-  "news_link": "https://www.kcra.com/article/northern-california-storm-rain-wind-snow-december-2026/74803287"
+  "news_title": "NFL Week 17 power rankings: A new No. 1 as Jets soar and we pick an MVP for each team - The Athletic",
+  "news_link": "https://www.nytimes.com/athletic/7894525/2026/12/29/nfl-week-17-power-rankings-standings-playoffs/"
  },
  {
   "geo": "US",
-  "term": "va",
+  "term": "michael hawkins west virginia football",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Nor’easter is gone, but dangers linger across DC region as Virginia declares emergency",
-  "news_link": "https://wtop.com/weather-news/2026/12/flood-warning-canceled-after-noreaster-slams-dc-area-with-damaging-winds-and-heavy-rain/"
+  "news_title": "West Virginia star quarterback Michael Hawkins Jr. announces he'll return in 2027",
+  "news_link": "https://www.espn.com/college-football/story/_/id/50902635/west-virginia-star-qb-michael-hawkins-jr-return-2027"
  },
  {
   "geo": "US",
-  "term": "jubilación",
+  "term": "nieve",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "El gasto en pensiones sube un 6,26% en diciembre, hasta un máximo de 14.610,6 millones de euros",
-  "news_link": "https://www.infobae.com/america/agencias/2026/12/29/el-gasto-en-pensiones-sube-un-626-en-diciembre-hasta-un-maximo-de-146106-millones-de-euros/"
+  "news_title": "Una masa de aire polar amenaza la Nochevieja: las zonas de España en las que podría nevar",
+  "news_link": "https://www.ondacero.es/noticias/eltiempo/masa-aire-polar-amenaza-nochevieja-zonas-espana-que-podria-nevar_202612286b329f93182d56027dbb53e0.html"
  },
  {
   "geo": "US",
-  "term": "kt tunstall",
+  "term": "wmur",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Not Sure a Tweet Has Ever Gone as Poorly as This Musician Who Surprised Her Flight With a Concert at 35,000 Feet",
-  "news_link": "https://www.barstoolsports.com/blog/3583249/not-sure-a-tweet-has-ever-gone-as-poorly-as-this-musician-who-surprised-her-a"
+  "news_title": "Video: Flood watch still in effect until this afternoon",
+  "news_link": "https://www.wmur.com/article/wmur-weather-videocast-morning-12292026/74809156"
+ },
+ {
+  "geo": "US",
+  "term": "2027",
+  "traffic": 100,
+  "topics": "금리·연준, 물가·경기",
+  "econ": true,
+  "news_title": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year",
+  "news_link": "https://www.newsweek.com/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year-12879550"
  },
  {
   "geo": "US",
@@ -154,29 +163,20 @@
  },
  {
   "geo": "US",
-  "term": "polymarket",
+  "term": "new southwest airlines routes list",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-  "news_link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+  "news_title": "Southwest Airlines Launches 6 New Nonstop Routes In January: See Full List",
+  "news_link": "https://simpleflying.com/southwest-airlines-launches-6-new-nonstop-routes-in-january-see-full-list/"
  },
  {
   "geo": "US",
-  "term": "the diplomat",
+  "term": "trump approval rating",
   "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "The Potential and Shortfalls of Myanmar’s Revolutionary Steering Council",
-  "news_link": "https://thediplomat.com/2026/12/the-potential-and-shortfalls-of-myanmars-revolutionary-steering-council/"
- },
- {
-  "geo": "US",
-  "term": "zoo",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Central Florida Zoo sets reopening date after flooding, extends lantern festival",
-  "news_link": "https://www.bizjournals.com/orlando/news/2026/12/28/central-florida-zoo-reopening-date-after-flooding.html"
+  "topics": "정치·관세",
+  "econ": true,
+  "news_title": "GOP's future 'very bleak' as Trump's numbers slump to epic lows",
+  "news_link": "https://www.rawstory.com/trump-polls-2678874161/"
  }
 ]
