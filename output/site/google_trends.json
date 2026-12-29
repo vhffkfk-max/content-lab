@@ -2,7 +2,7 @@
  {
   "geo": "KR",
   "term": "삼성전기",
-  "traffic": 5000,
+  "traffic": 10000,
   "topics": "",
   "econ": false,
   "news_title": "마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 한국 회사",
@@ -10,35 +10,8 @@
  },
  {
   "geo": "KR",
-  "term": "새해",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "새해 첫날 수도권 체감 영하 22도 ‘북극한파’",
-  "news_link": "https://www.donga.com/news/Society/article/all/20261229/135283427/1"
- },
- {
-  "geo": "KR",
-  "term": "공공",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "청와대 최인호 정무수석 “공공기관 재검토 없다…다만”",
-  "news_link": "https://www.jejusori.net/news/articleView.html?idxno=509752"
- },
- {
-  "geo": "KR",
-  "term": "철도망",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "정부, ‘가덕도신공항~태화강 광역철도’ 건설 공식화",
-  "news_link": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261229.99099009429"
- },
- {
-  "geo": "KR",
   "term": "감염",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "[단독] 초등학교 집단 감염‥노로바이러스 급속 확산",
@@ -46,12 +19,39 @@
  },
  {
   "geo": "KR",
+  "term": "ai",
+  "traffic": 200,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+  "news_link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+ },
+ {
+  "geo": "KR",
   "term": "김진수",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "동상이몽2_너는 내 운명 : 김진수, 아이들과 친구처럼 놀아주는 체력 만렙 아빠의 반전 일상",
-  "news_link": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485437939"
+  "news_title": "동상이몽2_너는 내 운명 : 김정아, ‘장꾸’ 김진수의 깜짝 부상 소식 듣고 한달음에 출동!",
+  "news_link": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485438097"
+ },
+ {
+  "geo": "KR",
+  "term": "방송",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "유재석 10번째냐 김연경 첫 대상이냐…전현무 “2파전” 기안84 “연경이가 받을 것 같다”",
+  "news_link": "https://www.jemin.com/news/articleView.html?idxno=856135"
+ },
+ {
+  "geo": "KR",
+  "term": "종합 부동산 세",
+  "traffic": 200,
+  "topics": "부동산",
+  "econ": true,
+  "news_title": "2027년 넘기면 양도세 수억원 '껑충'…현직 세무사의 조언",
+  "news_link": "https://www.hankyung.com/article/202612086790i"
  },
  {
   "geo": "KR",
@@ -91,8 +91,17 @@
  },
  {
   "geo": "US",
+  "term": "hollywood legend dies",
+  "traffic": 20000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Eve Brenner, Actress in ‘The Great Mouse Detective’ and ‘Baskets,’ Dies at 101",
+  "news_link": "https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408/"
+ },
+ {
+  "geo": "US",
   "term": "ticketmaster",
-  "traffic": 2000,
+  "traffic": 5000,
   "topics": "",
   "econ": false,
   "news_title": "One Direction alum Niall Horan cancels Hartford show",
@@ -100,17 +109,8 @@
  },
  {
   "geo": "US",
-  "term": "francesca eastwood tribute clint eastwood",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Francesca Eastwood Shares ‘Last Photo’ She Took of Dad Clint Eastwood Before His Death: ‘Still a Twinkle in His Eye’",
-  "news_link": "https://people.com/francesca-eastwood-shares-last-photo-she-took-of-dad-clint-eastwood-before-his-death-12426769"
- },
- {
-  "geo": "US",
   "term": "oregon football",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "",
   "econ": false,
   "news_title": "Everything you need to know about Tuesday’s Valero Alamo Bowl",
@@ -118,30 +118,48 @@
  },
  {
   "geo": "US",
-  "term": "superhero",
-  "traffic": 500,
+  "term": "fidel castro daughter",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "5 Masterpiece Superhero Movies Better Than Avengers: Doomsday",
-  "news_link": "https://www.cbr.com/best-superhero-movies-better-than-avengers-doomsday-list/"
+  "news_title": "Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’",
+  "news_link": "https://nypost.com/2026/12/28/us-news/fidel-castros-exiled-daughter-sends-powerful-message-to-family-still-in-cuba-realize-you-have-lost/"
  },
  {
   "geo": "US",
-  "term": "car chase",
-  "traffic": 200,
-  "topics": "급락·변동성",
-  "econ": true,
-  "news_title": "OHP: 2 in custody after pursuit ends in crash in southwest Oklahoma City",
-  "news_link": "https://www.koco.com/article/oklahoma-city-chase-crash-sw9th-i40/74810209"
+  "term": "ncis",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "‘NCIS’ star Sean Murray addresses the question of McGee’s future on the show",
+  "news_link": "https://ew.com/ncis-mcgee-leaving-future-sean-murray-response-12411433"
+ },
+ {
+  "geo": "US",
+  "term": "canelo unfinished business rematch",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "Canelo called out for rematch 'the fans have been waiting for': \"We have unfinished business\"",
+  "news_link": "https://boxingnewsonline.net/news/canelo-alvarez-called-out-for-rematch/"
  },
  {
   "geo": "US",
   "term": "emilie kiser",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "Emilie Kiser Says She Was ‘Blinded by Rage’ at Husband Brady, Considered Leaving Him After Son’s Fatal Drowning",
   "news_link": "https://people.com/emilie-kiser-blinded-by-rage-at-husband-brady-considered-leaving-him-after-sons-fatal-drowning-12427134"
+ },
+ {
+  "geo": "US",
+  "term": "south africa women's national cricket team vs india women's national cricket team match scorecard",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "India Women Vs South Africa Women 2nd T20I Live Streaming: When And Where To Watch IND-W Vs SA-W Match?",
+  "news_link": "https://www.ndtvprofit.com/sports/india-women-vs-south-africa-women-2nd-t20i-live-streaming-when-and-where-to-watch-ind-w-vs-sa-w-match-12516481"
  },
  {
   "geo": "US",
@@ -160,23 +178,5 @@
   "econ": false,
   "news_title": "Matt Dinniman Confirms New Release Coming Ahead of Dungeon Crawler Carl Book 9",
   "news_link": "https://www.cbr.com/dungeon-crawler-carl-operation-bounce-house-paperback-january-2027/"
- },
- {
-  "geo": "US",
-  "term": "rich reese minnesota twins veteran",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Rich Reese Passes Away",
-  "news_link": "https://www.mlbtraderumors.com/2026/12/rich-reese-passes-away.html"
- },
- {
-  "geo": "US",
-  "term": "usar stock",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
-  "news_link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html"
  }
 ]
