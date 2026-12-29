@@ -8,7 +8,7 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.55,
+  "kr_avg": 1.56,
   "kr_n": 5,
   "foreign_avg": 2.92,
   "foreign_n": 8
@@ -22,10 +22,10 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.63,
+  "kr_avg": 1.56,
   "kr_n": 24,
-  "foreign_avg": 1.38,
-  "foreign_n": 54
+  "foreign_avg": 1.41,
+  "foreign_n": 55
  },
  {
   "rank": 3,
@@ -38,7 +38,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.3,
   "kr_n": 3,
-  "foreign_avg": 1.35,
+  "foreign_avg": 1.38,
   "foreign_n": 56
  },
  {
@@ -50,27 +50,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "인용형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.91,
+  "kr_avg": 1.92,
   "kr_n": 9,
-  "foreign_avg": 0.85,
+  "foreign_avg": 1.04,
   "foreign_n": 7
  },
  {
   "rank": 5,
-  "topic": "환율·달러",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "높음",
-  "title_idea": "\"환율·달러, 이것만 알면 돼요\"",
-  "format": "릴스",
-  "hook": "인용형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.56,
-  "kr_n": 19,
-  "foreign_avg": 1.61,
-  "foreign_n": 6
- },
- {
-  "rank": 6,
   "topic": "빅테크",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -84,7 +70,35 @@
   "foreign_n": 14
  },
  {
+  "rank": 6,
+  "topic": "환율·달러",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "\"환율·달러, 이것만 알면 돼요\"",
+  "format": "릴스",
+  "hook": "인용형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.58,
+  "kr_n": 18,
+  "foreign_avg": 1.61,
+  "foreign_n": 6
+ },
+ {
   "rank": 7,
+  "topic": "금리·연준",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "\"금리·연준, 이것만 알면 돼요\"",
+  "format": "릴스",
+  "hook": "인용형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.71,
+  "kr_n": 10,
+  "foreign_avg": 1.31,
+  "foreign_n": 5
+ },
+ {
+  "rank": 8,
   "topic": "연금·절세",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -92,23 +106,9 @@
   "format": "단일 이미지",
   "hook": "인용형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.31,
-  "kr_n": 9,
+  "kr_avg": 1.21,
+  "kr_n": 10,
   "foreign_avg": 0.86,
   "foreign_n": 9
- },
- {
-  "rank": 8,
-  "topic": "금리·연준",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "보통",
-  "title_idea": "\"금리·연준, 이것만 알면 돼요\"",
-  "format": "릴스",
-  "hook": "인용형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.76,
-  "kr_n": 9,
-  "foreign_avg": 1.31,
-  "foreign_n": 5
  }
 ]
