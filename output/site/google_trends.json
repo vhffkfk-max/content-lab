@@ -1,6 +1,33 @@
 [
  {
   "geo": "KR",
+  "term": "삼성전기",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 한국 회사",
+  "news_link": "https://www.hankyung.com/article/2026122991751"
+ },
+ {
+  "geo": "KR",
+  "term": "저축은행",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "\"해체 협박\" vs \"사실 왜곡\"‥배구연맹·OK저축은행 '정면 충돌'",
+  "news_link": "https://imnews.imbc.com/news/2026/sports/article/10003944_36946.html"
+ },
+ {
+  "geo": "KR",
+  "term": "공공",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "청와대 최인호 정무수석 “공공기관 재검토 없다…다만”",
+  "news_link": "https://www.jejusori.net/news/articleView.html?idxno=509752"
+ },
+ {
+  "geo": "KR",
   "term": "새해",
   "traffic": 1000,
   "topics": "",
@@ -10,39 +37,21 @@
  },
  {
   "geo": "KR",
-  "term": "압수수색",
+  "term": "철도망",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "경찰, 檢자문의 감정결과 '조석래의혹' 담당의 과실치사→살인 변경",
-  "news_link": "https://www.yna.co.kr/view/AKR20261229019300004"
+  "news_title": "정부, ‘가덕도신공항~태화강 광역철도’ 건설 공식화",
+  "news_link": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261229.99099009429"
  },
  {
   "geo": "KR",
-  "term": "최재훈",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "'108억 큰손 어디갔나' 사인&트레이드 겨우 했다, 1년만에 왜 차가워졌을까",
-  "news_link": "https://www.chosun.com/sports/baseball/2026/12/29/GM2DENZUGZSDIMBRGZSGKNRZG4/"
- },
- {
-  "geo": "KR",
-  "term": "mbc",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "ZEROBASEONE's Kim Tae Rae wins Radio Rookie Award at MBC Entertainment Awards for 'Close Friend'",
-  "news_link": "https://www.allkpop.com/article/2026/12/zerobaseones-kim-tae-rae-wins-radio-rookie-award-at-mbc-entertainment-awards-for-close-friend"
- },
- {
-  "geo": "KR",
-  "term": "공공",
+  "term": "경감",
   "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "이 대통령 “서울 사무실·집 비라고 공공기관 이전”",
-  "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8750477"
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "[신년인터뷰] ⑥ 오석진 대전교육감 \"AI 비판적 판단 역량 제고\"",
+  "news_link": "https://www.yna.co.kr/view/AKR20261224071800063"
  },
  {
   "geo": "KR",
@@ -55,39 +64,30 @@
  },
  {
   "geo": "KR",
-  "term": "네이처",
+  "term": "피싱",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "사이버공격에 '네이처' 수일째 먹통…논문 수백만 편 접근 차질",
-  "news_link": "https://www.dongascience.com/news/81628"
+  "news_title": "안랩, 보안 수칙 7가지 공개…\"출처 불분명한 링크 열람 자제\"",
+  "news_link": "https://www.yna.co.kr/view/AKR20261229029600017"
  },
  {
   "geo": "KR",
-  "term": "ai 데이터 센터",
-  "traffic": 100,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "강원도, AI 데이터센터 착공·교통망 확충 등 올해 성과 발표",
-  "news_link": "https://www.yna.co.kr/view/AKR20261229150700062"
- },
- {
-  "geo": "KR",
-  "term": "경감",
-  "traffic": 100,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "[신년인터뷰] ⑥ 오석진 대전교육감 \"AI 비판적 판단 역량 제고\"",
-  "news_link": "https://www.yna.co.kr/view/AKR20261224071800063"
- },
- {
-  "geo": "KR",
-  "term": "현대제철",
+  "term": "영덕군청",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "[단독] 현대제철, '차체·샤시' 간판 뗀다⋯R&D 4곳 재편해 비자동차 영토 확장",
-  "news_link": "http://www.inews24.com/view/9992603"
+  "news_title": "경찰, 영덕군청 압수수색…‘산불 위험목 제거 사업’ 비리 의혹 수사",
+  "news_link": "https://www.khan.co.kr/article/202612292037001"
+ },
+ {
+  "geo": "KR",
+  "term": "장동민",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "\"여보 사랑해\" 장동민, 멀티플레이어상 수상 [MBC방송연예대상]",
+  "news_link": "https://www.news1.kr/entertain/broadcast-tv/6402254"
  },
  {
   "geo": "US",
@@ -100,39 +100,39 @@
  },
  {
   "geo": "US",
-  "term": "redeem costco citi rewards certificate",
+  "term": "sitcom",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "‘The King of Queens’ writer says working on sitcom was a ‘nightmare’",
+  "news_link": "https://ew.com/king-of-queens-writer-recalls-nightmare-experience-on-sitcom-12364066"
+ },
+ {
+  "geo": "US",
+  "term": "car chase",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Costco shoppers have just days left to claim cash back reward – here’s how",
-  "news_link": "https://www.the-independent.com/life-style/costco-cash-back-reward-anywhere-visa-expire-b3109372.html"
+  "news_title": "Suspect dies after shooting at Irving police during West Oak Cliff SWAT standoff",
+  "news_link": "https://www.fox4news.com/news/swat-standoff-underway-west-oak-cliff"
  },
  {
   "geo": "US",
-  "term": "brian schottenheimer message nfc east",
+  "term": "francesca eastwood tribute clint eastwood",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Cowboys coach warns Commanders and Giants",
-  "news_link": "https://sports.yahoo.com/nfl/articles/cowboys-coach-warns-commanders-giants-120453548.html"
+  "news_title": "Francesca Eastwood Shares ‘Last Photo’ She Took of Dad Clint Eastwood Before His Death: ‘Still a Twinkle in His Eye’",
+  "news_link": "https://people.com/francesca-eastwood-shares-last-photo-she-took-of-dad-clint-eastwood-before-his-death-12426769"
  },
  {
   "geo": "US",
-  "term": "eric schmidt",
-  "traffic": 200,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "Google's former CEO Eric Schmidt says he got frightened by the 'non-stop answer' that a Chinese AI model",
-  "news_link": "https://timesofindia.indiatimes.com/technology/tech-news/googles-former-ceo-eric-schmidt-says-he-got-frightened-by-the-non-stop-answer-that-a-chinese-ai-model-gave-when-he-asked-him-how-to-build-a-/articleshow/137125990.cms"
- },
- {
-  "geo": "US",
-  "term": "flood damage restoration near me",
+  "term": "is drew mestemaker playing in the bowl game",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Top Water Damage Restoration Companies in Anaheim for 2027",
-  "news_link": "https://www.citywatchla.com/neighborhood-politics/34091-top-water-damage-restoration-companies-in-anaheim-for-2027"
+  "news_title": "Will Drew Mestemaker play in Pop-Tarts Bowl? What potential top NFL draft pick decided",
+  "news_link": "https://sports.yahoo.com/college-football/articles/drew-mestemaker-play-pop-tarts-110658125.html"
  },
  {
   "geo": "US",
@@ -140,8 +140,17 @@
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Vigil planned for St. Pe­tersburg mother, 3 children killed in domestic violence attack",
-  "news_link": "https://baynews9.com/fl/tampa/news/2026/12/29/vigil-planned-for-st-petersburg-mother-3-children-killed-in-domestic-violence-attack"
+  "news_title": "St. Pete man accused of killing estranged wife, 3 kids dies in hospital",
+  "news_link": "https://www.fox13news.com/news/st-pete-man-accused-killing-estranged-wife-3-kids-dies-hospital"
+ },
+ {
+  "geo": "US",
+  "term": "macaulay culkin catherine o'hara reunion",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Macaulay Culkin Says He and Catherine O’Hara ‘Lost Track’ of Each Other Before Walk of Fame Ceremony",
+  "news_link": "https://people.com/macaulay-culkin-catherine-o-hara-lost-track-before-walk-of-fame-ceremony-12425748"
  },
  {
   "geo": "US",
@@ -154,29 +163,20 @@
  },
  {
   "geo": "US",
-  "term": "wnba",
+  "term": "today show",
+  "traffic": 200,
+  "topics": "빅테크",
+  "econ": true,
+  "news_title": "We Tried Hundreds of Amazon Products in 2026 — These Are the Best, From $8",
+  "news_link": "https://www.today.com/shop/amazon-bestselling-products-2026-rcna616730"
+ },
+ {
+  "geo": "US",
+  "term": "today's bowl game matchups",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Sarah Spain calls Sophie Cunningham a ‘gigantic jacka--’ 12 days after urging respect for WNBA players",
-  "news_link": "https://www.foxnews.com/outkick-sports/sarah-spain-calls-sophie-cunningham-gigantic-jackass-12-days-after-urging-respect-wnba-players"
- },
- {
-  "geo": "US",
-  "term": "good morning america",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "'Huge uptick' in scam emails to come as wave of cyber attacks could get worse, experts say",
-  "news_link": "https://news.sky.com/story/huge-uptick-in-scam-emails-to-come-as-wave-of-cyberattacks-could-get-worse-experts-say-13626377"
- },
- {
-  "geo": "US",
-  "term": "pbs masterpiece shows beyond 2027",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "What’s Next for PBS Masterpiece? 7 Shows to Look Forward to in 2027 & Beyond",
-  "news_link": "https://www.tvinsider.com/gallery/pbs-masterpiece-shows-2027-schedule/"
+  "news_title": "2026-27 college football bowl game schedule, scores, TV channels, times",
+  "news_link": "https://www.ncaa.com/news/football/article/2026-12-28/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
  }
 ]
