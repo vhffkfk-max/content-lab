@@ -10,7 +10,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 1.45,
   "kr_n": 28,
-  "foreign_avg": 1.56,
+  "foreign_avg": 1.57,
   "foreign_n": 58
  },
  {
@@ -38,11 +38,25 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.3,
   "kr_n": 3,
-  "foreign_avg": 1.33,
-  "foreign_n": 57
+  "foreign_avg": 1.31,
+  "foreign_n": 56
  },
  {
   "rank": 4,
+  "topic": "빅테크",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "\"빅테크, 이것만 알면 돼요\"",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "인용형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 0.59,
+  "kr_n": 12,
+  "foreign_avg": 1.43,
+  "foreign_n": 16
+ },
+ {
+  "rank": 5,
   "topic": "물가·경기",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -56,7 +70,7 @@
   "foreign_n": 7
  },
  {
-  "rank": 5,
+  "rank": 6,
   "topic": "환율·달러",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -70,20 +84,6 @@
   "foreign_n": 5
  },
  {
-  "rank": 6,
-  "topic": "빅테크",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "높음",
-  "title_idea": "\"빅테크, 이것만 알면 돼요\"",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "인용형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 0.59,
-  "kr_n": 12,
-  "foreign_avg": 1.36,
-  "foreign_n": 17
- },
- {
   "rank": 7,
   "topic": "금리·연준",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
@@ -92,7 +92,7 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.78,
+  "kr_avg": 0.79,
   "kr_n": 11,
   "foreign_avg": 1.32,
   "foreign_n": 5
