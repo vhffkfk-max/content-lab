@@ -1,20 +1,6 @@
 [
  {
   "rank": 1,
-  "topic": "테슬라",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "보통",
-  "title_idea": "\"테슬라, 이것만 알면 돼요\"",
-  "format": "릴스",
-  "hook": "인용형",
-  "slot": "오후(14~18시)",
-  "kr_avg": 1.56,
-  "kr_n": 5,
-  "foreign_avg": 2.93,
-  "foreign_n": 8
- },
- {
-  "rank": 2,
   "topic": "정치·관세",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -22,10 +8,24 @@
   "format": "단일 이미지",
   "hook": "숫자 강조형",
   "slot": "오후(14~18시)",
-  "kr_avg": 1.43,
+  "kr_avg": 1.44,
   "kr_n": 28,
-  "foreign_avg": 1.54,
-  "foreign_n": 55
+  "foreign_avg": 1.51,
+  "foreign_n": 57
+ },
+ {
+  "rank": 2,
+  "topic": "테슬라",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "\"테슬라, 이것만 알면 돼요\"",
+  "format": "릴스",
+  "hook": "인용형",
+  "slot": "오후(14~18시)",
+  "kr_avg": 1.56,
+  "kr_n": 5,
+  "foreign_avg": 2.31,
+  "foreign_n": 11
  },
  {
   "rank": 3,
@@ -52,7 +52,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 2.01,
   "kr_n": 9,
-  "foreign_avg": 1.19,
+  "foreign_avg": 1.18,
   "foreign_n": 7
  },
  {
@@ -64,10 +64,10 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "인용형",
   "slot": "오후(14~18시)",
-  "kr_avg": 0.58,
+  "kr_avg": 0.59,
   "kr_n": 12,
-  "foreign_avg": 1.43,
-  "foreign_n": 14
+  "foreign_avg": 1.39,
+  "foreign_n": 15
  },
  {
   "rank": 6,
@@ -94,7 +94,7 @@
   "slot": "오후(14~18시)",
   "kr_avg": 0.75,
   "kr_n": 11,
-  "foreign_avg": 1.32,
+  "foreign_avg": 1.31,
   "foreign_n": 5
  }
 ]
