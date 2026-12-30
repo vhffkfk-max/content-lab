@@ -1,21 +1,21 @@
 [
  {
   "geo": "KR",
-  "term": "국민건강보험공단",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
-  "news_link": "https://www.yna.co.kr/view/AKR20261229077800001"
- },
- {
-  "geo": "KR",
   "term": "성과급",
   "traffic": 2000,
   "topics": "",
   "econ": false,
   "news_title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
   "news_link": "https://www.yna.co.kr/view/AKR20261229135800002"
+ },
+ {
+  "geo": "KR",
+  "term": "테슬라",
+  "traffic": 2000,
+  "topics": "테슬라",
+  "econ": true,
+  "news_title": "\"전원 끊기면 문 안 열려\" 美 테슬라 결함 조사 370만 대로 확대",
+  "news_link": "https://auto.danawa.com/news/6093453"
  },
  {
   "geo": "KR",
@@ -28,6 +28,15 @@
  },
  {
   "geo": "KR",
+  "term": "인공지능",
+  "traffic": 1000,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "농협 2차 개혁안의 구체적인 내용은 아직 확정되지 않았습니다.",
+  "news_link": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978884&pWise=sub&pWiseSub=C4"
+ },
+ {
+  "geo": "KR",
   "term": "교수신문",
   "traffic": 500,
   "topics": "",
@@ -37,26 +46,8 @@
  },
  {
   "geo": "KR",
-  "term": "무기",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "방사청, 연구개발 기술평가 배점 80→90점…저가 경쟁 막는다",
-  "news_link": "https://www.yna.co.kr/view/AKR20261230046800504"
- },
- {
-  "geo": "KR",
-  "term": "제주대 총학생회 장",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "‘조희대 탄핵규탄 결의’ 갈등에···제주대 총학생회장 사상 첫 탄핵",
-  "news_link": "https://www.khan.co.kr/article/202612301000001"
- },
- {
-  "geo": "KR",
   "term": "엑소",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
@@ -65,7 +56,7 @@
  {
   "geo": "KR",
   "term": "전북경찰청",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "전북경찰청, 도내 기술보유 기업 대상 '기술 유출 방지' 집체 교육",
@@ -73,110 +64,119 @@
  },
  {
   "geo": "KR",
-  "term": "하이닉스 배당금",
-  "traffic": 200,
-  "topics": "AI·반도체, 배당",
-  "econ": true,
-  "news_title": "신한증권, '삼전·닉스' 목표가↓…\"메모리 현물 가격 하락\"",
-  "news_link": "https://www.yna.co.kr/view/AKR20261230025500008"
+  "term": "이승엽",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "군인 밥값 몰래 계산한 이승엽 화제…\"입대한 아들 생각에\"",
+  "news_link": "https://www.yonhapnewstv.co.kr/news/AKR20261229220720cru"
  },
  {
   "geo": "KR",
-  "term": "두나무",
+  "term": "장인화",
   "traffic": 100,
-  "topics": "국내 대형주",
+  "topics": "",
+  "econ": false,
+  "news_title": "포스코 차기 회장 인선 본격화…장인화 회장 연임에 쏠리는 시선",
+  "news_link": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005993464"
+ },
+ {
+  "geo": "KR",
+  "term": "제미나이 해킹",
+  "traffic": 100,
+  "topics": "AI·반도체, 빅테크",
   "econ": true,
-  "news_title": "공정위, 네이버·두나무 합병 불허…시장 독과점 우려",
-  "news_link": "https://www.yna.co.kr/view/AKR20261230081500002"
+  "news_title": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
+  "news_link": "https://www.mk.co.kr/news/it/12245656"
  },
  {
   "geo": "US",
-  "term": "rockets vs lakers",
-  "traffic": 20000,
-  "topics": "",
-  "econ": false,
-  "news_title": "Luka Doncic gets great news for Lakers-Rockets matchup",
-  "news_link": "https://sports.yahoo.com/nba/articles/luka-doncic-gets-great-news-023240513.html"
- },
- {
-  "geo": "US",
-  "term": "baby pygmy hippo richmond zoo",
+  "term": "haaland",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "New baby pygmy hippo makes public debut at Metro Richmond Zoo",
-  "news_link": "https://abcnews.com/GMA/Living/new-baby-pygmy-hippo-makes-public-debut-metro/story?id=139244455"
+  "news_title": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
+  "news_link": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland"
  },
  {
   "geo": "US",
-  "term": "cooper flagg stats",
+  "term": "samford vs alabama",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Heat Coach Names One Of Cooper Flagg's Greatest Assets",
-  "news_link": "https://www.newsbreak.com/dallas-sports-journal-325793972/5097956022551-heat-coach-names-one-of-cooper-flagg-s-greatest-assets"
+  "news_title": "Alabama men’s basketball returns home for first time since November, looking to bounce back vs. Samford",
+  "news_link": "https://www.al.com/alabama/2026/12/alabama-mens-basketball-returns-home-for-first-time-since-november-looking-to-bounce-back-vs-samford.html"
  },
  {
   "geo": "US",
-  "term": "avión",
+  "term": "san francisco weather",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Storm live updates: Trees down, roadways flooded and evacuation warnings issued for Santa Cruz Co.",
+  "news_link": "https://abc7news.com/live-updates/bay-area-weather-live-updates-flood-watch-effect-entire-region-storm-dump-several-feet-snow-sierra-nevada/20202007/"
+ },
+ {
+  "geo": "US",
+  "term": "tim hardaway jr",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Portland Trail Blazers Encouraged To Target 34-Year-Old Sharpshooter",
+  "news_link": "https://sports.yahoo.com/nba/articles/portland-trail-blazers-encouraged-target-170140577.html"
+ },
+ {
+  "geo": "US",
+  "term": "carter bryant",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Autoridades registran avión de Frontier en NY tras amenaza de bomba; no encuentran explosivos",
-  "news_link": "https://apnews.com/article/laguardia-aeropuerto-nueva-york-amenaza-bomba-frontier-728e450466f14d57be9be37a8d1f7cd1"
+  "news_title": "Carter Bryant skies for big dunk",
+  "news_link": "http://www.espn.com/video/clip/_/id/50897041/carter-bryant-skies-big-dunk"
  },
  {
   "geo": "US",
-  "term": "julianne moore",
+  "term": "jared mccain",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Julianne Moore Shares Rare Photos with Her Kids as She Recaps Her Family’s Christmas Celebrations",
-  "news_link": "https://people.com/julianne-moore-shares-family-photos-christmas-2026-12428019"
+  "news_title": "Why this Thunder teammate ‘isn’t surprised’ by Jared McCain’s recent scoring outbursts",
+  "news_link": "https://sports.yahoo.com/nba/articles/why-thunder-teammate-isn-t-225017943.html"
  },
  {
   "geo": "US",
-  "term": "76ers - kings",
-  "traffic": 200,
+  "term": "makhi hughes",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Kings vs. 76ers Preview: Is there a process?",
-  "news_link": "https://kingsherald.com/articles/kings-vs-76ers-preview-is-there-a-process/"
+  "news_title": "Na'eem Offord and Makhi Hughes have played together, now they'll play against each other for the first time",
+  "news_link": "https://247sports.com/college/oregon/article/naeem-offord-and-makhi-hughes-have-played-together-now-theyll-play-against-each-other-for-the-first-time-294923751/"
  },
  {
   "geo": "US",
-  "term": "darius acuff",
+  "term": "ralph fiennes",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Darius Acuff Places 18th in First All-Star Fan Returns",
-  "news_link": "https://sactownsports.com/nba/sacramento-kings/darius-acuff-as-fan"
+  "news_title": "HBO's Harry Potter: Who Plays Voldemort In The Opening Scene? See The BTS Photos",
+  "news_link": "https://www.tvline.com/2358499/harry-potter-hbo-series-voldemort-actor-opening-scene-photos/"
  },
  {
   "geo": "US",
-  "term": "noah wyle",
+  "term": "seth rogen",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "When does The Pitt season 3 premiere? All about the HBO Max drama’s latest trailer and Dr. Robby’s return",
-  "news_link": "https://ew.com/the-pitt-season-3-release-date-trailer-cast-12424646"
+  "news_title": "Joyce Carol Oates Body Shames Seth Rogen for Some Reason: “Thoroughly Unattractive”",
+  "news_link": "https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-body-shame-seth-rogen-the-invite-1236786768/"
  },
  {
   "geo": "US",
-  "term": "southern il vs arizona state",
+  "term": "vanderbilt basketball",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Southern Illinois vs Arizona State Prediction, Picks & Odds | 29 Dec 2026",
-  "news_link": "https://www.sportsgambler.com/betting-tips/basketball/southern-illinois-salukis-vs-arizona-state-sun-devils-prediction-odds-2026-12-29/"
- },
- {
-  "geo": "US",
-  "term": "tiffany haddish",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Laugh Factory spreads holiday cheer with free food and comedy at annual Christmas Day feast",
-  "news_link": "https://abc7.com/story/laugh-factory-spreads-holiday-cheer-free-food-comedy-annual-christmas-day-feast/20196665/"
+  "news_title": "No. 8 Vanderbilt stays unbeaten with a 106-71 win over Alcorn State",
+  "news_link": "https://sports.yahoo.com/mens-college-basketball/articles/no-8-vanderbilt-stays-unbeaten-032233837.html"
  }
 ]
