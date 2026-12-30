@@ -1,6 +1,33 @@
 [
  {
   "geo": "KR",
+  "term": "뉴스",
+  "traffic": 10000,
+  "topics": "",
+  "econ": false,
+  "news_title": "[속보] 방미통위, 윤석열 정부 YTN 민영화 의결 직권취소",
+  "news_link": "https://www.chosun.com/entertainments/broadcast/2026/12/30/TDFDVJBF35HHJGRI6DB2YVDTHY/"
+ },
+ {
+  "geo": "KR",
+  "term": "미스터트롯4",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "'미스터트롯4' 진선미 누가 될까…김용빈 눈물 속 마스터 예심 대장정 마무리",
+  "news_link": "https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/"
+ },
+ {
+  "geo": "KR",
+  "term": "이정현 검찰 총장",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "이정현, '공소취소 포석' 논란에 \"국민 눈높이 맞게 판단할 것\"",
+  "news_link": "https://imnews.imbc.com/news/2026/society/article/10004281_36918.html"
+ },
+ {
+  "geo": "KR",
   "term": "김태희",
   "traffic": 2000,
   "topics": "부동산, 급락·변동성",
@@ -10,21 +37,12 @@
  },
  {
   "geo": "KR",
-  "term": "미스터트롯4",
+  "term": "해돋이",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "'미스터트롯4' 진선미 누가 될까…김용빈 눈물 속 마스터 예심 대장정 마무리",
-  "news_link": "https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/"
- },
- {
-  "geo": "KR",
-  "term": "이정현 검찰 총장",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "이정현, '공소취소 포석' 논란에 \"국민 눈높이 맞게 판단할 것\"",
-  "news_link": "https://imnews.imbc.com/news/2026/society/article/10004281_36918.html"
+  "news_title": "새해 첫날 매서운 한파 밀려온다…체감온도 ‘영하 20도’",
+  "news_link": "https://www.khan.co.kr/article/202612301534001"
  },
  {
   "geo": "KR",
@@ -37,17 +55,8 @@
  },
  {
   "geo": "KR",
-  "term": "보스턴 다이내믹스",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "[단독] 보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망",
-  "news_link": "https://www.hankyung.com/article/202612301460i"
- },
- {
-  "geo": "KR",
   "term": "노무현",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "김상욱 \"노무현 대통령 만든 것은 국민, 이게 진짜 민주주의\"",
@@ -55,30 +64,21 @@
  },
  {
   "geo": "KR",
-  "term": "이태석",
-  "traffic": 200,
+  "term": "주호영",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "'이을용 아들' 이태석, 수원 이적…유럽행 1년 만에 K리그 복귀",
-  "news_link": "https://www.yna.co.kr/view/AKR20261230162900007"
- },
- {
-  "geo": "KR",
-  "term": "김경화",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "자식 농사 대박…김경화 딸, 서울대→연·고대까지 줄줄이 합격",
-  "news_link": "https://www.mk.co.kr/news/hot-issues/12245721"
+  "news_title": "‘장동혁 사퇴’ 주장한 주호영, 의원들 접촉…50명 동참시 집단행동도 가능",
+  "news_link": "https://www.donga.com/news/Politics/article/all/20261230/135290876/1"
  },
  {
   "geo": "KR",
   "term": "노태문",
   "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "‘부동의 1위’ 최태원 회장, 9440억어치 팔고도 6조…자사주 보유 경영인 순위는?",
-  "news_link": "https://www.munhwa.com/article/11642347"
+  "topics": "국내 대형주, 급락·변동성",
+  "econ": true,
+  "news_title": "\"삼성전자 급락하자 6억어치 사더니\"...자사주 올해만 144억원어치 불어난 '갤럭시맨'",
+  "news_link": "https://www.fnnews.com/news/202612301032416450"
  },
  {
   "geo": "KR",
@@ -91,39 +91,48 @@
  },
  {
   "geo": "US",
-  "term": "brisbane bullets",
-  "traffic": 200,
+  "term": "nathan fillion",
+  "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Brisbane Bullets vs Adelaide 36ers Prediction, Betting Tips & Odds | 30 Dec 2026",
-  "news_link": "https://www.sportsgambler.com/betting-tips/basketball/brisbane-bullets-vs-adelaide-36ers-prediction-odds-2026-12-30/"
+  "news_title": "'The Rookie North's Jay Ellis Talks Playing Black TV Cop In 2027, More",
+  "news_link": "https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/"
  },
  {
   "geo": "US",
-  "term": "defense rankings week 17",
-  "traffic": 200,
+  "term": "mongolian buddhist leader",
+  "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "Fantasy football rankings for Week 17: Quarterback",
-  "news_link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902406/nfl-fantasy-football-rankings-2026-qb-quarterback"
+  "news_title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+  "news_link": "https://www.bbc.com/news/articles/cm0rrz0pxwe2o"
  },
  {
   "geo": "US",
-  "term": "furious",
-  "traffic": 200,
+  "term": "kick",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Interview: ‘Furious’ Editor Ralph Jean-Pierre on Watching Alice Get Her Wings",
-  "news_link": "https://awardsradar.com/2026/12/29/interview-furious-editor-ralph-jean-pierre-on-watching-alice-get-her-wings/"
+  "news_title": "Luna, Dazzling in White",
+  "news_link": "https://www.sportschosun.com/en/celebrity/2026-12-30/202612300100175950013066"
  },
  {
   "geo": "US",
-  "term": "jena sims",
+  "term": "dina ruiz",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Jena Sims would like you to focus on her bikini birthday, Diletta Leotta takes blowtorch to Maldives & goals",
-  "news_link": "https://www.foxnews.com/outkick-sports/jena-sims-focus-bikini-birthday-diletta-leotta-blowtorch-maldives-goals"
+  "news_title": "Clint Eastwood’s Ex-Wife Dina Ruiz Remembers Marriage as ‘Incredibly Magical’",
+  "news_link": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-ex-wife-dina-074657212.html"
+ },
+ {
+  "geo": "US",
+  "term": "power outages sacramento",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Over 20,000 SMUD customers without power in North Highlands amid stormy weather",
+  "news_link": "https://www.kcra.com/article/sacramento-county-power-outage-smud-storm/74814344"
  },
  {
   "geo": "US",
@@ -136,21 +145,12 @@
  },
  {
   "geo": "US",
-  "term": "南大碎尸案",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "江苏官媒：南京警方未辟谣碎尸案进展“富有想象力”",
-  "news_link": "https://www.zaobao.com.sg/news/china/story20261230-10224828"
- },
- {
-  "geo": "US",
-  "term": "dina ruiz",
+  "term": "anthony hill jr",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Clint Eastwood’s Ex-Wife Dina Ruiz Remembers Marriage as ‘Incredibly Magical’",
-  "news_link": "https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-dina-ruiz-tribute-marriage-ex-wife-1235685033/"
+  "news_title": "Titans’ Anthony Hill got a concussion check after following instruction to jump offside",
+  "news_link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-anthony-hill-got-a-concussion-check-after-following-instruction-to-jump-offside"
  },
  {
   "geo": "US",
@@ -167,8 +167,8 @@
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
-  "news_link": "https://apnews.com/article/kashmir-india-snowfall-665b5a3b9b8c999fbb7c8959f043aba4"
+  "news_title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
+  "news_link": "https://www.bbc.com/news/videos/cqj9914kk88ko"
  },
  {
   "geo": "US",
