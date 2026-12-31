@@ -2,7 +2,7 @@
  {
   "geo": "KR",
   "term": "장례",
-  "traffic": 5000,
+  "traffic": 10000,
   "topics": "",
   "econ": false,
   "news_title": "빈소 없이 90분간 고인 추모... 새롭게 등장한 ‘작은 장례식’",
@@ -10,30 +10,21 @@
  },
  {
   "geo": "KR",
-  "term": "공공기관",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "공공기관 지방 이전…의외의 나비효과",
-  "news_link": "https://www.mk.co.kr/news/economy/12246780"
- },
- {
-  "geo": "KR",
-  "term": "장군 인사",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "합참 작전본부장에 첫 해군 곽광섭‥첫 여성 사단장 탄생",
-  "news_link": "https://imnews.imbc.com/news/2026/politics/article/10004425_36911.html"
- },
- {
-  "geo": "KR",
   "term": "차승원",
-  "traffic": 1000,
+  "traffic": 2000,
   "topics": "",
   "econ": false,
   "news_title": "'차티시에'부터 '석길여'까지…연기·예능·광고 꽉 잡은 차승원, 2027년도 쉼 없다",
   "news_link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917868"
+ },
+ {
+  "geo": "KR",
+  "term": "초과근무",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "[단독]공무원 초과근무 인증, 1시간→2시간 완화...\"현장 불만 반영\"",
+  "news_link": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950"
  },
  {
   "geo": "KR",
@@ -52,6 +43,15 @@
   "econ": false,
   "news_title": "Warriors 106-105 Rockets (Dec 30, 2026) Game Recap",
   "news_link": "https://www.espn.com/nba/recap/_/gameId/401910225"
+ },
+ {
+  "geo": "KR",
+  "term": "김민혁",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "프로야구 FA 총액 1천억원 돌파…kt 김민혁 20억원에 잔류(종합)",
+  "news_link": "https://www.yna.co.kr/view/AKR20261231102851007"
  },
  {
   "geo": "KR",
@@ -77,8 +77,8 @@
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "한병도 “기괴한 입법 화풀이 멈추라” 국힘에 필버 중단 호소",
-  "news_link": "https://www.donga.com/news/Politics/article/all/20261231/135296891/2"
+  "news_title": "여야 마지막까지 벼랑끝 대치…일몰법 처리 무산 기로",
+  "news_link": "https://www.yonhapnewstv.co.kr/news/MYH20261231111009AlP"
  },
  {
   "geo": "KR",
@@ -91,39 +91,12 @@
  },
  {
   "geo": "US",
-  "term": "hotel",
-  "traffic": 2000,
-  "topics": "정치·관세",
-  "econ": true,
-  "news_title": "‘The last bonanza’: Trump strikes renew dreams of riches in post-Castro Cuba",
-  "news_link": "https://www.nbcnews.com/business/business-news/trump-cuba-attack-renews-dreams-post-castro-riches-rcna616816"
- },
- {
-  "geo": "US",
-  "term": "lake tahoe snow storm",
-  "traffic": 500,
+  "term": "score",
+  "traffic": 5000,
   "topics": "",
   "econ": false,
-  "news_title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
-  "news_link": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html"
- },
- {
-  "geo": "US",
-  "term": "new year's eve 2027",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Ryan Seacrest Shares the Late Dick Clark’s ‘Really Good’ Advice for Hosting New Year’s Rockin’ Eve (Exclusive)",
-  "news_link": "https://people.com/ryan-seacrest-shares-dick-clark-advice-for-hosting-new-years-rockin-eve-exclusive-12428301"
- },
- {
-  "geo": "US",
-  "term": "surgeon",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "What Plastic Surgeon Amir Karam Buys at the Drugstore",
-  "news_link": "https://nymag.com/strategist/article/what-plastic-surgeon-amir-karam-buys-at-the-drugstore.html"
+  "news_title": "Kraken surrender goal 8 seconds into loss to NHL-worst Canucks",
+  "news_link": "https://www.seattletimes.com/sports/kraken/seattle-kraken-surrender-goal-8-seconds-into-loss-to-nhl-worst-canucks/"
  },
  {
   "geo": "US",
@@ -136,30 +109,48 @@
  },
  {
   "geo": "US",
-  "term": "bar",
+  "term": "blood donation",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series",
-  "news_link": "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html"
- },
- {
-  "geo": "US",
-  "term": "alix earle",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Alix Earle Teases ‘Fully’ Dissolving Her Lip Filler After First Session Left Her Feeling ‘So Good’",
-  "news_link": "https://people.com/alix-earle-reveals-why-she-dissolved-her-lip-filler-12424149"
+  "news_title": "Blood donors urgently needed as stocks fall critically low",
+  "news_link": "https://www.bbc.com/news/articles/c6djjyxm394lo"
  },
  {
   "geo": "US",
   "term": "gael garcia bernal",
-  "traffic": 100,
+  "traffic": 200,
   "topics": "",
   "econ": false,
   "news_title": "Gael García Bernal reflexiona sobre el valor de la madurez en el cine actual",
   "news_link": "https://www.noticias24hrs.com.ve/gael-garcia-bernal-reflexiona-sobre-el-valor-de-la-madurez-en-el-cine-actual/"
+ },
+ {
+  "geo": "US",
+  "term": "kids soccer",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "As sports costs rise, Nebraska soccer club aims to give kids an affordable option",
+  "news_link": "https://nebraskapublicmedia.org/en/news/news-articles/as-sports-costs-rise-nebraska-soccer-club-aims-to-give-kids-an-affordable-option/"
+ },
+ {
+  "geo": "US",
+  "term": "youth soccer",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "President Herzog and First Lady Michal Herzog Welcome Roma Club Gerusalemme Jewish-Arab Football Team",
+  "news_link": "https://www.president.gov.il/en/president-herzog-and-first-lady-michal-herzog-welcome-roma-club-gerusalemme-jewish-arab-football-team/"
+ },
+ {
+  "geo": "US",
+  "term": "elon musk net worth",
+  "traffic": 100,
+  "topics": "테슬라",
+  "econ": true,
+  "news_title": "\"They were my favorite team as a kid\" - Elon Musk linked with Manchester United investment as club seek funding for new stadium",
+  "news_link": "https://www.goal.com/en-us/news/-favorite-team-kid-elon-musk-manchester-united-investment-funding-new-stadium-/blt6706fc0f907b4d1a"
  },
  {
   "geo": "US",
@@ -176,7 +167,16 @@
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
-  "news_link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us"
+  "news_title": "Subway Cars Roll Down the Middle of 1st Avenue, Just Minutes From Boro Park",
+  "news_link": "https://www.boropark24.com/news/subway-cars-roll-down-the-middle-of-1st-avenue-just-minutes-from-boro-park"
+ },
+ {
+  "geo": "US",
+  "term": "石油",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "通源石油（300164）12月31日主力资金净买入1141.55万元",
+  "news_link": "https://m.sohu.com/a/1122387226_115377?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
  }
 ]
