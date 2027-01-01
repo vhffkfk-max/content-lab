@@ -1,6 +1,15 @@
 [
  {
   "geo": "KR",
+  "term": "sk하이닉스",
+  "traffic": 5000,
+  "topics": "AI·반도체",
+  "econ": true,
+  "news_title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
+  "news_link": "https://stock.mk.co.kr/news/view/1226647"
+ },
+ {
+  "geo": "KR",
   "term": "치어리더",
   "traffic": 1000,
   "topics": "",
@@ -11,11 +20,47 @@
  {
   "geo": "KR",
   "term": "해병대",
-  "traffic": 500,
+  "traffic": 1000,
   "topics": "",
   "econ": false,
   "news_title": "해병 작전은 해병에게…‘준4군’ 본격화",
   "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8753703"
+ },
+ {
+  "geo": "KR",
+  "term": "kf-21 보라매",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "KF-21에서 바라본 새해 첫 해‥'영하 20도' 속 첫 훈련도",
+  "news_link": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004718_37004.html"
+ },
+ {
+  "geo": "KR",
+  "term": "보증금",
+  "traffic": 500,
+  "topics": "부동산",
+  "econ": true,
+  "news_title": "월세 최고가 서울 아파트는 ‘나인원한남’…4000만원 계약",
+  "news_link": "https://www.donga.com/news/Economy/article/all/20270101/135302608/1"
+ },
+ {
+  "geo": "KR",
+  "term": "안세영",
+  "traffic": 500,
+  "topics": "",
+  "econ": false,
+  "news_title": "'안세영 상대 9전 전패' 완패한 日 미녀 스타, 15점제 우승으로 자신감 얻다, 안세영에 선전 포고 \"세계 4강의 벽을 넘겠다\"",
+  "news_link": "https://www.chosun.com/sports/sports_general/2027/01/02/GRTDEYJSG5RGCYJYMFSGIMLBG4/"
+ },
+ {
+  "geo": "KR",
+  "term": "광장시장",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "하수구 앞에서 마늘 자루 발로 꾹꾹?...광장시장, 위생 논란 또",
+  "news_link": "https://www.fnnews.com/news/202701011023591460"
  },
  {
   "geo": "KR",
@@ -28,155 +73,110 @@
  },
  {
   "geo": "KR",
-  "term": "박용진",
+  "term": "이란",
   "traffic": 200,
-  "topics": "테슬라, 국내 대형주",
+  "topics": "정치·관세",
   "econ": true,
-  "news_title": "현대차 위해 테슬라 FSD 막자? 한미 술렁케 한 박용진 발언",
-  "news_link": "https://www.joongang.co.kr/article/25492286"
+  "news_title": "[속보] \"미군, 트럼프 지시에 이란 공습 개시\"… 테헤란서 폭발음",
+  "news_link": "https://www.chosun.com/international/us/2027/01/02/FOGEADESBNAJ3K4YE2DJINNJB4/"
  },
  {
   "geo": "KR",
-  "term": "보증금",
-  "traffic": 200,
-  "topics": "부동산",
-  "econ": true,
-  "news_title": "월세 최고가 서울 아파트는 ‘나인원한남’…4000만원 계약",
-  "news_link": "https://www.donga.com/news/Economy/article/all/20270101/135302608/1"
- },
- {
-  "geo": "KR",
-  "term": "사관학교",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "육군3사관학교 모집홍보로 지난해 지원율 2배 증가…정시 지원자 수 7년 만에 증가세로",
-  "news_link": "https://www.munhwa.com/article/11642713"
- },
- {
-  "geo": "KR",
-  "term": "중국",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "中, 중국차 美판매 금지법에 보복 예고…\"적시에 조치 발표\"(종합)",
-  "news_link": "https://www.yna.co.kr/view/AKR20270101043951083"
- },
- {
-  "geo": "KR",
-  "term": "환율",
-  "traffic": 200,
-  "topics": "환율·달러",
-  "econ": true,
-  "news_title": "中 위안화 환율지수서 유로가 달러 제쳤다",
-  "news_link": "https://www.g-enews.com/article/World/2027/01/2027010123394670959a1f309431_1"
- },
- {
-  "geo": "KR",
-  "term": "leeds vs everton",
+  "term": "일산화탄소 중독",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Premier League: Leeds flying as Calvert-Lewin adds third against Everton",
-  "news_link": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt"
- },
- {
-  "geo": "KR",
-  "term": "ลีดส์ พบ เอฟเวอร์ตัน",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "โนอาห์ โอคาฟอร์ ลงสนามอาชีพอาวุโสครบ 300 นัด",
-  "news_link": "https://m.dongqiudi.com/th/article/100115183"
+  "news_title": "강원 삼척서 일가족 3명 일산화탄소 중독 추정…병원 이송",
+  "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8753712"
  },
  {
   "geo": "US",
-  "term": "ahsoka",
+  "term": "best movies to stream right now",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Best Movies Streaming in January 2027: Primetime, Fjord, Buddy",
+  "news_link": "https://variety.com/lists/best-movies-streaming-january-2027/"
+ },
+ {
+  "geo": "US",
+  "term": "magic vs pistons",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Orlando Magic vs Detroit Pistons Prediction, Picks & Odds | NBA Friday",
+  "news_link": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-detroit-pistons-prediction-odds-6020081/"
+ },
+ {
+  "geo": "US",
+  "term": "steve sarkisian rose bowl delay",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
+  "news_link": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert"
+ },
+ {
+  "geo": "US",
+  "term": "pittsburgh penguins",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Disney rings in the new year with full trailer for Ahsoka S2",
-  "news_link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
+  "news_title": "Penguins' Evgeni Malkin won't dress vs. Wild after missed meeting",
+  "news_link": "https://www.espn.com/nhl/story/_/id/50940498/evgeni-malkin-dress-vs-wild-missed-meeting"
  },
  {
   "geo": "US",
-  "term": "daniel craig",
+  "term": "sam leavitt",
   "traffic": 2000,
   "topics": "",
   "econ": false,
-  "news_title": "Daniel Craig’s Netflix Reboot of a Fantasy Classic Is One of Next Year’s Most Anticipated Movies",
-  "news_link": "https://movieweb.com/daniel-craig-narnia-magicians-nephew/"
+  "news_title": "What Lane Kiffin said about LSU QB Sam Leavitt amid transfer-portal reports",
+  "news_link": "https://247sports.com/college/tennessee/article/sam-leavitt-tennessee-football-what-lane-kiffin-said-about-lsu-qb-amid-transfer-portal-reports-295140873/"
  },
  {
   "geo": "US",
-  "term": "al jazeera",
+  "term": "new movies to stream",
+  "traffic": 1000,
+  "topics": "빅테크",
+  "econ": true,
+  "news_title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+  "news_link": "https://www.forbes.com/sites/erikkain/2027/01/01/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/"
+ },
+ {
+  "geo": "US",
+  "term": "elijah griffin",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
-  "news_link": "https://www.reuters.com/world/middle-east/al-jazeera-says-its-cameraman-killed-drone-attack-hotel-eastern-sudan-2026-12-31/"
+  "news_title": "The latest on Georgia football DL Elijah Griffin's injury in Peach Bowl",
+  "news_link": "https://sports.yahoo.com/college-football/articles/latest-georgia-football-dl-elijah-231336318.html"
  },
  {
   "geo": "US",
-  "term": "brandon sklenar",
+  "term": "tobias harris",
   "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "New music from Zach Bryan appears imminent as singer shares mysterious teaser for upcoming song | OutKick",
-  "news_link": "https://www.foxnews.com/outkick-culture/new-music-zach-bryan-appears-imminent-singer-shares-mysterious-teaser-upcoming-song"
+  "news_title": "The Spurs’ need for De’Aaron Fox keeps fading with each passing game",
+  "news_link": "https://airalamo.com/spurs-need-de-aaron-fox-keeps-fading-with-each-passing-game"
  },
  {
   "geo": "US",
-  "term": "united states customs and border protection",
+  "term": "trump truth social",
   "traffic": 500,
   "topics": "정치·관세",
   "econ": true,
-  "news_title": "Trump's immigration crackdown goes beyond the border as legal victories could cement policy legacy",
-  "news_link": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy"
+  "news_title": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
+  "news_link": "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/"
  },
  {
   "geo": "US",
-  "term": "ynet",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "",
-  "news_link": ""
- },
- {
-  "geo": "US",
-  "term": "alex gallant",
+  "term": "free streaming scarlett johansson thriller",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Flames Sign Alex Gallant",
-  "news_link": "https://www.nhl.com/flames/news/flames-sign-alex-gallant-01-01-27"
- },
- {
-  "geo": "US",
-  "term": "aljazeera",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-  "news_link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
- },
- {
-  "geo": "US",
-  "term": "chiefs chargers week 17 broadcast",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "NFL Saturday Week 17 preview: Chiefs try to keep slim AFC West title hopes alive vs. Chargers",
-  "news_link": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-17-preview-chiefs-try-to-keep-slim-afc-west-title-hopes-alive-vs-chargers-174451350.html"
- },
- {
-  "geo": "US",
-  "term": "megan bayne",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Best AEW Title Changes Of 2026, Ranked",
-  "news_link": "https://www.thesportster.com/aew-best-title-changes-2026-ranked-will-ospreay-mercedes-mone/"
+  "news_title": "Scarlett Johansson's (Very) R-Rated 108-Minute Sci-Fi Thriller Is Officially Streaming Free",
+  "news_link": "https://movieweb.com/under-the-skin-scarlett-johansson-stream-free-january-2027/"
  }
 ]
