@@ -22,7 +22,7 @@
   "format": "단일 이미지",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.58,
+  "kr_avg": 0.63,
   "kr_n": 9,
   "foreign_avg": 1.83,
   "foreign_n": 16
@@ -78,27 +78,13 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "숫자 강조형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.59,
+  "kr_avg": 1.6,
   "kr_n": 16,
   "foreign_avg": 1.6,
   "foreign_n": 10
  },
  {
   "rank": 7,
-  "topic": "초보·투자마인드",
-  "kind": "국내 검증 주제",
-  "confidence": "높음",
-  "title_idea": "[오늘] 초보·투자마인드에 무슨 일이? 1분 요약",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "속보·뉴스형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.77,
-  "kr_n": 16,
-  "foreign_avg": 0.24,
-  "foreign_n": 2
- },
- {
-  "rank": 8,
   "topic": "물가·경기",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -110,5 +96,19 @@
   "kr_n": 6,
   "foreign_avg": 1.56,
   "foreign_n": 9
+ },
+ {
+  "rank": 8,
+  "topic": "초보·투자마인드",
+  "kind": "국내 검증 주제",
+  "confidence": "높음",
+  "title_idea": "[오늘] 초보·투자마인드에 무슨 일이? 1분 요약",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "속보·뉴스형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.68,
+  "kr_n": 17,
+  "foreign_avg": 0.24,
+  "foreign_n": 2
  }
 ]
