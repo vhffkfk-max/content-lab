@@ -1,6 +1,24 @@
 [
  {
   "geo": "KR",
+  "term": "대구신문",
+  "traffic": 5000,
+  "topics": "",
+  "econ": false,
+  "news_title": "",
+  "news_link": ""
+ },
+ {
+  "geo": "KR",
+  "term": "김상환",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
+  "news_link": "https://www.khan.co.kr/article/202612311200111"
+ },
+ {
+  "geo": "KR",
   "term": "김준수",
   "traffic": 2000,
   "topics": "",
@@ -10,26 +28,8 @@
  },
  {
   "geo": "KR",
-  "term": "대구신문",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "",
-  "news_link": ""
- },
- {
-  "geo": "KR",
-  "term": "용암",
-  "traffic": 2000,
-  "topics": "",
-  "econ": false,
-  "news_title": "[잇슈 SNS] 또다시 분화한 킬라우에아 화산 “관측 기록 2개 경신”",
-  "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8751456"
- },
- {
-  "geo": "KR",
   "term": "뉴올리언스 대 la 레이커스",
-  "traffic": 500,
+  "traffic": 1000,
   "topics": "",
   "econ": false,
   "news_title": "Lakers vs. Pelicans Preview: Last game of the year",
@@ -37,17 +37,8 @@
  },
  {
   "geo": "KR",
-  "term": "lg ai 연구원",
-  "traffic": 200,
-  "topics": "AI·반도체",
-  "econ": true,
-  "news_title": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
-  "news_link": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1"
- },
- {
-  "geo": "KR",
   "term": "용인반도체클러스터",
-  "traffic": 200,
+  "traffic": 500,
   "topics": "AI·반도체",
   "econ": true,
   "news_title": "",
@@ -55,26 +46,8 @@
  },
  {
   "geo": "KR",
-  "term": "인천국제공항",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
-  "news_link": "https://www.mk.co.kr/news/society/12247481"
- },
- {
-  "geo": "KR",
-  "term": "신춘문예",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "[알립니다] 신춘문예 당선자 8명 선정",
-  "news_link": "https://www.chosun.com/special/announcement/2027/01/01/4WF26F7KY5BTVNTIWOZWF7VKSM/"
- },
- {
-  "geo": "KR",
   "term": "어벤져 스 둠스 데이",
-  "traffic": 100,
+  "traffic": 200,
   "topics": "",
   "econ": false,
   "news_title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
@@ -82,101 +55,128 @@
  },
  {
   "geo": "KR",
-  "term": "올림픽선수기자촌아파트",
+  "term": "여자 월드컵",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
+  "news_link": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/"
+ },
+ {
+  "geo": "KR",
+  "term": "인천국제공항",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
+  "news_link": "https://www.yna.co.kr/view/AKR20261231134400065"
+ },
+ {
+  "geo": "KR",
+  "term": "grok",
   "traffic": 100,
-  "topics": "부동산",
+  "topics": "테슬라",
   "econ": true,
-  "news_title": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
-  "news_link": "https://www.mk.co.kr/news/realestate/12246908"
+  "news_title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+  "news_link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+ },
+ {
+  "geo": "KR",
+  "term": "신춘문예",
+  "traffic": 100,
+  "topics": "",
+  "econ": false,
+  "news_title": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
+  "news_link": "https://www.khan.co.kr/article/202701010600035"
  },
  {
   "geo": "US",
-  "term": "cher",
+  "term": "colman domingo",
+  "traffic": 10000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
+  "news_link": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html"
+ },
+ {
+  "geo": "US",
+  "term": "tee higgins",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "12 Numbers Of Note From Seahawks’ Week 16 Win Over Rams",
+  "news_link": "https://www.seahawks.com/news/12-numbers-of-note-from-the-seahawks-week-16-win-over-the-rams-x2246"
+ },
+ {
+  "geo": "US",
+  "term": "tom holland",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Tom Holland Drops His Towel in Steamy Bathhouse Scene as Spider-Man Extended Cut Hits Netflix",
+  "news_link": "https://people.com/tom-holland-drops-towel-in-spider-man-brand-new-day-extended-cut-12434401"
+ },
+ {
+  "geo": "US",
+  "term": "emily blunt",
   "traffic": 1000,
   "topics": "",
   "econ": false,
-  "news_title": "52 Years Ago, Helen Reddy's 'Angie Baby' Hit No. 1 Inspired by The Beatles and The Rolling Stones",
-  "news_link": "https://www.aol.com/articles/52-years-ago-helen-reddys-035600000.html"
+  "news_title": "Emily Blunt’s Sci-Fi Epic Defies Mixed Reviews To Become One of 2026’s Most Popular Movies",
+  "news_link": "https://www.yahoo.com/entertainment/movies/articles/emily-blunt-sci-fi-epic-140021571.html"
  },
  {
   "geo": "US",
-  "term": "ahsoka",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "'Ahsoka' Season 2 Trailer: 'Star Wars' Series Returns",
-  "news_link": "https://gizmodo.com/ahsoka-season-2-trailer-shows-off-lightsaber-action-2000859299"
- },
- {
-  "geo": "US",
-  "term": "canada cyberattack cash advice",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
-  "news_link": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8"
- },
- {
-  "geo": "US",
-  "term": "carson cooper",
-  "traffic": 500,
-  "topics": "",
-  "econ": false,
-  "news_title": "How a two-way center is offering a blueprint for the Lakers ahead of trade deadline",
-  "news_link": "https://www.silverscreenandroll.com/lakers-analysis/130901/lakers-analysis-film-room-carson-cooper-backup-center"
- },
- {
-  "geo": "US",
-  "term": "burt reynolds",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "One Sentence in Burt Reynolds’ Will Cut Out His Only Son. The Same Sentence Explains Why",
-  "news_link": "https://finance.yahoo.com/real-estate/articles/one-sentence-burt-reynolds-cut-094221627.html"
- },
- {
-  "geo": "US",
-  "term": "gage larvadain",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Ravens Elevate Two Players vs. Bengals",
-  "news_link": "https://www.baltimoreravens.com/news/ravens-elevate-cornerback-amani-oruwariye-gage-larvadain-bengals"
- },
- {
-  "geo": "US",
-  "term": "immigration",
-  "traffic": 200,
+  "term": "new york times",
+  "traffic": 1000,
   "topics": "정치·관세",
   "econ": true,
-  "news_title": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings, by the numbers",
-  "news_link": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654"
+  "news_title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+  "news_link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
  },
  {
   "geo": "US",
-  "term": "rupaul",
-  "traffic": 200,
+  "term": "galaxy s27 ultra leaked cost",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "From Columbus to 'RuPaul's Drag Race': Ohio performer uses new platform for advocacy",
-  "news_link": "https://www.newsbreak.com/news/5101513567038-from-columbus-to-rupaul-s-drag-race-ohio-performer-uses-new-platform-for-advocacy"
+  "news_title": "Galaxy S27 Ultra price leak reflects Samsung's willingness to sacrifice market share",
+  "news_link": "https://www.phonearena.com/news/samsung-galaxy-s27-plus-ultra-price_id185873"
  },
  {
   "geo": "US",
-  "term": "tyler loop",
-  "traffic": 200,
+  "term": "pacome dadiet",
+  "traffic": 500,
   "topics": "",
   "econ": false,
-  "news_title": "Fantasy football rankings for Week 17: Kicker",
-  "news_link": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902936/nfl-fantasy-football-rankings-2026-k-kicker"
+  "news_title": "Knicks' Pacome Dadiet: Gets starting nod Thursday",
+  "news_link": "https://www.cbssports.com/fantasy/basketball/news/knicks-pacome-dadiet-gets-starting-nod-thursday/"
  },
  {
   "geo": "US",
-  "term": "соединенные штаты америки",
+  "term": "bryan cook",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Китайский автопром под ударом: США запретили ввоз машин из КНР, КНДР, России и Ирана",
-  "news_link": "https://www.dw.com/ru/donald-tramp-podpisal-zakon-o-zaprete-na-vvoz-avtomobilej-iz-kitaa/a-80327718"
+  "news_title": "Bengals' safety Cook being evaluated for concussion, questionable to return vs. Ravens",
+  "news_link": "https://www.wlwt.com/article/bengals-ravens-bryan-cook-injury-concussion/74825715"
+ },
+ {
+  "geo": "US",
+  "term": "his and hers",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials",
+  "news_link": "https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/"
+ },
+ {
+  "geo": "US",
+  "term": "miami vice",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
+  "news_link": "https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html"
  }
 ]
