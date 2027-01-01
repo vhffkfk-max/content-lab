@@ -10,8 +10,8 @@
   "slot": "밤(21~24시)",
   "kr_avg": 1.59,
   "kr_n": 34,
-  "foreign_avg": 1.69,
-  "foreign_n": 65
+  "foreign_avg": 1.71,
+  "foreign_n": 64
  },
  {
   "rank": 2,
@@ -43,20 +43,6 @@
  },
  {
   "rank": 4,
-  "topic": "금리·연준",
-  "kind": "국내·해외 모두 강세",
-  "confidence": "높음",
-  "title_idea": "숫자 하나로 보는 금리·연준",
-  "format": "캐러셀(카드뉴스)",
-  "hook": "숫자 강조형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 1.59,
-  "kr_n": 16,
-  "foreign_avg": 1.74,
-  "foreign_n": 9
- },
- {
-  "rank": 5,
   "topic": "급락·변동성",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "보통",
@@ -64,13 +50,13 @@
   "format": "릴스",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.96,
+  "kr_avg": 0.95,
   "kr_n": 6,
   "foreign_avg": 2.43,
   "foreign_n": 3
  },
  {
-  "rank": 6,
+  "rank": 5,
   "topic": "연금·절세",
   "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
   "confidence": "높음",
@@ -82,6 +68,20 @@
   "kr_n": 12,
   "foreign_avg": 1.77,
   "foreign_n": 9
+ },
+ {
+  "rank": 6,
+  "topic": "금리·연준",
+  "kind": "국내·해외 모두 강세",
+  "confidence": "높음",
+  "title_idea": "숫자 하나로 보는 금리·연준",
+  "format": "캐러셀(카드뉴스)",
+  "hook": "숫자 강조형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 1.59,
+  "kr_n": 16,
+  "foreign_avg": 1.6,
+  "foreign_n": 10
  },
  {
   "rank": 7,
