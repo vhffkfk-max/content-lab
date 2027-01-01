@@ -10,7 +10,7 @@
   "slot": "밤(21~24시)",
   "kr_avg": 1.6,
   "kr_n": 35,
-  "foreign_avg": 1.72,
+  "foreign_avg": 1.73,
   "foreign_n": 63
  },
  {
@@ -22,27 +22,13 @@
   "format": "단일 이미지",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.55,
-  "kr_n": 8,
-  "foreign_avg": 1.8,
+  "kr_avg": 0.63,
+  "kr_n": 7,
+  "foreign_avg": 1.81,
   "foreign_n": 16
  },
  {
   "rank": 3,
-  "topic": "테슬라",
-  "kind": "해외 선행 주제 (선점 기회)",
-  "confidence": "보통",
-  "title_idea": "\"테슬라, 이것만 알면 돼요\"",
-  "format": "릴스",
-  "hook": "인용형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 0.16,
-  "kr_n": 2,
-  "foreign_avg": 1.75,
-  "foreign_n": 12
- },
- {
-  "rank": 4,
   "topic": "금리·연준",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -52,8 +38,22 @@
   "slot": "밤(21~24시)",
   "kr_avg": 1.51,
   "kr_n": 17,
-  "foreign_avg": 1.68,
+  "foreign_avg": 1.7,
   "foreign_n": 9
+ },
+ {
+  "rank": 4,
+  "topic": "테슬라",
+  "kind": "해외 선행 주제 (선점 기회)",
+  "confidence": "높음",
+  "title_idea": "\"테슬라, 이것만 알면 돼요\"",
+  "format": "릴스",
+  "hook": "인용형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 0.16,
+  "kr_n": 2,
+  "foreign_avg": 1.63,
+  "foreign_n": 13
  },
  {
   "rank": 5,
@@ -78,7 +78,7 @@
   "format": "캐러셀(카드뉴스)",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.79,
+  "kr_avg": 1.8,
   "kr_n": 10,
   "foreign_avg": 0.89,
   "foreign_n": 4
@@ -94,7 +94,7 @@
   "slot": "밤(21~24시)",
   "kr_avg": 0.91,
   "kr_n": 11,
-  "foreign_avg": 1.31,
+  "foreign_avg": 1.32,
   "foreign_n": 9
  },
  {
@@ -108,7 +108,7 @@
   "slot": "밤(21~24시)",
   "kr_avg": 1.47,
   "kr_n": 11,
-  "foreign_avg": 0.69,
+  "foreign_avg": 0.7,
   "foreign_n": 2
  }
 ]
