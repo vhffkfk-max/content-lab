@@ -8,9 +8,9 @@
   "format": "단일 이미지",
   "hook": "질문형",
   "slot": "밤(21~24시)",
-  "kr_avg": 1.59,
+  "kr_avg": 1.57,
   "kr_n": 34,
-  "foreign_avg": 1.67,
+  "foreign_avg": 1.68,
   "foreign_n": 66
  },
  {
@@ -19,10 +19,10 @@
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
   "title_idea": "\"빅테크, 이것만 알면 돼요\"",
-  "format": "캐러셀(카드뉴스)",
+  "format": "단일 이미지",
   "hook": "인용형",
   "slot": "밤(21~24시)",
-  "kr_avg": 0.64,
+  "kr_avg": 0.65,
   "kr_n": 9,
   "foreign_avg": 1.87,
   "foreign_n": 15
@@ -57,20 +57,6 @@
  },
  {
   "rank": 5,
-  "topic": "연금·절세",
-  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
-  "confidence": "높음",
-  "title_idea": "\"연금·절세, 이것만 알면 돼요\"",
-  "format": "단일 이미지",
-  "hook": "인용형",
-  "slot": "밤(21~24시)",
-  "kr_avg": 0.87,
-  "kr_n": 12,
-  "foreign_avg": 1.77,
-  "foreign_n": 9
- },
- {
-  "rank": 6,
   "topic": "금리·연준",
   "kind": "국내·해외 모두 강세",
   "confidence": "높음",
@@ -84,7 +70,7 @@
   "foreign_n": 10
  },
  {
-  "rank": 7,
+  "rank": 6,
   "topic": "물가·경기",
   "kind": "해외 선행 주제 (선점 기회)",
   "confidence": "높음",
@@ -94,11 +80,11 @@
   "slot": "밤(21~24시)",
   "kr_avg": 1.09,
   "kr_n": 6,
-  "foreign_avg": 1.55,
+  "foreign_avg": 1.56,
   "foreign_n": 9
  },
  {
-  "rank": 8,
+  "rank": 7,
   "topic": "초보·투자마인드",
   "kind": "국내 검증 주제",
   "confidence": "높음",
@@ -110,5 +96,19 @@
   "kr_n": 17,
   "foreign_avg": 0.24,
   "foreign_n": 2
+ },
+ {
+  "rank": 8,
+  "topic": "연금·절세",
+  "kind": "해외 벤치마킹 주제 (방식 바꾸면 기회)",
+  "confidence": "높음",
+  "title_idea": "\"연금·절세, 이것만 알면 돼요\"",
+  "format": "단일 이미지",
+  "hook": "인용형",
+  "slot": "밤(21~24시)",
+  "kr_avg": 0.87,
+  "kr_n": 12,
+  "foreign_avg": 1.63,
+  "foreign_n": 9
  }
 ]
