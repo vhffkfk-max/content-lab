@@ -1,15 +1,6 @@
 [
  {
   "geo": "KR",
-  "term": "정동원",
-  "traffic": 5000,
-  "topics": "",
-  "econ": false,
-  "news_title": "군 복무 중인 정동원, 새해 팬들에게 인사…\"제 자리에서 건강하게 잘 지낼게요\"",
-  "news_link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102597"
- },
- {
-  "geo": "KR",
   "term": "ตรวจหวย",
   "traffic": 2000,
   "topics": "",
@@ -25,15 +16,6 @@
   "econ": false,
   "news_title": "물건 팔아 돈 벌던 일본이 달라졌다…310조 흑자 전망 나온 이유",
   "news_link": "https://www.hankyung.com/article/2027010257937"
- },
- {
-  "geo": "KR",
-  "term": "영종도",
-  "traffic": 1000,
-  "topics": "",
-  "econ": false,
-  "news_title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
-  "news_link": "https://www.yna.co.kr/view/AKR20270102011800065"
  },
  {
   "geo": "KR",
@@ -82,6 +64,24 @@
  },
  {
   "geo": "KR",
+  "term": "백화점",
+  "traffic": 100,
+  "topics": "국내 대형주",
+  "econ": true,
+  "news_title": "[新회계제도 시대 개막] 현대백화점, 영업손익 계산서에 커질 지누스 존재감 : 네이버 블로그",
+  "news_link": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224539200547&redirect=Dlog"
+ },
+ {
+  "geo": "KR",
+  "term": "정대선",
+  "traffic": 100,
+  "topics": "정치·관세",
+  "econ": true,
+  "news_title": "‘현대家 며느리’ 노현정 20년 만에 KBS 복귀 [이런뉴스]",
+  "news_link": "https://news.kbs.co.kr/news/view.do?ncd=8754462"
+ },
+ {
+  "geo": "KR",
   "term": "채종협",
   "traffic": 100,
   "topics": "",
@@ -91,12 +91,57 @@
  },
  {
   "geo": "US",
-  "term": "pittsburgh",
+  "term": "brow",
+  "traffic": 10000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
+  "news_link": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
+ },
+ {
+  "geo": "US",
+  "term": "ap",
   "traffic": 2000,
+  "topics": "정치·관세",
+  "econ": true,
+  "news_title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+  "news_link": "https://www.bbc.com/news/articles/crq8ljw2wx9xo"
+ },
+ {
+  "geo": "US",
+  "term": "brighton vs man utd",
+  "traffic": 2000,
+  "topics": "",
+  "econ": false,
+  "news_title": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+  "news_link": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
+ },
+ {
+  "geo": "US",
+  "term": "bbc news",
+  "traffic": 1000,
+  "topics": "",
+  "econ": false,
+  "news_title": "David Miliband: 2027 'shaping up to be year of living dangerously'",
+  "news_link": "https://www.bbc.com/news/articles/cr8661pglw9go"
+ },
+ {
+  "geo": "US",
+  "term": "pittsburgh",
+  "traffic": 500,
   "topics": "",
   "econ": false,
   "news_title": "Seven people, including juvenile, shot during New Year's party in Pittsburgh",
   "news_link": "https://www.wtae.com/article/five-people-shot-in-marshall-shadeland-pittsburgh-police-investigating/74826153"
+ },
+ {
+  "geo": "US",
+  "term": "cagliari - genoa",
+  "traffic": 200,
+  "topics": "",
+  "econ": false,
+  "news_title": "Cagliari-Genoa, le formazioni ufficiali: Pisacane con Sugamele, De Rossi lancia Lucca",
+  "news_link": "https://www.gazzetta.it/calcio/fantanews/02-01-2027/cagliari-genoa-le-formazioni-ufficiali-tutti-i-titolari.shtml"
  },
  {
   "geo": "US",
@@ -109,74 +154,29 @@
  },
  {
   "geo": "US",
-  "term": "collision",
+  "term": "rafa benitez",
   "traffic": 200,
   "topics": "",
   "econ": false,
-  "news_title": "Collision shuts down westbound Rivers Avenue at Remount Road",
-  "news_link": "https://www.live5news.com/2027/01/02/collision-shuts-down-westbound-rivers-avenue-remount-road/"
+  "news_title": "Benitez appointed new Ipswich boss",
+  "news_link": "https://www.bbc.com/sport/football/articles/c9m22yp3gm28o"
  },
  {
   "geo": "US",
-  "term": "xbox games",
-  "traffic": 200,
-  "topics": "",
-  "econ": false,
-  "news_title": "Xbox Ends 2026 with More Changes, More Drama, and Still No Plan",
-  "news_link": "https://www.polygon.com/xbox-2026-year-in-review/"
- },
- {
-  "geo": "US",
-  "term": "ap",
-  "traffic": 100,
-  "topics": "정치·관세",
-  "econ": true,
-  "news_title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-  "news_link": "https://apnews.com/article/trump-waltz-cuba-iran-white-house-bb419277ce0d0f672a066bcf955e087f"
- },
- {
-  "geo": "US",
-  "term": "ben shelton",
+  "term": "fencing",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "United Cup 2027 Aussie Summer Activities | United Cup | Tennis",
-  "news_link": "https://www.unitedcup.com/en/media/news/united-cup-2027-aussie-summer-activities"
+  "news_title": "H.S. boys' and girls' fencing / 2026-27 preview capsules",
+  "news_link": "https://theday.com/news/949709/hs-boys-and-girls-fencing-2026-27-preview-capsules/"
  },
  {
   "geo": "US",
-  "term": "elina svitolina",
+  "term": "united cup",
   "traffic": 100,
   "topics": "",
   "econ": false,
-  "news_title": "Elina Svitolina’s disastrous interview was heard around the world. She wants to explain it all",
-  "news_link": "https://www.nytimes.com/athletic/7870892/2027/01/02/elina-svitolina-interview-monfils-sabalenka-tennis/"
- },
- {
-  "geo": "US",
-  "term": "reuters",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Licensable picture: Snowfall in North Rhine-Westphalia",
-  "news_link": "https://www.reutersconnect.com/item/snowfall-in-north-rhine-westphalia/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX0RQQUFQSVMyNzAxMDJYOTlYNzE1NDAw"
- },
- {
-  "geo": "US",
-  "term": "sydney fc",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Sydney vs Brisbane Roar: A-League Men stats & head-to-head",
-  "news_link": "https://www.bbc.com/sport/football/live/cwe88vy523ydt"
- },
- {
-  "geo": "US",
-  "term": "todd kohlhepp",
-  "traffic": 100,
-  "topics": "",
-  "econ": false,
-  "news_title": "Items belonging to Upstate serial killer Todd Kohlhepp up for auction",
-  "news_link": "https://www.wspa.com/news/local-news/items-belonging-to-upstate-serial-killer-todd-kohlhepp-up-for-auction/"
+  "news_title": "United Cup: Emma Raducanu helps GB to victory in injury return",
+  "news_link": "https://www.bbc.com/sport/tennis/articles/c9gkkd86ddmxo"
  }
 ]
